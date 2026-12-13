@@ -1,0 +1,749 @@
+[
+ {
+  "id": "aprs.AltnetAddress",
+  "label": "Altnet Address",
+  "menu": "591",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/001-aprs_AltnetAddress.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.AprsKey",
+  "label": "APRS Key",
+  "menu": "509",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/002-aprs_AprsKey.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.AprsVoice",
+  "label": "APRS Voice",
+  "menu": "575",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/003-aprs_AprsVoice.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.AutoReplyDelayTime",
+  "label": "Auto Reply Delay Time",
+  "menu": "563",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/004-aprs_AutoReplyDelayTime.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.AutoReplyMessage",
+  "label": "Auto Reply Message",
+  "menu": "564",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/005-aprs_AutoReplyMessage.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.AutoReplyOnOff",
+  "label": "Auto Reply On/Off",
+  "menu": "561",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/006-aprs_AutoReplyOnOff.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.AutoReplyTargetCall",
+  "label": "Auto Reply Target Call",
+  "menu": "562",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/007-aprs_AutoReplyTargetCall.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.BeaconAltitudeOff",
+  "label": "Beacon Altitude Off",
+  "menu": "515",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/008-aprs_BeaconAltitudeOff.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.BeaconSpeedOff",
+  "label": "Beacon Speed Off",
+  "menu": "514",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/009-aprs_BeaconSpeedOff.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.BeaconTxDecay",
+  "label": "Beacon TX Decay",
+  "menu": "512",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/010-aprs_BeaconTxDecay.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.BeaconTxInterval",
+  "label": "Beacon TX Interval",
+  "menu": "511",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/011-aprs_BeaconTxInterval.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.BeaconTxMethod",
+  "label": "Beacon TX Method",
+  "menu": "510",
+  "type": "select",
+  "risk": "high",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/012-aprs_BeaconTxMethod.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.BeaconTxProportion",
+  "label": "Beacon TX Proportion",
+  "menu": "513",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/013-aprs_BeaconTxProportion.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.BeaconType",
+  "label": "Beacon Type",
+  "menu": "",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/014-aprs_BeaconType.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.BulletinGroup",
+  "label": "Bulletin Group",
+  "menu": "595",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/015-aprs_BulletinGroup.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.CursorControl",
+  "label": "Cursor Control",
+  "menu": "",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/016-aprs_CursorControl.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.DigipeatMyCallsign",
+  "label": "Digipeat My Callsign",
+  "menu": "580",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/017-aprs_DigipeatMyCallsign.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.FastRateTime",
+  "label": "Fast Rate Time",
+  "menu": "532",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/018-aprs_FastRateTime.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.FilterPositionLimit",
+  "label": "Filter Position Limit",
+  "menu": "550",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/019-aprs_FilterPositionLimit.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.FilterType_1Way",
+  "label": "Filter Type_1 Way",
+  "menu": "551",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/020-aprs_FilterType_1Way.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.FilterType_Digipeater",
+  "label": "Filter Type_Digipeater",
+  "menu": "551",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/021-aprs_FilterType_Digipeater.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.FilterType_Mobile",
+  "label": "Filter Type_Mobile",
+  "menu": "551",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/022-aprs_FilterType_Mobile.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.FilterType_Navitra",
+  "label": "Filter Type_Navitra",
+  "menu": "551",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/023-aprs_FilterType_Navitra.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.FilterType_Object",
+  "label": "Filter Type_Object",
+  "menu": "551",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/024-aprs_FilterType_Object.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.FilterType_Others",
+  "label": "Filter Type_Others",
+  "menu": "551",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/025-aprs_FilterType_Others.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.FilterType_Weather",
+  "label": "Filter Type_Weather",
+  "menu": "551",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/026-aprs_FilterType_Weather.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.Frequency",
+  "label": "Frequency",
+  "menu": "509",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/027-aprs_Frequency.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.HiSpeedSpeed",
+  "label": "Hi Speed Speed",
+  "menu": "530",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/028-aprs_HiSpeedSpeed.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.IconNavitra",
+  "label": "Icon Navitra",
+  "menu": "501",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/029-aprs_IconNavitra.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.IconSymbol",
+  "label": "Icon Symbol",
+  "menu": "501",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/030-aprs_IconSymbol.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.IconTableOverlay",
+  "label": "Icon Table Overlay",
+  "menu": "501",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/031-aprs_IconTableOverlay.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.InterruptDisplayArea",
+  "label": "Interrupt Display Area",
+  "menu": "573",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/032-aprs_InterruptDisplayArea.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.InterruptDisplayTime",
+  "label": "Interrupt Display Time",
+  "menu": "574",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/033-aprs_InterruptDisplayTime.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.LowSpeedSpeed",
+  "label": "Low Speed Speed",
+  "menu": "530",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/034-aprs_LowSpeedSpeed.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.MessageGroup",
+  "label": "Message Group",
+  "menu": "594",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/035-aprs_MessageGroup.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.MyCallsign",
+  "label": "My Callsign",
+  "menu": "500",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/036-aprs_MyCallsign.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.NavitraGroupCode",
+  "label": "Navitra Group Code",
+  "menu": "",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/037-aprs_NavitraGroupCode.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.NavitraGroupModeOnOff",
+  "label": "Navitra Group Mode On/Off",
+  "menu": "",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/038-aprs_NavitraGroupModeOnOff.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.NavitraMessageSelect",
+  "label": "Navitra Message Select",
+  "menu": "",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/039-aprs_NavitraMessageSelect.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.NetworkType",
+  "label": "Network Type",
+  "menu": "591",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/040-aprs_NetworkType.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.ObjectUsedNo",
+  "label": "Object Used No",
+  "menu": "516",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/041-aprs_ObjectUsedNo.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.PacketPathAbbr",
+  "label": "Packet Path Abbr",
+  "menu": "504",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/042-aprs_PacketPathAbbr.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.PacketPathNewNHops",
+  "label": "Packet Path New N Hops",
+  "menu": "504",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/043-aprs_PacketPathNewNHops.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.PacketPathNewNWide11",
+  "label": "Packet Path New N Wide 11",
+  "menu": "504",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/044-aprs_PacketPathNewNWide11.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.PacketPathOthers",
+  "label": "Packet Path Others",
+  "menu": "504",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/045-aprs_PacketPathOthers.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.PacketPathOthers2",
+  "label": "Packet Path Others 2",
+  "menu": "504",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/046-aprs_PacketPathOthers2.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.PacketPathOthers3",
+  "label": "Packet Path Others 3",
+  "menu": "504",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/047-aprs_PacketPathOthers3.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.PacketPathRegionHops",
+  "label": "Packet Path Region Hops",
+  "menu": "504",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/048-aprs_PacketPathRegionHops.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.PacketPathRelayHops",
+  "label": "Packet Path Relay Hops",
+  "menu": "504",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/049-aprs_PacketPathRelayHops.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.PacketPathRelayRelay",
+  "label": "Packet Path Relay Relay",
+  "menu": "504",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/050-aprs_PacketPathRelayRelay.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.PacketPathType",
+  "label": "Packet Path Type",
+  "menu": "504",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/051-aprs_PacketPathType.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.PcOutput",
+  "label": "Pc Output",
+  "menu": "590",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/052-aprs_PcOutput.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.PositionComment",
+  "label": "Position Comment",
+  "menu": "502",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/053-aprs_PositionComment.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.Ptt",
+  "label": "Ptt",
+  "menu": "509",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/054-aprs_Ptt.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.QsyInStatus",
+  "label": "Qsy In Status",
+  "menu": "520",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/055-aprs_QsyInStatus.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.QsyLimit",
+  "label": "Qsy Limit",
+  "menu": "523",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/056-aprs_QsyLimit.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.QsyShiftOffset",
+  "label": "Qsy Shift Offset",
+  "menu": "522",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/057-aprs_QsyShiftOffset.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.QsyToneNarrow",
+  "label": "Qsy Tone Narrow",
+  "menu": "521",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/058-aprs_QsyToneNarrow.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.RxBeepType",
+  "label": "RX Beep Type",
+  "menu": "570",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/059-aprs_RxBeepType.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.SlowRateTime",
+  "label": "Slow Rate Time",
+  "menu": "531",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/060-aprs_SlowRateTime.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.SpecialCall",
+  "label": "Special Call",
+  "menu": "572",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/061-aprs_SpecialCall.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.StatusTextSelect",
+  "label": "Status Text Select",
+  "menu": "503",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/062-aprs_StatusTextSelect.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.TncDataBand",
+  "label": "TNC Data Band",
+  "menu": "506",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/063-aprs_TncDataBand.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.TncDataSpeed",
+  "label": "TNC Data Speed",
+  "menu": "505",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/064-aprs_TncDataSpeed.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.TncDcdSense",
+  "label": "TNC Dcd Sense",
+  "menu": "507",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/065-aprs_TncDcdSense.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.TncTxDelay",
+  "label": "TNC TX Delay",
+  "menu": "508",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/066-aprs_TncTxDelay.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.TurnAngleDeg",
+  "label": "Turn Angle Deg",
+  "menu": "533",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/067-aprs_TurnAngleDeg.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.TurnSlopeDegSpeed",
+  "label": "Turn Slope Deg Speed",
+  "menu": "534",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/068-aprs_TurnSlopeDegSpeed.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.TurnTimeTime",
+  "label": "Turn Time Time",
+  "menu": "535",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/069-aprs_TurnTimeTime.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.TxBeepOnOff",
+  "label": "TX Beep On/Off",
+  "menu": "571",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/070-aprs_TxBeepOnOff.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.UIcheck",
+  "label": "U Icheck",
+  "menu": "581",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/071-aprs_UIcheck.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.UIdigiAliases",
+  "label": "U Idigi Aliases",
+  "menu": "583",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/072-aprs_UIdigiAliases.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.UIdigipeat",
+  "label": "U Idigipeat",
+  "menu": "582",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/073-aprs_UIdigipeat.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.UIflood",
+  "label": "U Iflood",
+  "menu": "584",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/074-aprs_UIflood.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.UIfloodAliases",
+  "label": "U Iflood Aliases",
+  "menu": "585",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/075-aprs_UIfloodAliases.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.UIfloodSubstitution",
+  "label": "U Iflood Substitution",
+  "menu": "586",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/076-aprs_UIfloodSubstitution.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.UItrace",
+  "label": "U Itrace",
+  "menu": "587",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/077-aprs_UItrace.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.UItraceAliases",
+  "label": "U Itrace Aliases",
+  "menu": "588",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/078-aprs_UItraceAliases.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.VoiceAlertOnOff",
+  "label": "Voice Alert On/Off",
+  "menu": "592",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/079-aprs_VoiceAlertOnOff.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.VoiceAlertToneNo",
+  "label": "Voice Alert Tone No",
+  "menu": "593",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/080-aprs_VoiceAlertToneNo.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.WaypointFormat",
+  "label": "Waypoint Format",
+  "menu": "540",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/081-aprs_WaypointFormat.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.WaypointLength",
+  "label": "Waypoint Length",
+  "menu": "541",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/082-aprs_WaypointLength.png",
+  "ok": true
+ },
+ {
+  "id": "aprs.WaypointOutput",
+  "label": "Waypoint Output",
+  "menu": "542",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/083-aprs_WaypointOutput.png",
+  "ok": true
+ }
+]

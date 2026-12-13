@@ -1,0 +1,20 @@
+[
+ {
+  "id": "radio.BluetoothAutoConnect",
+  "label": "Bluetooth Auto Connect",
+  "menu": "936",
+  "type": "toggle",
+  "risk": "high",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/001-radio_BluetoothAutoConnect.png",
+  "ok": true
+ },
+ {
+  "id": "radio.BluetoothDeviceName",
+  "label": "Bluetooth Device Name",
+  "menu": "935",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/002-radio_BluetoothDeviceName.png",
+  "ok": true
+ }
+]

@@ -1,0 +1,812 @@
+[
+ {
+  "id": "radio.AltitudeRain",
+  "label": "Altitude Rain",
+  "menu": "971",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/001-radio_AltitudeRain.png",
+  "ok": true
+ },
+ {
+  "id": "radio.AmHighCut",
+  "label": "AM High Cut",
+  "menu": "122",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/002-radio_AmHighCut.png",
+  "ok": true
+ },
+ {
+  "id": "radio.AutoMuteRetTime",
+  "label": "Auto Mute Ret Time",
+  "menu": "701",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/003-radio_AutoMuteRetTime.png",
+  "ok": true
+ },
+ {
+  "id": "radio.AutoOffset",
+  "label": "Auto Offset",
+  "menu": "141",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/004-radio_AutoOffset.png",
+  "ok": true
+ },
+ {
+  "id": "radio.AutoPowerOff",
+  "label": "Auto Power Off",
+  "menu": "921",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/005-radio_AutoPowerOff.png",
+  "ok": true
+ },
+ {
+  "id": "dv.AutoReply",
+  "label": "Auto Reply",
+  "menu": "312",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/006-dv_AutoReply.png",
+  "ok": true
+ },
+ {
+  "id": "radio.AutoWeatherScan",
+  "label": "Auto Weather Scan",
+  "menu": "136",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/007-radio_AutoWeatherScan.png",
+  "ok": true
+ },
+ {
+  "id": "radio.BarAntenna",
+  "label": "Bar Antenna",
+  "menu": "104",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/008-radio_BarAntenna.png",
+  "ok": true
+ },
+ {
+  "id": "radio.BatterySaver",
+  "label": "Battery Saver",
+  "menu": "920",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/009-radio_BatterySaver.png",
+  "ok": true
+ },
+ {
+  "id": "radio.BeatShift",
+  "label": "Beat Shift",
+  "menu": "101",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/010-radio_BeatShift.png",
+  "ok": true
+ },
+ {
+  "id": "radio.CallKey",
+  "label": "Call Key",
+  "menu": "142",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/011-radio_CallKey.png",
+  "ok": true
+ },
+ {
+  "id": "radio.CarrierRestart",
+  "label": "Carrier Restart",
+  "menu": "133",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/012-radio_CarrierRestart.png",
+  "ok": true
+ },
+ {
+  "id": "radio.Charging",
+  "label": "Charging",
+  "menu": "923",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/013-radio_Charging.png",
+  "ok": true
+ },
+ {
+  "id": "radio.CursorShift",
+  "label": "Cursor Shift",
+  "menu": "945",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/014-radio_CursorShift.png",
+  "ok": true
+ },
+ {
+  "id": "radio.CwPitchFreq",
+  "label": "CW Pitch Freq",
+  "menu": "170",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/015-radio_CwPitchFreq.png",
+  "ok": true
+ },
+ {
+  "id": "radio.CwReverse",
+  "label": "CW Reverse",
+  "menu": "171",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/016-radio_CwReverse.png",
+  "ok": true
+ },
+ {
+  "id": "radio.CwWidth",
+  "label": "CW Width",
+  "menu": "121",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/017-radio_CwWidth.png",
+  "ok": true
+ },
+ {
+  "id": "radio.DetectOutput",
+  "label": "Detect Output",
+  "menu": "102",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/018-radio_DetectOutput.png",
+  "ok": true
+ },
+ {
+  "id": "radio.DtmfKeys",
+  "label": "DTMF Keys",
+  "menu": "961",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/019-radio_DtmfKeys.png",
+  "ok": true
+ },
+ {
+  "id": "radio.DtmfPauseTime",
+  "label": "DTMF Pause Time",
+  "menu": "161",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/020-radio_DtmfPauseTime.png",
+  "ok": true
+ },
+ {
+  "id": "radio.DtmfSpeed",
+  "label": "DTMF Speed",
+  "menu": "160",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/021-radio_DtmfSpeed.png",
+  "ok": true
+ },
+ {
+  "id": "radio.DtmfTxHold",
+  "label": "DTMF TX Hold",
+  "menu": "162",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/022-radio_DtmfTxHold.png",
+  "ok": true
+ },
+ {
+  "id": "radio.FmRadioMode",
+  "label": "FM Radio Mode",
+  "menu": "700",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/023-radio_FmRadioMode.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GridSquareFormat",
+  "label": "Grid Square Format",
+  "menu": "974",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/024-radio_GridSquareFormat.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink0",
+  "label": "Group Link 0",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/025-radio_GroupLink0.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink1",
+  "label": "Group Link 1",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/026-radio_GroupLink1.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink10",
+  "label": "Group Link 10",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/027-radio_GroupLink10.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink11",
+  "label": "Group Link 11",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/028-radio_GroupLink11.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink12",
+  "label": "Group Link 12",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/029-radio_GroupLink12.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink13",
+  "label": "Group Link 13",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/030-radio_GroupLink13.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink14",
+  "label": "Group Link 14",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/031-radio_GroupLink14.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink15",
+  "label": "Group Link 15",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/032-radio_GroupLink15.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink16",
+  "label": "Group Link 16",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/033-radio_GroupLink16.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink17",
+  "label": "Group Link 17",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/034-radio_GroupLink17.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink18",
+  "label": "Group Link 18",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/035-radio_GroupLink18.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink19",
+  "label": "Group Link 19",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/036-radio_GroupLink19.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink2",
+  "label": "Group Link 2",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/037-radio_GroupLink2.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink20",
+  "label": "Group Link 20",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/038-radio_GroupLink20.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink21",
+  "label": "Group Link 21",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/039-radio_GroupLink21.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink22",
+  "label": "Group Link 22",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/040-radio_GroupLink22.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink23",
+  "label": "Group Link 23",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/041-radio_GroupLink23.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink24",
+  "label": "Group Link 24",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/042-radio_GroupLink24.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink25",
+  "label": "Group Link 25",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/043-radio_GroupLink25.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink26",
+  "label": "Group Link 26",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/044-radio_GroupLink26.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink27",
+  "label": "Group Link 27",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/045-radio_GroupLink27.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink28",
+  "label": "Group Link 28",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/046-radio_GroupLink28.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink29",
+  "label": "Group Link 29",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/047-radio_GroupLink29.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink3",
+  "label": "Group Link 3",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/048-radio_GroupLink3.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink4",
+  "label": "Group Link 4",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/049-radio_GroupLink4.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink5",
+  "label": "Group Link 5",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/050-radio_GroupLink5.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink6",
+  "label": "Group Link 6",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/051-radio_GroupLink6.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink7",
+  "label": "Group Link 7",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/052-radio_GroupLink7.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink8",
+  "label": "Group Link 8",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/053-radio_GroupLink8.png",
+  "ok": true
+ },
+ {
+  "id": "radio.GroupLink9",
+  "label": "Group Link 9",
+  "menu": "203",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/054-radio_GroupLink9.png",
+  "ok": true
+ },
+ {
+  "id": "radio.KeyLockTypeFrequencyLock",
+  "label": "Key Lock Type Frequency Lock",
+  "menu": "960",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/055-radio_KeyLockTypeFrequencyLock.png",
+  "ok": true
+ },
+ {
+  "id": "radio.KeyLockTypeKeyLock",
+  "label": "Key Lock Type Key Lock",
+  "menu": "960",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/056-radio_KeyLockTypeKeyLock.png",
+  "ok": true
+ },
+ {
+  "id": "radio.Language",
+  "label": "Language",
+  "menu": "990",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/057-radio_Language.png",
+  "ok": true
+ },
+ {
+  "id": "radio.LatitudeLongitude",
+  "label": "Latitude Longitude",
+  "menu": "973",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/058-radio_LatitudeLongitude.png",
+  "ok": true
+ },
+ {
+  "id": "radio.LedControl_FmRadio",
+  "label": "Led Control_Fm Radio",
+  "menu": "181",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/059-radio_LedControl_FmRadio.png",
+  "ok": true
+ },
+ {
+  "id": "radio.LedControl_Receive",
+  "label": "Led Control_Receive",
+  "menu": "181",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/060-radio_LedControl_Receive.png",
+  "ok": true
+ },
+ {
+  "id": "radio.MicKeys",
+  "label": "Mic Keys",
+  "menu": "962",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/061-radio_MicKeys.png",
+  "ok": true
+ },
+ {
+  "id": "radio.MicSensitivity",
+  "label": "Mic Sensitivity",
+  "menu": "112",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/062-radio_MicSensitivity.png",
+  "ok": true
+ },
+ {
+  "id": "radio.Pf1Mic",
+  "label": "Pf1 Mic",
+  "menu": "942",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/063-radio_Pf1Mic.png",
+  "ok": true
+ },
+ {
+  "id": "radio.Pf1PfKey",
+  "label": "Pf1 PF Key",
+  "menu": "940",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/064-radio_Pf1PfKey.png",
+  "ok": true
+ },
+ {
+  "id": "radio.Pf2Mic",
+  "label": "Pf2 Mic",
+  "menu": "943",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/065-radio_Pf2Mic.png",
+  "ok": true
+ },
+ {
+  "id": "radio.Pf2PfKey",
+  "label": "Pf2 PF Key",
+  "menu": "941",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/066-radio_Pf2PfKey.png",
+  "ok": true
+ },
+ {
+  "id": "radio.Pf3Mic",
+  "label": "Pf3 Mic",
+  "menu": "944",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/067-radio_Pf3Mic.png",
+  "ok": true
+ },
+ {
+  "id": "radio.PriorityScan",
+  "label": "Priority Scan",
+  "menu": "134",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/068-radio_PriorityScan.png",
+  "ok": true
+ },
+ {
+  "id": "radio.QsoLog",
+  "label": "QSO Log",
+  "menu": "180",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/069-radio_QsoLog.png",
+  "ok": true
+ },
+ {
+  "id": "radio.RecallMethod",
+  "label": "Recall Method",
+  "menu": "202",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/070-radio_RecallMethod.png",
+  "ok": true
+ },
+ {
+  "id": "radio.RecordingBand",
+  "label": "Recording Band",
+  "menu": "302",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/071-radio_RecordingBand.png",
+  "ok": true
+ },
+ {
+  "id": "radio.RemoteContorolCode",
+  "label": "Remote Contorol Code",
+  "menu": "946",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/072-radio_RemoteContorolCode.png",
+  "ok": true
+ },
+ {
+  "id": "radio.ScanAutoBacklight",
+  "label": "Scan Auto Backlight",
+  "menu": "135",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/073-radio_ScanAutoBacklight.png",
+  "ok": true
+ },
+ {
+  "id": "radio.ScanResumeAnalog",
+  "label": "Scan Resume Analog",
+  "menu": "130",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/074-radio_ScanResumeAnalog.png",
+  "ok": true
+ },
+ {
+  "id": "radio.ScanResumeDigital",
+  "label": "Scan Resume Digital",
+  "menu": "131",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/075-radio_ScanResumeDigital.png",
+  "ok": true
+ },
+ {
+  "id": "radio.SpeedDistance",
+  "label": "Speed Distance",
+  "menu": "970",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/076-radio_SpeedDistance.png",
+  "ok": true
+ },
+ {
+  "id": "radio.SsbHighCut",
+  "label": "SSB High Cut",
+  "menu": "120",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/077-radio_SsbHighCut.png",
+  "ok": true
+ },
+ {
+  "id": "radio.Temperature",
+  "label": "Temperature",
+  "menu": "972",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/078-radio_Temperature.png",
+  "ok": true
+ },
+ {
+  "id": "radio.TimeOutTimer",
+  "label": "Time Out Timer",
+  "menu": "111",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/079-radio_TimeOutTimer.png",
+  "ok": true
+ },
+ {
+  "id": "radio.TimeRestart",
+  "label": "Time Restart",
+  "menu": "132",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/080-radio_TimeRestart.png",
+  "ok": true
+ },
+ {
+  "id": "radio.TimeZone",
+  "label": "Time Zone",
+  "menu": "950",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/081-radio_TimeZone.png",
+  "ok": true
+ },
+ {
+  "id": "radio.TxHold1750Hz",
+  "label": "TX Hold1750 Hz",
+  "menu": "143",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/082-radio_TxHold1750Hz.png",
+  "ok": true
+ },
+ {
+  "id": "radio.TxInhibit",
+  "label": "TX Inhibit",
+  "menu": "110",
+  "type": "toggle",
+  "risk": "high",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/083-radio_TxInhibit.png",
+  "ok": true
+ },
+ {
+  "id": "radio.TxMonitor",
+  "label": "TX Monitor",
+  "menu": "311",
+  "type": "toggle",
+  "risk": "high",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/084-radio_TxMonitor.png",
+  "ok": true
+ },
+ {
+  "id": "radio.VolumeLockOnOff",
+  "label": "Volume Lock On/Off",
+  "menu": "963",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/085-radio_VolumeLockOnOff.png",
+  "ok": true
+ },
+ {
+  "id": "radio.Vox",
+  "label": "VOX",
+  "menu": "150",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/086-radio_Vox.png",
+  "ok": true
+ },
+ {
+  "id": "radio.VoxDelay",
+  "label": "VOX Delay",
+  "menu": "152",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/087-radio_VoxDelay.png",
+  "ok": true
+ },
+ {
+  "id": "radio.VoxGain",
+  "label": "VOX Gain",
+  "menu": "151",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/088-radio_VoxGain.png",
+  "ok": true
+ },
+ {
+  "id": "radio.VoxTxOnBusy",
+  "label": "VOX TX On Busy",
+  "menu": "153",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/089-radio_VoxTxOnBusy.png",
+  "ok": true
+ },
+ {
+  "id": "radio.WxAlert",
+  "label": "Wx Alert",
+  "menu": "105",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/090-radio_WxAlert.png",
+  "ok": true
+ }
+]

@@ -1,0 +1,245 @@
+[
+ {
+  "id": "dv.AutoReplyTimingTxRx",
+  "label": "Auto Reply Timing TX RX",
+  "menu": "613",
+  "type": "select",
+  "risk": "high",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/001-dv_AutoReplyTimingTxRx.png",
+  "ok": true
+ },
+ {
+  "id": "dv.AutoTxGpsDataTx",
+  "label": "Auto TX GPS Data TX",
+  "menu": "632",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/002-dv_AutoTxGpsDataTx.png",
+  "ok": true
+ },
+ {
+  "id": "dv.CallsignAnnounceRxNotification",
+  "label": "Callsign Announce RX Notification",
+  "menu": "644",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/003-dv_CallsignAnnounceRxNotification.png",
+  "ok": true
+ },
+ {
+  "id": "dv.DataFrameOutputTxRx",
+  "label": "Data Frame Output TX RX",
+  "menu": "618",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-001-dv_DataFrameOutputTxRx.png",
+  "ok": true
+ },
+ {
+  "id": "dv.DataTxEndTimingTxRx",
+  "label": "Data TX End Timing TX RX",
+  "menu": "614",
+  "type": "select",
+  "risk": "high",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/005-dv_DataTxEndTimingTxRx.png",
+  "ok": true
+ },
+ {
+  "id": "dv.DeviceNameDvGateway",
+  "label": "Device Name DV Gateway",
+  "menu": "654",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/006-dv_DeviceNameDvGateway.png",
+  "ok": true
+ },
+ {
+  "id": "dv.DirectReplyTxRx",
+  "label": "Direct Reply TX RX",
+  "menu": "612",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/007-dv_DirectReplyTxRx.png",
+  "ok": true
+ },
+ {
+  "id": "dv.DisplayHoldTimeRxNotification",
+  "label": "Display Hold Time RX Notification",
+  "menu": "643",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/008-dv_DisplayHoldTimeRxNotification.png",
+  "ok": true
+ },
+ {
+  "id": "dv.DisplayMethodRxNotification",
+  "label": "Display Method RX Notification",
+  "menu": "640",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-002-dv_DisplayMethodRxNotification.png",
+  "ok": true
+ },
+ {
+  "id": "dv.DualDisplaySizeRxNotification",
+  "label": "Dual Display Size RX Notification",
+  "menu": "642",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/010-dv_DualDisplaySizeRxNotification.png",
+  "ok": true
+ },
+ {
+  "id": "dv.EmrVolumeLevelTxRx",
+  "label": "EMR Volume Level TX RX",
+  "menu": "615",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-003-dv_EmrVolumeLevelTxRx.png",
+  "ok": true
+ },
+ {
+  "id": "dv.FmAutoDetOnDvTxRx",
+  "label": "FM Auto Det On DV TX RX",
+  "menu": "617",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/012-dv_FmAutoDetOnDvTxRx.png",
+  "ok": true
+ },
+ {
+  "id": "dv.GpsInfoInFrameGpsDataTx",
+  "label": "GPS Info In Frame GPS Data TX",
+  "menu": "630",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/013-dv_GpsInfoInFrameGpsDataTx.png",
+  "ok": true
+ },
+ {
+  "id": "dv.MyCallsignSelectDvGateway",
+  "label": "My Callsign Select DV Gateway",
+  "menu": "651",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-004-dv_MyCallsignSelectDvGateway.png",
+  "ok": true
+ },
+ {
+  "id": "dv.MyDvMessageSelect",
+  "label": "My DV Message Select",
+  "menu": "611",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/015-dv_MyDvMessageSelect.png",
+  "ok": true
+ },
+ {
+  "id": "dv.RPT1DvGateway",
+  "label": "RPT1 DV Gateway",
+  "menu": "652",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/016-dv_RPT1DvGateway.png",
+  "ok": true
+ },
+ {
+  "id": "dv.RPT2DvGateway",
+  "label": "RPT2 DV Gateway",
+  "menu": "653",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/017-dv_RPT2DvGateway.png",
+  "ok": true
+ },
+ {
+  "id": "dv.RxAfcTxRx",
+  "label": "RX Afc TX RX",
+  "menu": "616",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/018-dv_RxAfcTxRx.png",
+  "ok": true
+ },
+ {
+  "id": "dv.SentenceGpsDataTx_Aprs",
+  "label": "Sentence GPS Data Tx_Aprs",
+  "menu": "631",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/019-dv_SentenceGpsDataTx_Aprs.png",
+  "ok": true
+ },
+ {
+  "id": "dv.SentenceGpsDataTx_Gpgga",
+  "label": "Sentence GPS Data Tx_Gpgga",
+  "menu": "631",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/020-dv_SentenceGpsDataTx_Gpgga.png",
+  "ok": true
+ },
+ {
+  "id": "dv.SentenceGpsDataTx_Gpgll",
+  "label": "Sentence GPS Data Tx_Gpgll",
+  "menu": "631",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-005-dv_SentenceGpsDataTx_Gpgll.png",
+  "ok": true
+ },
+ {
+  "id": "dv.SentenceGpsDataTx_Gpgsa",
+  "label": "Sentence GPS Data Tx_Gpgsa",
+  "menu": "631",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/022-dv_SentenceGpsDataTx_Gpgsa.png",
+  "ok": true
+ },
+ {
+  "id": "dv.SentenceGpsDataTx_Gpgsv",
+  "label": "Sentence GPS Data Tx_Gpgsv",
+  "menu": "631",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-006-dv_SentenceGpsDataTx_Gpgsv.png",
+  "ok": true
+ },
+ {
+  "id": "dv.SentenceGpsDataTx_Gprmc",
+  "label": "Sentence GPS Data Tx_Gprmc",
+  "menu": "631",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/024-dv_SentenceGpsDataTx_Gprmc.png",
+  "ok": true
+ },
+ {
+  "id": "dv.SentenceGpsDataTx_Gpvtg",
+  "label": "Sentence GPS Data Tx_Gpvtg",
+  "menu": "631",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-007-dv_SentenceGpsDataTx_Gpvtg.png",
+  "ok": true
+ },
+ {
+  "id": "dv.SingleDisplaySizeRxNotification",
+  "label": "Single Display Size RX Notification",
+  "menu": "641",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/026-dv_SingleDisplaySizeRxNotification.png",
+  "ok": true
+ },
+ {
+  "id": "dv.StandbyBeepRxNotification",
+  "label": "Standby Beep RX Notification",
+  "menu": "645",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-008-dv_StandbyBeepRxNotification.png",
+  "ok": true
+ }
+]

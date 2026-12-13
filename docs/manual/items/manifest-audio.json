@@ -1,0 +1,173 @@
+[
+ {
+  "id": "radio.Balance",
+  "label": "Balance",
+  "menu": "910",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/001-radio_Balance.png",
+  "ok": true
+ },
+ {
+  "id": "radio.Beep",
+  "label": "Beep",
+  "menu": "914",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/002-radio_Beep.png",
+  "ok": true
+ },
+ {
+  "id": "radio.BeepVolume",
+  "label": "Beep Volume",
+  "menu": "915",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/003-radio_BeepVolume.png",
+  "ok": true
+ },
+ {
+  "id": "radio.CallsignReadout",
+  "label": "Callsign Readout",
+  "menu": "919",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/004-radio_CallsignReadout.png",
+  "ok": true
+ },
+ {
+  "id": "radio.RxEqLevel04",
+  "label": "RX EQ Level 04",
+  "menu": "913",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/005-radio_RxEqLevel04.png",
+  "ok": true
+ },
+ {
+  "id": "radio.RxEqLevel08",
+  "label": "RX EQ Level 08",
+  "menu": "913",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/006-radio_RxEqLevel08.png",
+  "ok": true
+ },
+ {
+  "id": "radio.RxEqLevel16",
+  "label": "RX EQ Level 16",
+  "menu": "913",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/007-radio_RxEqLevel16.png",
+  "ok": true
+ },
+ {
+  "id": "radio.RxEqLevel32",
+  "label": "RX EQ Level 32",
+  "menu": "913",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/008-radio_RxEqLevel32.png",
+  "ok": true
+ },
+ {
+  "id": "radio.RxEqLevel64",
+  "label": "RX EQ Level 64",
+  "menu": "913",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/009-radio_RxEqLevel64.png",
+  "ok": true
+ },
+ {
+  "id": "radio.RxEqualizer",
+  "label": "RX Equalizer",
+  "menu": "911",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/010-radio_RxEqualizer.png",
+  "ok": true
+ },
+ {
+  "id": "radio.TxEqLevel04",
+  "label": "TX EQ Level 04",
+  "menu": "912",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/011-radio_TxEqLevel04.png",
+  "ok": true
+ },
+ {
+  "id": "radio.TxEqLevel08",
+  "label": "TX EQ Level 08",
+  "menu": "912",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/012-radio_TxEqLevel08.png",
+  "ok": true
+ },
+ {
+  "id": "radio.TxEqLevel16",
+  "label": "TX EQ Level 16",
+  "menu": "912",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/013-radio_TxEqLevel16.png",
+  "ok": true
+ },
+ {
+  "id": "radio.TxEqLevel32",
+  "label": "TX EQ Level 32",
+  "menu": "912",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/014-radio_TxEqLevel32.png",
+  "ok": true
+ },
+ {
+  "id": "radio.TxEqualizerDv",
+  "label": "TX Equalizer DV",
+  "menu": "911",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/015-radio_TxEqualizerDv.png",
+  "ok": true
+ },
+ {
+  "id": "radio.TxEqualizerFmNfm",
+  "label": "TX Equalizer FM Nfm",
+  "menu": "911",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/016-radio_TxEqualizerFmNfm.png",
+  "ok": true
+ },
+ {
+  "id": "radio.VoiceAnnounce",
+  "label": "Voice Announce",
+  "menu": "916",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/017-radio_VoiceAnnounce.png",
+  "ok": true
+ },
+ {
+  "id": "radio.VoiceAnnounceVolume",
+  "label": "Voice Announce Volume",
+  "menu": "917",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/018-radio_VoiceAnnounceVolume.png",
+  "ok": true
+ },
+ {
+  "id": "radio.VoiceGuidanceSpeed",
+  "label": "Voice Guidance Speed",
+  "menu": "918",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/019-radio_VoiceGuidanceSpeed.png",
+  "ok": true
+ }
+]
