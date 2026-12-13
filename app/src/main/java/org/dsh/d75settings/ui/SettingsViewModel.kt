@@ -127,7 +127,12 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
                     simulateVerifyFailure = p.simulateVerifyFailure,
                 )
             }
-            if (firstRun) prefsRepo.setInitialized(true)
+            if (firstRun) {
+                // Persist the seeded defaults too — otherwise the next launch reads an
+                // empty favorites set (initialized=true, favorites never written).
+                prefsRepo.setFavorites(DEFAULT_FAVORITES)
+                prefsRepo.setInitialized(true)
+            }
         }
     }
 
@@ -328,6 +333,13 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
     fun requestApply() {
         val st = _ui.value
         if (st.applying) return
+        if (btGuardBlocked()) {
+            showMessage(
+                "Refusing: turning Bluetooth off would drop this Bluetooth session. Use USB or keep it on.",
+                MessageKind.ERR,
+            )
+            return
+        }
         val ids = st.staged.keys.toList()
         if (ids.isEmpty()) return
         val hasHigh = ids.any { byId[it]?.isHighRisk() == true }
@@ -343,9 +355,8 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
 
     /** True when a BluetoothOnOff=off change is staged AND the session runs over Bluetooth. */
     fun btGuardBlocked(): Boolean {
-        // M1 transport is MOCK, never Bluetooth, so this is always false today; the guard
-        // becomes live in M4 when BtSppTransport lands (PLAN §1 special guard).
-        val transportIsBluetooth = false
+        // Live in M4: the active transport is Bluetooth when values came over SPP.
+        val transportIsBluetooth = _ui.value.transport == "BT"
         val staged = _ui.value.staged["radio.BluetoothOnOff"]
         return transportIsBluetooth && staged is Value.Flag && !staged.v
     }

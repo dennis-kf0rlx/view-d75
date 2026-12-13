@@ -93,7 +93,7 @@ fun SettingsScreen(vm: SettingsViewModel) {
             reading = ui.readingBridge,
         )
 
-        if (!ui.bannerDismissed) {
+        if (!ui.bannerDismissed && ui.transport == "MOCK") {
             ProtoBanner(onDismiss = { vm.dismissBanner() })
         }
 
@@ -576,7 +576,11 @@ private fun StatusBar(ui: SettingsUiState) {
         )
         Spacer(Modifier.width(8.dp))
         if (ui.bridgeConnected) {
-            Text("Radio: connected (bridge)", color = D75Text2, fontSize = 12.sp)
+            Text(
+                if (ui.transport == "BT") "Radio: connected (Bluetooth SPP)" else "Radio: connected (bridge)",
+                color = D75Text2,
+                fontSize = 12.sp,
+            )
             Spacer(Modifier.width(6.dp))
             Text(ui.bridgeInfo, color = D75Text3, fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
         } else {
