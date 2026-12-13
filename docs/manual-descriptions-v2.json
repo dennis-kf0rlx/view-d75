@@ -286,7 +286,7 @@
  },
  "dv.DataFrameOutputTxRx": {
   "what": "Selects which received D-STAR digital data is output from the USB connector (also outputtable via Bluetooth per Menu 984) \u2014 for feeding digital-mode software. All: all received data is transferred. Related to DSQ: only data linked to the Callsign/Code squelch is transferred, and nothing is output while the audio is muted by that squelch. DATA Mode: data is output only while the radio is in data-communication mode.",
-  "input": "Pick All, Related to DSQ, or DATA Mode (Menu No. 618).",
+  "input": "Options: All, Linked DSQ, Linked Data Mode (Menu No. 618).",
   "ref": "TH-D75E User Manual (TH-D75A/E, B5A-4505-00-01) https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf p.16-10 'DATA FRAME OUTPUT'"
  },
  "dv.DataTxEndTimingTxRx": {
@@ -477,7 +477,7 @@
  "aprs.BeaconType": {
   "what": "A raw 0/1 byte exposed by the console as 'Beacon Type' with no matching menu number in the TH-D75 user manual; the meaning of the two values is unverified. On older Kenwood APRS radios (TM-D710/RC-D710, Menu 600) 'Beacon Type' selects the APRS or NAVITRA beacon format, and the TH-D75 manual only mentions NAVITRA in passing \u2014 e.g. 'When the beacon type is [NAVITRA], this information will not appear on the display' under Altitude Information, plus NAVITRA as a station-list filter type. Leave this setting alone unless you have confirmed on the radio what the raw values do.",
   "input": "Raw byte 0 or 1 (console-only; no radio menu). Value meanings unverified \u2014 do not write without confirming on the radio.",
-  "ref": "unverified \u2014 TH-D75E User Manual has no 'Beacon Type' menu; NAVITRA mention p.14-14 (https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf); TM-D710 manual Menu 600 'BEACON TYPE \u2014 APRS/NAVITRA' (http://aprs.qrz.ru/hard/tm-d710/d/tm-d710-v2.pdf)"
+  "ref": "unverified \u2014 TH-D75E User Manual has no 'Beacon Type' menu; NAVITRA mention p.14-14 (https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf); TM-D710 manual Menu 600 'BEACON TYPE \u2014 APRS/NAVITRA' (https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf)"
  },
  "aprs.BulletinGroup": {
   "what": "Bulletin group codes filter which APRS bulletins you receive: once you program one or more codes, bulletins addressed to groups that do not use any of your codes are not received (Menu No. 595). Up to 6 codes can be programmed, each up to 5 characters, separated by commas \u2014 which matches the console's 35-character field (6 x 5 chars + 5 commas).",
@@ -567,12 +567,12 @@
  "aprs.InterruptDisplayArea": {
   "what": "The screen area used to show received APRS notifications, e.g. incoming messages (Menu No. 573). One Line shows the notification in a single line, Entire Display fills the screen while the notification is active, and Entire Always keeps the full-screen notification display; with these modes set the radio also shows indicators such as nM (new message), oM (message to another station) and rM (message rejected, memory full).",
   "input": "Select One Line, Entire Display, or Entire Always (Menu No. 573).",
-  "ref": "TH-D75 manual (Kenwood PDF) 'APRS \u2013 Notification: 573 Display Area \u2014 Received notification display area \u2014 Entire Always/Entire Display/One Line' + message-indicator table (https://manuals.jvckenwood.com/download/files/B5A-4729-00_00.pdf)"
+  "ref": "TH-D75 manual (Kenwood PDF) 'APRS \u2013 Notification: 573 Display Area \u2014 Received notification display area \u2014 Entire Always/Entire Display/One Line' + message-indicator table (https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf)"
  },
  "aprs.InterruptDisplayTime": {
   "what": "How long the received-APRS-notification interrupt display stays on screen before the radio returns to the normal display (Menu No. 574). Infinite keeps the notification displayed until you dismiss it.",
   "input": "Select 3, 5, 10, 20, 30 or 60 seconds, or Infinite (Menu No. 574).",
-  "ref": "TH-D75 manual (Kenwood PDF) '574 Interrupt Time \u2014 RX notification display time \u2014 3/5/10/20/30/60 [sec]/Infinite' (https://manuals.jvckenwood.com/download/files/B5A-4729-00_00.pdf)"
+  "ref": "TH-D75 manual (Kenwood PDF) '574 Interrupt Time \u2014 RX notification display time \u2014 3/5/10/20/30/60 [sec]/Infinite' (https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf)"
  },
  "aprs.LowSpeedSpeed": {
   "what": "The SmartBeaconing low-speed threshold (Menu No. 530). When your speed drops below this value, position beacons are transmitted at the Slow Rate interval (Menu No. 531) \u2014 e.g. fewer beacons while parked or moving slowly.",
@@ -592,12 +592,12 @@
  "aprs.NavitraGroupCode": {
   "what": "The 3-character group code used with Navitra group operation (APRS menu; no menu number recorded in the console catalog). NAVITRA is the data-communication system Kenwood proposed for the Japanese market (Navitra stations send $PNTS-format packets), and the TH-D75 supports Navitra reception only \u2014 this code selects/identifies the Navitra group for group messages; exact TH-D75 behavior not documented in the evidence (unverified).",
   "input": "Text, up to 3 characters (e.g. the 3-character code of your Navitra group; format example unverified).",
-  "ref": "TM-D710 'NAVITRA Group Code' precedent (http://www.rtsystems.us/downloads/helpfiles/TMD710.pdf); TH-D75 Navitra receive-only note (https://manuals.jvckenwood.com/download/files/B5A-4719-00_00.pdf); TH-D75 details unverified"
+  "ref": "TM-D710 'NAVITRA Group Code' precedent (http://www.rtsystems.us/downloads/helpfiles/TMD710.pdf); TH-D75 Navitra receive-only note (https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf); TH-D75 details unverified"
  },
  "aprs.NavitraGroupModeOnOff": {
   "what": "Turns Navitra group mode on or off: when On, the radio handles Navitra traffic in group mode using the Navitra Group Code (see the adjacent setting). The TH-D75 manual states the radio supports Navitra reception only (no Navitra transmission), so in practice this governs group handling of received Navitra traffic \u2014 exact behavior not documented in the evidence (unverified).",
   "input": "Toggle On/Off (APRS menu; no menu number recorded in the console catalog).",
-  "ref": "TH-D75 Japanese manual: '\u672c\u6a5f\u306f\u30ca\u30d3\u30c8\u30e9\u306e\u53d7\u4fe1\u306e\u307f\u306b\u5bfe\u5fdc\u3057\u3066\u304a\u308a\u3001\u9001\u4fe1\u306b\u306f\u5bfe\u5fdc\u3057\u3066\u3044\u307e\u305b\u3093' (Navitra receive-only) (https://manuals.jvckenwood.com/download/files/B5A-4719-00_00.pdf); TM-D710 'NAVITRA Group Mode' precedent (http://www.rtsystems.us/downloads/helpfiles/TMD710.pdf)"
+  "ref": "TH-D75 Japanese manual: '\u672c\u6a5f\u306f\u30ca\u30d3\u30c8\u30e9\u306e\u53d7\u4fe1\u306e\u307f\u306b\u5bfe\u5fdc\u3057\u3066\u304a\u308a\u3001\u9001\u4fe1\u306b\u306f\u5bfe\u5fdc\u3057\u3066\u3044\u307e\u305b\u3093' (Navitra receive-only) (https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf); TM-D710 'NAVITRA Group Mode' precedent (http://www.rtsystems.us/downloads/helpfiles/TMD710.pdf)"
  },
  "aprs.NavitraMessageSelect": {
   "what": "Selects one of five preset Navitra messages (0\u20134) for use with Navitra messaging. Neither the manual evidence nor the console docs document the contents or mapping of the five slots \u2014 presumably a choice among built-in Navitra message templates (precedent: TM-D710 'NAVITRA Messages'); marked unverified.",
@@ -747,12 +747,12 @@
  "aprs.TurnSlopeDegSpeed": {
   "what": "A SmartBeaconing parameter that adjusts the sensitivity of turn detection \u2014 how sharply speed/heading must change for the radio to register a turn (higher values detect turns more readily). The manual text available does not define the algorithm, so the exact effect is unverified.",
   "input": "Enter 1\u2013255 (Menu No. 534), e.g. 26 (the default on comparable SmartBeaconing implementations).",
-  "ref": "unverified (Menu No. 534; SmartBeaconing context from TH-D75E User Manual p.78 'Setting SmartBeaconing' and Yaesu FTM-310 SmartBeaconing reference, https://www.yaesu.com/Files/DFDF4D53-1B78-7375-E6C7A6E4B192BE13/FTM-310DR_DE_APRS_ENG_2510-A.pdf)"
+  "ref": "unverified (Menu No. 534; SmartBeaconing context from TH-D75E User Manual p.78 'Setting SmartBeaconing' and Yaesu FTM-310 SmartBeaconing reference, https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf)"
  },
  "aprs.TurnTimeTime": {
   "what": "A SmartBeaconing parameter tied to turn-triggered beaconing, in seconds; the TH-D75A manual's congestion guidance ('increase the Turn Time setting \u2026 to prevent unnecessary relaying of beacons') suggests it controls how turn-triggered fast-rate behaviour is held back or limited. Exact semantics are not documented in the available evidence \u2014 unverified.",
   "input": "Enter 5\u2013180 seconds (Menu No. 535), e.g. 30.",
-  "ref": "JVC/Kenwood TH-D75A manual 'Configuring SmartBeaconing' (https://manuals.jvckenwood.com/download/files/B5A-4729-00_00.pdf); Menu No. 535"
+  "ref": "JVC/Kenwood TH-D75A manual 'Configuring SmartBeaconing' (https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf); Menu No. 535"
  },
  "aprs.TxBeepOnOff": {
   "what": "Toggles the confirmation beep that sounds when the radio transmits a beacon. Per the TH-D74E manual (same menu No.), with On a beep sounds when a beacon is transmitted via [PTT] or transmitted automatically \u2014 including when an auto-reply message is sent \u2014 while Off transmits silently; Kenwood's SmartBeaconing instructions recommend On so you can hear beacon transmissions without watching the screen.",
@@ -965,12 +965,12 @@
   "ref": "TH-D75A/E In-Depth Manual \u00a75.11.2 'Group Link Scan' (https://www.kenwood.com/i/products/info/amateur/pdf/TH-D75AE_IDM.pdf); value mapping unverified"
  },
  "radio.GroupLink12": {
-  "what": "One of the 14 Group Link slots (Menu No. 203) used by Group Link Scan: holding [MHz] scans only the memory groups linked here. The console lists valid values 0\u201329 plus 255; the manual does not document the mapping (likely group numbers vs. an 'unlinked' value), so confirm on the radio before relying on it.",
+  "what": "One of the 30 Group Link slots (Menu No. 203) used by Group Link Scan: holding [MHz] scans only the memory groups linked here. The console lists valid values 0\u201329 plus 255; the manual does not document the mapping (likely group numbers vs. an 'unlinked' value), so confirm on the radio before relying on it.",
   "input": "Enter a group-link value 0\u201329 or 255 (Menu No. 203, slot 12); meaning of each value unverified.",
   "ref": "TH-D75A/E In-Depth Manual \u00a75.11.2 'Group Link Scan' (https://www.kenwood.com/i/products/info/amateur/pdf/TH-D75AE_IDM.pdf); value mapping unverified"
  },
  "radio.GroupLink13": {
-  "what": "The last of the 14 Group Link slots (Menu No. 203) used by Group Link Scan: holding [MHz] scans only the memory groups linked here. The console lists valid values 0\u201329 plus 255; the manual does not document the mapping (likely group numbers vs. an 'unlinked' value), so confirm on the radio before relying on it.",
+  "what": "The last of the 30 Group Link slots (Menu No. 203) used by Group Link Scan: holding [MHz] scans only the memory groups linked here. The console lists valid values 0\u201329 plus 255; the manual does not document the mapping (likely group numbers vs. an 'unlinked' value), so confirm on the radio before relying on it.",
   "input": "Enter a group-link value 0\u201329 or 255 (Menu No. 203, slot 13); meaning of each value unverified.",
   "ref": "TH-D75A/E In-Depth Manual \u00a75.11.2 'Group Link Scan' (https://www.kenwood.com/i/products/info/amateur/pdf/TH-D75AE_IDM.pdf); value mapping unverified"
  },
@@ -1252,17 +1252,17 @@
  "radio.Vox": {
   "what": "Turns VOX (voice-operated exchange/transmit) on or off: when On, the radio keys the transmitter when it detects your voice, so you can transmit hands-free without pressing PTT \u2014 handy with a headset, but it can also key the radio on background noise. VOX cannot be operated from a Bluetooth headset (PTT is not available there).",
   "input": "Toggle On/Off (Menu No. 150).",
-  "ref": "TH-D75E menu configuration table \u2014 '150 VOX \u2014 Off/On' (https://www.pmr-funkgeraete.de/media/products/15802_bedienungsanleitung-kenwood-th-d75e-deutsch.pdf); Kenwood menu configuration sheet lists 'Off/On (AF)/On (Data)' variants (https://manuals.jvckenwood.com/download/files/B5A-4729-00_00.pdf) \u2014 variant support on the TH-D75 unverified; TH-D75A/E IDM \u00a75.12 Bluetooth headset note (https://www.kenwood.com/i/products/info/amateur/pdf/TH-D75AE_IDM.pdf)"
+  "ref": "TH-D75E menu configuration table \u2014 '150 VOX \u2014 Off/On' (https://www.pmr-funkgeraete.de/media/products/15802_bedienungsanleitung-kenwood-th-d75e-deutsch.pdf); Kenwood menu configuration sheet lists 'Off/On (AF)/On (Data)' variants (https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf) \u2014 variant support on the TH-D75 unverified; TH-D75A/E IDM \u00a75.12 Bluetooth headset note (https://www.kenwood.com/i/products/info/amateur/pdf/TH-D75AE_IDM.pdf)"
  },
  "radio.VoxDelay": {
   "what": "Sets how long transmission continues after your voice drops while VOX is On \u2014 it keeps TX open briefly so the ends of sentences aren't clipped. Longer delays stay on transmit longer (more battery drain and channel occupancy); too short and words get cut off.",
   "input": "Select 250, 500, 750, 1000, 1500, 2000, or 3000 ms (Menu No. 152).",
-  "ref": "Kenwood menu configuration sheet \u2014 'Delay \u2014 VOX delay time \u2014 250/500/750/1000/1500/2000/3000 [ms]' (Menu No. 152) (https://manuals.jvckenwood.com/download/files/B5A-4729-00_00.pdf)"
+  "ref": "Kenwood menu configuration sheet \u2014 'Delay \u2014 VOX delay time \u2014 250/500/750/1000/1500/2000/3000 [ms]' (Menu No. 152) (https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf)"
  },
  "radio.VoxGain": {
   "what": "Sets the VOX sensitivity \u2014 the audio level at which your voice keys the transmitter. Higher gain reacts to quieter voices but also to background noise; lower gain requires louder speech. The Kenwood configuration sheet lists the range as 0\u20134\u20139 (default 4).",
   "input": "Select 0 to 9 (Menu No. 151).",
-  "ref": "Kenwood menu configuration sheet \u2014 'Gain \u2014 VOX gain level \u2014 0 - 4 - 9' (Menu No. 151) (https://manuals.jvckenwood.com/download/files/B5A-4729-00_00.pdf)"
+  "ref": "Kenwood menu configuration sheet \u2014 'Gain \u2014 VOX gain level \u2014 0 - 4 - 9' (Menu No. 151) (https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf)"
  },
  "radio.VoxTxOnBusy": {
   "what": "Not documented in the available manual evidence. From its name ('VOX on busy') it relates to VOX behavior when the channel/frequency is busy \u2014 e.g. whether VOX may transmit into a busy channel \u2014 but the exact effect is unverified, so treat it with caution.",
