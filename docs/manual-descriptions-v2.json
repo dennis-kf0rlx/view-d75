@@ -281,7 +281,7 @@
  },
  "dv.CallsignAnnounceRxNotification": {
   "what": "Announces the callsign of a station by voice when a D-STAR signal is received, so you know who is calling without looking at the screen. Off: no announce. Kerchunk: announces when the reception is within 2 seconds (short access attempt). Except Kerchunk: announces when the reception is over 2 seconds. My Station Only: announces only calls to your station. All: announces every reception. With the Kerchunk-type options the radio also announces repeater accessibility ('Available to access the repeater.' / 'Not available\u2026'). Caveats: operates regardless of the Voice Guidance mode (Menu 916); nothing is announced when reception is muted by Callsign/Code squelch, and the callsign memo is not announced.",
-  "input": "Pick Off, Kerchunk, Except Kerchunk, My Station Only, or All (Menu No. 644).",
+  "input": "Pick Off, Kerchunk, Except Kerchunk, My Station, or All (Menu No. 644).",
   "ref": "TH-D75E User Manual (TH-D75A/E, B5A-4505-00-01) https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf p.16-12 'CALLSIGN ANNOUNCE' + p.23-2 notes; TH-D75A/E In-Depth Manual https://www.kenwood.com/i/products/info/amateur/pdf/TH-D75AE_IDM.pdf \u00a74.3.1.3 (kerchunk announce)"
  },
  "dv.DataFrameOutputTxRx": {
@@ -945,22 +945,22 @@
   "ref": "Kenwood TH-D75 User Manual 'Setting the Grid Square Format' \u2014 Menu No. 974, options and descriptions (https://www.manualowl.com/m/Kenwood/TH-D75/Manual/726626?page=52)"
  },
  "radio.GroupLink0": {
-  "what": "One of the 14 Group Link slots (Menu No. 203) used by Group Link Scan: holding [MHz] starts a scan of only the memory groups linked here, instead of all memories. E.g. linking the groups holding 144 MHz and 430 MHz channels scans only those bands. The console lists valid values 0\u201329 plus 255; the manual does not document the mapping (likely group numbers vs. an 'unlinked' value), so confirm on the radio before relying on it.",
+  "what": "One of the 30 Group Link slots (Menu No. 203) used by Group Link Scan: holding [MHz] starts a scan of only the memory groups linked here, instead of all memories. E.g. linking the groups holding 144 MHz and 430 MHz channels scans only those bands. The console lists valid values 0\u201329 plus 255; the manual does not document the mapping (likely group numbers vs. an 'unlinked' value), so confirm on the radio before relying on it.",
   "input": "Enter a group-link value 0\u201329 or 255 (Menu No. 203, slot 0); meaning of each value unverified.",
   "ref": "TH-D75A/E In-Depth Manual \u00a75.11.2 'Group Link Scan' \u2014 'scanning of only the memory groups linked via Menu No. 203' (https://www.kenwood.com/i/products/info/amateur/pdf/TH-D75AE_IDM.pdf); value mapping unverified"
  },
  "radio.GroupLink1": {
-  "what": "One of the 14 Group Link slots (Menu No. 203) used by Group Link Scan: holding [MHz] scans only the memory groups linked here. E.g. linking the 144 MHz and 430 MHz groups restricts the scan to those bands. The console lists valid values 0\u201329 plus 255; the manual does not document the mapping (likely group numbers vs. an 'unlinked' value), so confirm on the radio.",
+  "what": "One of the 30 Group Link slots (Menu No. 203) used by Group Link Scan: holding [MHz] scans only the memory groups linked here. E.g. linking the 144 MHz and 430 MHz groups restricts the scan to those bands. The console lists valid values 0\u201329 plus 255; the manual does not document the mapping (likely group numbers vs. an 'unlinked' value), so confirm on the radio.",
   "input": "Enter a group-link value 0\u201329 or 255 (Menu No. 203, slot 1); meaning of each value unverified.",
   "ref": "TH-D75A/E In-Depth Manual \u00a75.11.2 'Group Link Scan' (https://www.kenwood.com/i/products/info/amateur/pdf/TH-D75AE_IDM.pdf); value mapping unverified"
  },
  "radio.GroupLink10": {
-  "what": "One of the 14 Group Link slots (Menu No. 203) used by Group Link Scan: holding [MHz] scans only the memory groups linked here. The console lists valid values 0\u201329 plus 255; the manual does not document the mapping (likely group numbers vs. an 'unlinked' value), so confirm on the radio before relying on it.",
+  "what": "One of the 30 Group Link slots (Menu No. 203) used by Group Link Scan: holding [MHz] scans only the memory groups linked here. The console lists valid values 0\u201329 plus 255; the manual does not document the mapping (likely group numbers vs. an 'unlinked' value), so confirm on the radio before relying on it.",
   "input": "Enter a group-link value 0\u201329 or 255 (Menu No. 203, slot 10); meaning of each value unverified.",
   "ref": "TH-D75A/E In-Depth Manual \u00a75.11.2 'Group Link Scan' (https://www.kenwood.com/i/products/info/amateur/pdf/TH-D75AE_IDM.pdf); value mapping unverified"
  },
  "radio.GroupLink11": {
-  "what": "One of the 14 Group Link slots (Menu No. 203) used by Group Link Scan: holding [MHz] scans only the memory groups linked here. The console lists valid values 0\u201329 plus 255; the manual does not document the mapping (likely group numbers vs. an 'unlinked' value), so confirm on the radio before relying on it.",
+  "what": "One of the 30 Group Link slots (Menu No. 203) used by Group Link Scan: holding [MHz] scans only the memory groups linked here. The console lists valid values 0\u201329 plus 255; the manual does not document the mapping (likely group numbers vs. an 'unlinked' value), so confirm on the radio before relying on it.",
   "input": "Enter a group-link value 0\u201329 or 255 (Menu No. 203, slot 11); meaning of each value unverified.",
   "ref": "TH-D75A/E In-Depth Manual \u00a75.11.2 'Group Link Scan' (https://www.kenwood.com/i/products/info/amateur/pdf/TH-D75AE_IDM.pdf); value mapping unverified"
  },
@@ -1165,7 +1165,7 @@
   "ref": "unverified (menu number 134 per the console catalog)"
  },
  "radio.QsoLog": {
-  "what": "Turns logging of communication (QSO) history to the microSD card on or off: with On, each transmission made on PTT is recorded and the files are named with a timestamp (e.g. 20240512_125303.csv). The In-Depth Manual lists the QSO Log among the microSD recording types (tab-delimited files, up to 4000).",
+  "what": "Turns logging of communication (QSO) history to the microSD card on or off: with On, each transmission made on PTT is recorded and the files are named with a timestamp (e.g. 20240512_125303.tsv). The In-Depth Manual lists the QSO Log among the microSD recording types (tab-delimited .tsv files, up to 4000).",
   "input": "Toggle On/Off (Menu No. 180); recording starts on PTT press when On.",
   "ref": "TH-D75E User Manual 'QSO LOG' (Menu No. 180) (https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf); TH-D75A/E IDM \u00a75.14.1 'Recording Data' (https://www.kenwood.com/i/products/info/amateur/pdf/TH-D75AE_IDM.pdf)"
  },
@@ -1250,7 +1250,7 @@
   "ref": "unverified (menu number per the console catalog; no manual text found in the available evidence)"
  },
  "radio.Vox": {
-  "what": "Turns VOX (voice-operated exchange/transmit) on or off: when On, the radio keys the transmitter when it detects your voice, so you can transmit hands-free without pressing PTT \u2014 handy with a headset, but it can also key the radio on background noise. VOX cannot be operated from a Bluetooth headset (PTT is not available there).",
+  "what": "Turns VOX (voice-operated transmit) on or off: when On, the radio keys the transmitter when it detects your voice, so you can transmit hands-free without pressing PTT \u2014 handy with a headset, but it can also key the radio on background noise. VOX is the one transmission path allowed from a Bluetooth headset; other Bluetooth transmission is blocked.",
   "input": "Toggle On/Off (Menu No. 150).",
   "ref": "TH-D75E menu configuration table \u2014 '150 VOX \u2014 Off/On' (https://www.pmr-funkgeraete.de/media/products/15802_bedienungsanleitung-kenwood-th-d75e-deutsch.pdf); Kenwood menu configuration sheet lists 'Off/On (AF)/On (Data)' variants (https://dl-nordwest.com/wp-content/uploads/2024/02/B5A-4505-00_01_EN.pdf) \u2014 variant support on the TH-D75 unverified; TH-D75A/E IDM \u00a75.12 Bluetooth headset note (https://www.kenwood.com/i/products/info/amateur/pdf/TH-D75AE_IDM.pdf)"
  },
