@@ -164,7 +164,7 @@ fun AboutDialog(vm: SettingsViewModel, ui: SettingsUiState) {
                     color = D75Text2, fontSize = 15.sp,
                 )
                 Text(
-                    "Created, directed and supervised by Dennis Hill (KF0RLX).",
+                    "Created, directed and supervised by Dennis Hill (KF0RLX). Human review and testing by Dennis Hill (KF0RLX).",
                     color = D75Text2, fontSize = 15.sp,
                 )
                 Text(
