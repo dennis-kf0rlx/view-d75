@@ -1,6 +1,6 @@
 # view-d75 — short user guide
 
-TH-D75 settings on Android. Version 0.1.0. Screenshots: Moto Stylus 5G (2022),
+TH-D75 settings on Android. Version 0.1.1. Screenshots: Moto Stylus 5G (2022),
 TH-D75 firmware 1.03 over Bluetooth SPP, 2026-12-14.
 
 The full manual — install, pairing, using the app, and one page per setting with
