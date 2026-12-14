@@ -159,6 +159,18 @@ fun AboutDialog(vm: SettingsViewModel, ui: SettingsUiState) {
                     "Tested on TH-D75 firmware 1.03.",
                     color = D75Text3, fontSize = 14.sp,
                 )
+                Text(
+                    "Written by DSH models: DeepSeek v4.1-Flash and local Qwen4-35B-A3B (c3).",
+                    color = D75Text2, fontSize = 15.sp,
+                )
+                Text(
+                    "Created, directed and supervised by Dennis Hill (KF0RLX).",
+                    color = D75Text2, fontSize = 15.sp,
+                )
+                Text(
+                    "MIT License. Provided as-is, without warranty of any kind. Use at your own risk.",
+                    color = D75Text3, fontSize = 14.sp,
+                )
             }
         },
         confirmButton = {
