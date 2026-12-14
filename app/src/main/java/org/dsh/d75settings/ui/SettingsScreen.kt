@@ -135,7 +135,7 @@ private fun AppTopBar(onOrder: () -> Unit, onAbout: () -> Unit, onRead: () -> Un
         modifier = Modifier
             .fillMaxWidth()
             .background(MaterialTheme.colorScheme.surface)
-            .padding(horizontal = 8.dp, vertical = 6.dp),
+            .padding(horizontal = 4.dp, vertical = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Text(
@@ -143,11 +143,11 @@ private fun AppTopBar(onOrder: () -> Unit, onAbout: () -> Unit, onRead: () -> Un
             color = D75Text,
             fontSize = 23.sp,
             fontWeight = FontWeight.SemiBold,
-            modifier = Modifier.weight(1f).padding(start = 10.dp),
+            modifier = Modifier.weight(1f).padding(start = 4.dp),
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
         )
-        TextButton(onClick = onRead, enabled = !reading) {
+        TextButton(onClick = onRead, enabled = !reading, contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 6.dp, vertical = 2.dp)) {
             Text(
                 text = if (reading) "Reading…" else "Read",
                 color = if (reading) D75Text3 else D75Primary,
@@ -157,7 +157,7 @@ private fun AppTopBar(onOrder: () -> Unit, onAbout: () -> Unit, onRead: () -> Un
         IconButton(onClick = onOrder) {
             Icon(Icons.Filled.Settings, contentDescription = "Section order", tint = D75Text2)
         }
-        TextButton(onClick = onAbout) {
+        TextButton(onClick = onAbout, contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 6.dp, vertical = 2.dp)) {
             Text("About", color = D75Primary, fontWeight = FontWeight.SemiBold)
         }
     }
@@ -195,7 +195,7 @@ private fun SearchField(value: String, onValueChange: (String) -> Unit) {
         modifier = Modifier
             .fillMaxWidth()
             .padding(start = 14.dp, end = 14.dp, top = 10.dp, bottom = 6.dp)
-            .heightIn(min = 56.dp)
+            .heightIn(min = 66.dp)
             .clip(RoundedCornerShape(24.dp))
             .background(D75Surface2)
             .border(1.dp, D75Outline, RoundedCornerShape(24.dp))
@@ -394,7 +394,7 @@ private fun SectionHeader(
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .heightIn(min = 62.dp)
+            .heightIn(min = 74.dp)
             .background(MaterialTheme.colorScheme.background)
             .border(1.dp, D75Outline)
             .clickable(onClick = onClick)
@@ -435,7 +435,7 @@ private fun SubgroupLabel(name: String, count: Int, collapsed: Boolean, onClick:
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .heightIn(min = 44.dp)
+            .heightIn(min = 52.dp)
             .clickable(onClick = onClick)
             .padding(start = 16.dp, end = 16.dp, top = 14.dp, bottom = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -475,10 +475,10 @@ private fun SettingRow(
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .heightIn(min = 62.dp)
+            .heightIn(min = 74.dp)
             .background(MaterialTheme.colorScheme.surface)
             .clickable(onClick = onClick)
-            .padding(start = 20.dp, end = 4.dp, top = 8.dp, bottom = 8.dp),
+            .padding(start = 20.dp, end = 4.dp, top = 10.dp, bottom = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Column(modifier = Modifier.weight(1f)) {
@@ -575,18 +575,18 @@ private fun StatusBar(ui: SettingsUiState) {
                 .background(D75Ok),
         )
         Spacer(Modifier.width(8.dp))
-        if (ui.bridgeConnected) {
-            Text(
-                if (ui.transport == "BT") "Radio: connected (Bluetooth SPP)" else "Radio: connected (bridge)",
-                color = D75Text2,
-                fontSize = 14.5.sp,
-            )
-            Spacer(Modifier.width(6.dp))
-            Text(ui.bridgeInfo, color = D75Text3, fontSize = 14.5.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-        } else {
-            Text("MOCK radio — connected", color = D75Text2, fontSize = 14.5.sp)
-            Spacer(Modifier.width(6.dp))
-            Text("(simulated · BT SPP mock)", color = D75Text3, fontSize = 14.5.sp)
+        Column(modifier = Modifier.weight(1f)) {
+            if (ui.bridgeConnected) {
+                Text(
+                    if (ui.transport == "BT") "Radio: connected (Bluetooth SPP)" else "Radio: connected (bridge)",
+                    color = D75Text2,
+                    fontSize = 14.5.sp,
+                )
+                Text(ui.bridgeInfo, color = D75Text3, fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            } else {
+                Text("MOCK radio — connected", color = D75Text2, fontSize = 14.5.sp)
+                Text("(simulated · BT SPP mock)", color = D75Text3, fontSize = 13.sp)
+            }
         }
     }
 }

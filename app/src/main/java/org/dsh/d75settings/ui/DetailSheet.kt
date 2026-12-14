@@ -317,7 +317,7 @@ private fun SelectControl(setting: CatalogSetting, shown: Value, vm: SettingsVie
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .heightIn(min = 56.dp)
+                    .heightIn(min = 64.dp)
                     .background(
                         if (selected) D75Primary.copy(alpha = 0.12f) else D75Surface2,
                         RoundedCornerShape(12.dp),
@@ -356,7 +356,7 @@ private fun ToggleControl(setting: CatalogSetting, shown: Value, vm: SettingsVie
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .heightIn(min = 64.dp)
+            .heightIn(min = 72.dp)
             .background(D75Surface2, RoundedCornerShape(14.dp))
             .border(1.dp, D75Outline, RoundedCornerShape(14.dp))
             .padding(horizontal = 14.dp, vertical = 8.dp),
@@ -410,7 +410,7 @@ private fun NumberControl(
 private fun StepButton(label: String, onClick: () -> Unit) {
     Box(
         modifier = Modifier
-            .size(width = 60.dp, height = 60.dp)
+            .size(width = 66.dp, height = 66.dp)
             .background(D75Surface2, RoundedCornerShape(14.dp))
             .border(1.dp, D75Outline, RoundedCornerShape(14.dp))
             .clickable(onClick = onClick),
