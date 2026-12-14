@@ -135,11 +135,7 @@ fun AboutDialog(vm: SettingsViewModel, ui: SettingsUiState) {
                     color = D75Text2, fontSize = 15.sp,
                 )
                 Text(
-                    when {
-                        !ui.bridgeConnected -> "Not connected to the radio."
-                        ui.transport == "BT" -> "Connected over Bluetooth."
-                        else -> "Connected over the LAN bridge."
-                    },
+                    if (!ui.bridgeConnected) "Not connected to the radio." else "Connected over Bluetooth.",
                     color = D75Text2, fontSize = 15.sp,
                 )
                 Text(

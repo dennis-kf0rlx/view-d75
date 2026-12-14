@@ -8,7 +8,7 @@ import org.dsh.d75settings.domain.optionList
 
 /**
  * In-memory radio page image helpers. Pure byte-level logic mirroring the web
- * console's `apply_value` (and its decode inverse), so the MOCK image — and later
+ * console's `apply_value` (and its decode inverse), so the page image
  * the real BT/HTTP transports — patch and read fields identically.
  */
 object PageImage {

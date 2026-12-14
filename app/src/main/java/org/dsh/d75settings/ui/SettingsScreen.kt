@@ -109,7 +109,7 @@ fun SettingsScreen(vm: SettingsViewModel) {
                 .background(Brush.horizontalGradient(listOf(D75Primary, D75Secondary, D75Tertiary))),
         )
 
-        if (!ui.bannerDismissed && ui.transport == "MOCK") {
+        if (!ui.bannerDismissed && ui.transport == "NONE") {
             ProtoBanner(onDismiss = { vm.dismissBanner() })
         }
 
@@ -204,7 +204,7 @@ private fun ProtoBanner(onDismiss: () -> Unit) {
         Text("ⓘ", color = D75Primary, fontSize = 17.sp)
         Spacer(Modifier.width(8.dp))
         Text(
-            text = "No radio connected. Showing catalog defaults — tap Read to connect.",
+            text = "No radio connected. Showing catalog defaults — tap Connect to connect.",
             color = D75Text2,
             fontSize = 14.5.sp,
             modifier = Modifier.weight(1f),

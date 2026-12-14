@@ -6,7 +6,7 @@ import androidx.compose.runtime.Composable
 
 /**
  * Dark-first Material 3 theme. The app is deliberately dark-only (matches the web
- * console's high-contrast dark theme); there is no light variant in M1.
+ * console's high-contrast dark theme); there is no light variant.
  */
 private val D75DarkColors = darkColorScheme(
     primary = D75Primary,

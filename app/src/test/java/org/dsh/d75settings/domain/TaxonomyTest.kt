@@ -113,7 +113,7 @@ class TaxonomyTest {
 
     @Test
     fun subgroupLookupWorks() {
-        assertEquals("Identity & beacon control", Taxonomy.subgroupOf("aprs.MyCallsign"))
+        assertEquals("Identity & Beacon Control", Taxonomy.subgroupOf("aprs.MyCallsign"))
         assertEquals("DV Auto Reply", Taxonomy.subgroupOf("dv.AutoReply"))
         assertNull(Taxonomy.subgroupOf("no.such.Id"))
     }

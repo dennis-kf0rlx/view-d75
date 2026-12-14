@@ -9,7 +9,6 @@ import android.os.Build
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -25,17 +24,14 @@ import org.dsh.d75settings.data.PrefsRepository
 import org.dsh.d75settings.domain.CatalogFile
 import org.dsh.d75settings.domain.CatalogParser
 import org.dsh.d75settings.domain.CatalogSetting
-import org.dsh.d75settings.domain.Formatting
 import org.dsh.d75settings.domain.Taxonomy
 import org.dsh.d75settings.domain.Taxonomy.Section
 import org.dsh.d75settings.domain.Value
 import org.dsh.d75settings.domain.defaultValue
 import org.dsh.d75settings.domain.isHighRisk
 import org.dsh.d75settings.transport.BtSppTransport
-import org.dsh.d75settings.transport.HttpBridge
 import org.dsh.d75settings.transport.RadioRead
 import org.dsh.d75settings.transport.RadioWrite
-import org.dsh.d75settings.transport.MockRadio
 
 enum class MessageKind { INFO, OK, ERR }
 
@@ -66,8 +62,8 @@ data class SettingsUiState(
     val readingBridge: Boolean = false,
     val bridgeConnected: Boolean = false,
     val bridgeInfo: String = "",
-    /** MOCK | BRIDGE | BT — which transport supplied the current values. */
-    val transport: String = "MOCK",
+    /** NONE | BT — which transport supplied the current values. */
+    val transport: String = "NONE",
     val message: UiMessage? = null,
 ) {
     /** Number of staged (pending) changes. */
@@ -83,9 +79,6 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
     val settings: List<CatalogSetting>
     private val byId: Map<String, CatalogSetting>
 
-    /** MOCK transport seam (PLAN §3.3). Seeded + unit-tested; M1 does not call it for real I/O. */
-    val mockRadio: MockRadio = MockRadio()
-
     private val prefsRepo: PrefsRepository = PrefsRepository.create(app)
 
     private val _ui = MutableStateFlow(SettingsUiState())
@@ -93,13 +86,10 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
 
     private var toastSeq = 0L
 
-    private val BRIDGE_URL = "http://127.0.0.1:8098" // M2 test: adb reverse tcp:8098 tcp:8098 (LAN AP isolation blocks phone->M18)
-
     init {
         catalogFile = runCatching { loadCatalog() }.getOrElse { CatalogFile() }
         settings = catalogFile.settings
         byId = settings.associateBy { it.id }
-        mockRadio.seed(catalogFile)
         val committed = settings.associate { it.id to it.defaultValue() }
         _ui.value = _ui.value.copy(
             loading = false,
@@ -289,9 +279,7 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
         }
     }
 
-    // --- M2: read over the HTTP bridge (settings-ui on the LAN owns the radio) ---
-
-    /** M4: read all settings straight from the radio over Bluetooth Classic SPP. */
+    /** Read all settings straight from the radio over Bluetooth Classic SPP. */
     fun readFromBluetooth() {
         if (_ui.value.readingBridge) return
         _ui.update { it.copy(readingBridge = true, bridgeConnected = false, bridgeInfo = "") }
@@ -325,38 +313,32 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
         }
     }
 
-    fun readFromBridge() {
+    /** Re-read one setting straight from the radio over Bluetooth. */
+    fun readFromRadio(id: String) {
+        val s = byId[id] ?: return
         if (_ui.value.readingBridge) return
-        _ui.update { it.copy(readingBridge = true) }
         viewModelScope.launch {
-            val result = runCatching {
-                withContext(Dispatchers.IO) { HttpBridge.readAll(BRIDGE_URL, settings) }
+            val res = runCatching {
+                withContext(Dispatchers.IO) {
+                    val adapter = (app.getSystemService(Context.BLUETOOTH_SERVICE) as? BluetoothManager)?.adapter
+                        ?: error("no Bluetooth adapter")
+                    if (!adapter.isEnabled) error("Bluetooth is off")
+                    RadioRead.readOne(BtSppTransport(adapter), s)
+                }
             }
-            result.onSuccess { r ->
+            res.onSuccess { v ->
                 _ui.update { st ->
                     st.copy(
-                        readingBridge = false,
-                        bridgeConnected = true,
-                        bridgeInfo = "bridge ${r.model} ${r.firmware} · read @ ${r.readAt}",
-                        transport = "BRIDGE",
-                        values = r.values,
-                        staged = emptyMap(),
-                        unverified = emptySet(),
+                        values = st.values + (id to v),
+                        staged = st.staged - id,
+                        unverified = st.unverified - id,
                     )
                 }
-                showMessage("Read ${r.values.size} values from radio (bridge)", MessageKind.OK)
+                showMessage("Read ${s.label} from radio", MessageKind.OK)
             }.onFailure { e ->
-                _ui.update { it.copy(readingBridge = false, bridgeConnected = false, bridgeInfo = "") }
-                showMessage("Bridge read failed: ${e.message}", MessageKind.ERR)
+                showMessage("Bluetooth read failed: ${e.message}", MessageKind.ERR)
             }
         }
-    }
-
-    fun readFromRadio(id: String) {
-        revertValue(id)
-        val s = byId[id] ?: return
-        val cur = _ui.value.values[id] ?: return
-        showMessage("Read from radio (mock): " + Formatting.formatValue(s, cur), MessageKind.INFO)
     }
 
     fun discardAll() {
@@ -391,42 +373,23 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
 
     /** True when a BluetoothOnOff=off change is staged AND the session runs over Bluetooth. */
     fun btGuardBlocked(): Boolean {
-        // Live in M4: the active transport is Bluetooth when values came over SPP.
+        // Only guard when the current values actually came over Bluetooth.
         val transportIsBluetooth = _ui.value.transport == "BT"
         val staged = _ui.value.staged["radio.BluetoothOnOff"]
         return transportIsBluetooth && staged is Value.Flag && !staged.v
     }
 
     private fun runApply(ids: List<String>) {
-        val mode = _ui.value.transport
         val stagedNow = _ui.value.staged
         val changes = ids.associateWith { stagedNow[it]!! }
-        when (mode) {
-            "BT" -> { btApply(changes); return }
-            "BRIDGE" -> { bridgeApply(changes); return }
+        if (_ui.value.transport != "BT") {
+            showMessage("Not connected over Bluetooth — tap Connect first. Nothing was written.", MessageKind.ERR)
+            return
         }
-        viewModelScope.launch {
-            _ui.update { it.copy(applying = true) }
-            delay(APPLY_SIM_MS)
-            _ui.update { st ->
-                val values = st.values.toMutableMap()
-                for (id in ids) st.staged[id]?.let { values[id] = it }
-                val staged = st.staged.toMutableMap(); ids.forEach { staged.remove(it) }
-                st.copy(
-                    applying = false,
-                    values = values,
-                    staged = staged,
-                    unverified = st.unverified - ids.toSet(),
-                    message = nextMessage(
-                        "Verify passed — ${ids.size} written & read back OK. Radio released (mock).",
-                        MessageKind.OK,
-                    ),
-                )
-            }
-        }
+        btApply(changes)
     }
 
-    /** M4: write staged changes over Bluetooth SPP with read-back verify. */
+    /** Write staged changes over Bluetooth SPP with read-back verify. */
     private fun btApply(changes: Map<String, Value>) {
         viewModelScope.launch {
             _ui.update { it.copy(applying = true) }
@@ -461,43 +424,6 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
         }
     }
 
-    /** M3: write staged changes through the HTTP bridge; server backs up and verifies. */
-    private fun bridgeApply(changes: Map<String, Value>) {
-        viewModelScope.launch {
-            _ui.update { it.copy(applying = true) }
-            val res = runCatching {
-                withContext(Dispatchers.IO) { HttpBridge.apply(BRIDGE_URL, changes, confirmHighRisk = true) }
-            }
-            res.onSuccess { r ->
-                _ui.update { st ->
-                    val values = st.values.toMutableMap()
-                    for ((id, el) in r.values) {
-                        val setting = byId[id] ?: continue
-                        values[id] = when (setting.type) {
-                            "toggle" -> Value.Flag(el.jsonPrimitive.booleanOrNull ?: false)
-                            "select", "number" -> Value.Num(el.jsonPrimitive.intOrNull ?: 0)
-                            else -> Value.Text(el.jsonPrimitive.contentOrNull ?: "")
-                        }
-                    }
-                    st.copy(
-                        applying = false,
-                        values = values,
-                        staged = emptyMap(),
-                        unverified = emptySet(),
-                        bridgeInfo = "bridge TH-D75 · wrote ${r.written} verified ${r.verified}",
-                        message = nextMessage(
-                            "Verify passed — ${r.written} written & read back OK" +
-                                if (r.settingsMode) " (session held)" else " (radio released)",
-                            MessageKind.OK,
-                        ),
-                    )
-                }
-            }.onFailure { e ->
-                _ui.update { it.copy(applying = false) }
-                _ui.update { st -> st.copy(message = nextMessage("Apply failed: ${e.message}", MessageKind.ERR)) }
-            }
-        }
-    }
 
     // --- dialogs / banner ---
 
@@ -543,7 +469,6 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
 
     companion object {
         private const val ASSET_CATALOG = "catalog.json"
-        private const val APPLY_SIM_MS = 700L
         private val DEFAULT_FAVORITES = setOf(
             "aprs.MyCallsign",
             "aprs.BeaconTxInterval",

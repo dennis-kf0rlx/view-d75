@@ -1,19 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- M2: read settings from the settings-ui HTTP bridge on the LAN (M1 was offline). -->
-    <uses-permission android:name="android.permission.INTERNET" />
-
     <!-- M4: Bluetooth Classic SPP to the radio (API 31+ runtime CONNECT; legacy for older). -->
     <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
     <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
     <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
     <uses-feature android:name="android.hardware.bluetooth" android:required="true" />
 
-    <!-- M1 is MOCK-only: no Bluetooth, no network. Permissions are added in M2+ (BT SPP). -->
+    <!-- Bluetooth Classic SPP only: no network access, no cleartext traffic. -->
 
     <application
-        android:usesCleartextTraffic="true"
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
         android:roundIcon="@mipmap/ic_launcher_round"

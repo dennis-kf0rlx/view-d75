@@ -30,11 +30,10 @@ class BtSppTransport(
 
     private val spp: UUID = UUID.fromString("00001101-0000-1000-8000-00805F9B34FB")
 
-    /** Bonded radio, by advertised name (fallback: first bonded BR/EDR device). */
+    /** Bonded radio, by advertised name (never another paired device). */
     fun bondedRadio(): BluetoothDevice? {
         val bonded = adapter.bondedDevices ?: return null
         return bonded.firstOrNull { it.name == deviceName }
-            ?: bonded.firstOrNull { it.type == BluetoothDevice.DEVICE_TYPE_CLASSIC }
     }
 
     override suspend fun enter(): Session {
