@@ -101,6 +101,8 @@ Every push and pull request runs on GitHub Actions:
   enter, clickable references and a current screenshot.
 - [docs/USER-MANUAL.md](docs/USER-MANUAL.md) — the short text version.
 - [LICENSE](LICENSE) — MIT.
+- [docs/PLAN-profile-import.md](docs/PLAN-profile-import.md) — proposed (not built):
+  importing a JSON/CSV setup file sent by email or link.
 
 Reference copies of the Kenwood manuals used for the setting descriptions live in
 `docs/refs/` **outside git** (JVCKENWOOD copyright — do not redistribute).
