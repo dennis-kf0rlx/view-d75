@@ -742,7 +742,7 @@
   "label": "TX Inhibit",
   "menu": "110",
   "type": "toggle",
-  "risk": "high",
+  "risk": "normal",
   "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/083-radio_TxInhibit.png",
   "ok": true
  },
@@ -751,7 +751,7 @@
   "label": "TX Monitor",
   "menu": "311",
   "type": "toggle",
-  "risk": "high",
+  "risk": "normal",
   "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/084-radio_TxMonitor.png",
   "ok": true
  },

@@ -4,7 +4,7 @@
   "label": "Auto Reply Timing TX RX",
   "menu": "613",
   "type": "select",
-  "risk": "high",
+  "risk": "normal",
   "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/001-dv_AutoReplyTimingTxRx.png",
   "ok": true
  },
@@ -32,7 +32,7 @@
   "menu": "618",
   "type": "select",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-001-dv_DataFrameOutputTxRx.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/004-dv_DataFrameOutputTxRx.png",
   "ok": true
  },
  {
@@ -40,7 +40,7 @@
   "label": "Data TX End Timing TX RX",
   "menu": "614",
   "type": "select",
-  "risk": "high",
+  "risk": "normal",
   "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/005-dv_DataTxEndTimingTxRx.png",
   "ok": true
  },
@@ -77,7 +77,7 @@
   "menu": "640",
   "type": "select",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-002-dv_DisplayMethodRxNotification.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/009-dv_DisplayMethodRxNotification.png",
   "ok": true
  },
  {
@@ -95,7 +95,7 @@
   "menu": "615",
   "type": "select",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-003-dv_EmrVolumeLevelTxRx.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/011-dv_EmrVolumeLevelTxRx.png",
   "ok": true
  },
  {
@@ -117,57 +117,12 @@
   "ok": true
  },
  {
-  "id": "dv.MyCallsignSelectDvGateway",
-  "label": "My Callsign Select DV Gateway",
-  "menu": "651",
-  "type": "number",
-  "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-004-dv_MyCallsignSelectDvGateway.png",
-  "ok": true
- },
- {
-  "id": "dv.MyDvMessageSelect",
-  "label": "My DV Message Select",
-  "menu": "611",
-  "type": "number",
-  "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/015-dv_MyDvMessageSelect.png",
-  "ok": true
- },
- {
-  "id": "dv.RPT1DvGateway",
-  "label": "RPT1 DV Gateway",
-  "menu": "652",
-  "type": "text",
-  "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/016-dv_RPT1DvGateway.png",
-  "ok": true
- },
- {
-  "id": "dv.RPT2DvGateway",
-  "label": "RPT2 DV Gateway",
-  "menu": "653",
-  "type": "text",
-  "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/017-dv_RPT2DvGateway.png",
-  "ok": true
- },
- {
-  "id": "dv.RxAfcTxRx",
-  "label": "RX AFC TX RX",
-  "menu": "616",
-  "type": "toggle",
-  "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/018-dv_RxAfcTxRx.png",
-  "ok": true
- },
- {
   "id": "dv.SentenceGpsDataTx_Aprs",
   "label": "GPS Sentence Data TX \u2014 APRS",
   "menu": "631",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/019-dv_SentenceGpsDataTx_Aprs.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/014-dv_SentenceGpsDataTx_Aprs.png",
   "ok": true
  },
  {
@@ -176,7 +131,7 @@
   "menu": "631",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/020-dv_SentenceGpsDataTx_Gpgga.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/015-dv_SentenceGpsDataTx_Gpgga.png",
   "ok": true
  },
  {
@@ -185,7 +140,7 @@
   "menu": "631",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-005-dv_SentenceGpsDataTx_Gpgll.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/016-dv_SentenceGpsDataTx_Gpgll.png",
   "ok": true
  },
  {
@@ -194,7 +149,7 @@
   "menu": "631",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/022-dv_SentenceGpsDataTx_Gpgsa.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/017-dv_SentenceGpsDataTx_Gpgsa.png",
   "ok": true
  },
  {
@@ -203,7 +158,7 @@
   "menu": "631",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-006-dv_SentenceGpsDataTx_Gpgsv.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/018-dv_SentenceGpsDataTx_Gpgsv.png",
   "ok": true
  },
  {
@@ -212,7 +167,7 @@
   "menu": "631",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/024-dv_SentenceGpsDataTx_Gprmc.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/019-dv_SentenceGpsDataTx_Gprmc.png",
   "ok": true
  },
  {
@@ -221,7 +176,52 @@
   "menu": "631",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-007-dv_SentenceGpsDataTx_Gpvtg.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/020-dv_SentenceGpsDataTx_Gpvtg.png",
+  "ok": true
+ },
+ {
+  "id": "dv.MyCallsignSelectDvGateway",
+  "label": "My Callsign Select DV Gateway",
+  "menu": "651",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/021-dv_MyCallsignSelectDvGateway.png",
+  "ok": true
+ },
+ {
+  "id": "dv.MyDvMessageSelect",
+  "label": "My DV Message Select",
+  "menu": "611",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/022-dv_MyDvMessageSelect.png",
+  "ok": true
+ },
+ {
+  "id": "dv.RPT1DvGateway",
+  "label": "RPT1 DV Gateway",
+  "menu": "652",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/023-dv_RPT1DvGateway.png",
+  "ok": true
+ },
+ {
+  "id": "dv.RPT2DvGateway",
+  "label": "RPT2 DV Gateway",
+  "menu": "653",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/024-dv_RPT2DvGateway.png",
+  "ok": true
+ },
+ {
+  "id": "dv.RxAfcTxRx",
+  "label": "RX AFC TX RX",
+  "menu": "616",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/025-dv_RxAfcTxRx.png",
   "ok": true
  },
  {
@@ -239,7 +239,7 @@
   "menu": "645",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/retry-008-dv_StandbyBeepRxNotification.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/027-dv_StandbyBeepRxNotification.png",
   "ok": true
  }
 ]

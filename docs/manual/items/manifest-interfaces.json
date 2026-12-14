@@ -4,7 +4,7 @@
   "label": "Digital Mode Interface",
   "menu": "984",
   "type": "select",
-  "risk": "high",
+  "risk": "normal",
   "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/001-radio_DigitalModeInterface.png",
   "ok": true
  },
@@ -13,7 +13,7 @@
   "label": "DV Gateway Interface",
   "menu": "985",
   "type": "select",
-  "risk": "high",
+  "risk": "normal",
   "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/002-radio_DvGatewayInterface.png",
   "ok": true
  },
@@ -22,7 +22,7 @@
   "label": "KISS Mode Interface",
   "menu": "983",
   "type": "select",
-  "risk": "high",
+  "risk": "normal",
   "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/003-radio_KissModeInterface.png",
   "ok": true
  },
@@ -49,7 +49,7 @@
   "label": "USB Function",
   "menu": "980",
   "type": "select",
-  "risk": "high",
+  "risk": "normal",
   "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/006-radio_UsbFunction.png",
   "ok": true
  }

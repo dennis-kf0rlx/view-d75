@@ -4,7 +4,7 @@
   "label": "Bluetooth Auto Connect",
   "menu": "936",
   "type": "toggle",
-  "risk": "high",
+  "risk": "normal",
   "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/001-radio_BluetoothAutoConnect.png",
   "ok": true
  },

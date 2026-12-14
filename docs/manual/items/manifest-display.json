@@ -58,7 +58,7 @@
   "label": "Power On Message",
   "menu": "903",
   "type": "text",
-  "risk": "high",
+  "risk": "normal",
   "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/007-radio_PowerOnMessage.png",
   "ok": true
  },

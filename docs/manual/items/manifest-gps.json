@@ -27,66 +27,12 @@
   "ok": true
  },
  {
-  "id": "gps.Interval",
-  "label": "Interval",
-  "menu": "413",
-  "type": "number",
-  "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/004-gps_Interval.png",
-  "ok": true
- },
- {
-  "id": "gps.MyPositionSelect",
-  "label": "My Position Select",
-  "menu": "401",
-  "type": "number",
-  "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/005-gps_MyPositionSelect.png",
-  "ok": true
- },
- {
-  "id": "gps.OperatingMode",
-  "label": "Operating Mode",
-  "menu": "403",
-  "type": "select",
-  "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/006-gps_OperatingMode.png",
-  "ok": true
- },
- {
-  "id": "gps.PcOutput",
-  "label": "PC Output",
-  "menu": "405",
-  "type": "toggle",
-  "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/007-gps_PcOutput.png",
-  "ok": true
- },
- {
-  "id": "gps.PositionAmbiguity",
-  "label": "Position Ambiguity",
-  "menu": "402",
-  "type": "select",
-  "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/008-gps_PositionAmbiguity.png",
-  "ok": true
- },
- {
-  "id": "gps.RecodeMethod",
-  "label": "Recode Method",
-  "menu": "412",
-  "type": "select",
-  "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/009-gps_RecodeMethod.png",
-  "ok": true
- },
- {
   "id": "gps.Sentence_Gpgga",
   "label": "GPS Sentence \u2014 GPGGA",
   "menu": "406",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/010-gps_Sentence_Gpgga.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/004-gps_Sentence_Gpgga.png",
   "ok": true
  },
  {
@@ -95,7 +41,7 @@
   "menu": "406",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/011-gps_Sentence_Gpgll.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/005-gps_Sentence_Gpgll.png",
   "ok": true
  },
  {
@@ -104,7 +50,7 @@
   "menu": "406",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/012-gps_Sentence_Gpgsa.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/006-gps_Sentence_Gpgsa.png",
   "ok": true
  },
  {
@@ -113,7 +59,7 @@
   "menu": "406",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/013-gps_Sentence_Gpgsv.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/007-gps_Sentence_Gpgsv.png",
   "ok": true
  },
  {
@@ -122,7 +68,7 @@
   "menu": "406",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/014-gps_Sentence_Gprmc.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/008-gps_Sentence_Gprmc.png",
   "ok": true
  },
  {
@@ -131,7 +77,61 @@
   "menu": "406",
   "type": "toggle",
   "risk": "normal",
-  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/015-gps_Sentence_Gpvtg.png",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/009-gps_Sentence_Gpvtg.png",
+  "ok": true
+ },
+ {
+  "id": "gps.Interval",
+  "label": "Interval",
+  "menu": "413",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/010-gps_Interval.png",
+  "ok": true
+ },
+ {
+  "id": "gps.MyPositionSelect",
+  "label": "My Position Select",
+  "menu": "401",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/011-gps_MyPositionSelect.png",
+  "ok": true
+ },
+ {
+  "id": "gps.OperatingMode",
+  "label": "Operating Mode",
+  "menu": "403",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/012-gps_OperatingMode.png",
+  "ok": true
+ },
+ {
+  "id": "gps.PcOutput",
+  "label": "PC Output",
+  "menu": "405",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/013-gps_PcOutput.png",
+  "ok": true
+ },
+ {
+  "id": "gps.PositionAmbiguity",
+  "label": "Position Ambiguity",
+  "menu": "402",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/014-gps_PositionAmbiguity.png",
+  "ok": true
+ },
+ {
+  "id": "gps.RecodeMethod",
+  "label": "Recode Method",
+  "menu": "412",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/015-gps_RecodeMethod.png",
   "ok": true
  },
  {
