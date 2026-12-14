@@ -2,15 +2,15 @@
 # Kotlin 2.0.21 / AGP 8.7.3 / Gradle 8.10.2 / Compose BOM 2024.12.01 / JDK 17.
 # (AGP 8.7 supports max API 35, requires Gradle >= 8.9 and JDK 17.)
 [versions]
-agp = "8.7.3"
-kotlin = "2.0.21"
+agp = "8.13.2"
+kotlin = "2.5.0"
 composeBom = "2024.12.01"
-coroutines = "1.9.0"
-serializationJson = "1.7.3"
+coroutines = "1.11.0"
+serializationJson = "1.13.0"
 coreKtx = "1.15.0"
 lifecycle = "2.8.7"
 activityCompose = "1.9.3"
-datastore = "1.1.1"
+datastore = "1.3.0"
 junit = "4.13.2"
 
 [libraries]
