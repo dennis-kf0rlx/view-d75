@@ -41,14 +41,17 @@ The picture shows the app after it first loads — connected over Bluetooth (gre
 
 ## Install
 
-Android 8.0 or newer with Bluetooth. No store listing yet — install from the APK:
+You need an Android phone (8.0 or newer) with Bluetooth and a Kenwood TH-D75.
+There is no store listing, so the APK is downloaded and installed by hand:
 
-1. Download the APK from the **Releases** page —
-   https://github.com/dennis-kf0rlx/view-d75/releases/latest — open it on the phone
-   and allow the browser or file manager to *install unknown apps*; tap **Install**.
-2. Open **TH-D75 Settings** and allow **Nearby devices** (Bluetooth).
-3. For development: `adb install -r app/build/outputs/apk/debug/app-debug.apk`
-   and `adb shell pm grant org.dsh.d75settings android.permission.BLUETOOTH_CONNECT`.
+1. On the phone, open the Releases page and download `app-release.apk`:
+   https://github.com/dennis-kf0rlx/view-d75/releases/latest
+2. Tap the downloaded file. Android will ask whether that app (the browser or file
+   manager) may install apps — allow it, then tap **Install**.
+3. Open **TH-D75 Settings**. When it asks to let the app use Bluetooth (Nearby
+   devices), tap **Allow**.
+
+That's it. The app looks for the paired radio as soon as it opens.
 
 ## Pair the radio (once per phone)
 
@@ -62,9 +65,9 @@ Android 8.0 or newer with Bluetooth. No store listing yet — install from the A
 
 Then just open the app; it finds the paired `TH-D75` and connects.
 
-## Build
+## Build it yourself
 
-JDK 17 and the Android SDK (platform 35, build-tools 35).
+For developers: JDK 17 and the Android SDK (platform 35, build-tools 35).
 
 ```bash
 export ANDROID_HOME=$HOME/Android/Sdk JAVA_HOME=/usr/lib/jvm/java-17-openjdk
