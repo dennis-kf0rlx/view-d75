@@ -11,6 +11,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -37,6 +38,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -57,6 +60,8 @@ import org.dsh.d75settings.ui.theme.D75Ok
 import org.dsh.d75settings.ui.theme.D75Outline
 import org.dsh.d75settings.ui.theme.D75Primary
 import org.dsh.d75settings.ui.theme.D75Star
+import org.dsh.d75settings.ui.theme.D75Secondary
+import org.dsh.d75settings.ui.theme.D75Tertiary
 import org.dsh.d75settings.ui.theme.D75Surface
 import org.dsh.d75settings.ui.theme.D75Surface2
 import org.dsh.d75settings.ui.theme.D75Text
@@ -84,13 +89,23 @@ fun SettingsScreen(vm: SettingsViewModel) {
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .background(MaterialTheme.colorScheme.background),
+            .background(
+                Brush.verticalGradient(
+                    listOf(Color(0xFF1A0A3D), Color(0xFF0B0620), Color(0xFF041019))
+                )
+            ),
     ) {
         AppTopBar(
             onOrder = { vm.showOrder(true) },
             onAbout = { vm.showAbout(true) },
             onRead = { vm.readFromBluetooth() },
             reading = ui.readingBridge,
+        )
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(2.dp)
+                .background(Brush.horizontalGradient(listOf(D75Primary, D75Secondary, D75Tertiary))),
         )
 
         if (!ui.bannerDismissed && ui.transport == "MOCK") {
@@ -134,7 +149,7 @@ private fun AppTopBar(onOrder: () -> Unit, onAbout: () -> Unit, onRead: () -> Un
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .background(MaterialTheme.colorScheme.surface)
+            .background(Brush.horizontalGradient(listOf(Color(0xFF3A0E6E), Color(0xFF0B1E55), Color(0xFF00526B))))
             .padding(horizontal = 4.dp, vertical = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
