@@ -178,8 +178,8 @@ private fun AppTopBar(onOrder: () -> Unit, onAbout: () -> Unit, onRead: () -> Un
         )
         TextButton(onClick = onRead, enabled = !reading, contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 6.dp, vertical = 2.dp)) {
             Text(
-                text = if (reading) "Reading…" else "Read",
-                color = if (reading) D75Text3 else if (connected) D75Ok else D75Primary,
+                text = if (reading) "Reading…" else if (connected) "Read" else "Connect",
+                color = if (reading) D75Text3 else if (connected) D75Ok else D75Danger,
                 fontWeight = FontWeight.SemiBold,
             )
         }
