@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- antenna -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="5" android:strokeLineCap="round"
+        android:pathData="M64,42 L73,21"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M73,21 m-4,0 a4,4 0 1 0 8,0 a4,4 0 1 0 -8,0"/>
+    <!-- radio body -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M43,40 L71,40 A7,7 0 0 1 78,47 L78,76 A7,7 0 0 1 71,83 L43,83 A7,7 0 0 1 36,76 L36,47 A7,7 0 0 1 43,40 Z"/>
+    <!-- screen -->
+    <path android:fillColor="#0B7A5A"
+        android:pathData="M43,49 L65,49 A3,3 0 0 1 68,52 L68,59 A3,3 0 0 1 65,62 L43,62 A3,3 0 0 1 40,59 L40,52 A3,3 0 0 1 43,49 Z"/>
+    <!-- signal waves on screen -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:strokeLineCap="round"
+        android:pathData="M49,56 L59,56 M52,53 L56,53"/>
+    <!-- speaker grille -->
+    <path android:fillColor="#0B7A5A"
+        android:pathData="M48,70 m-2,0 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0 M57,70 m-2,0 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0 M66,70 m-2,0 a2,2 0 1 0 4,0 a2,2 0 1 0 -4,0"/>
+</vector>

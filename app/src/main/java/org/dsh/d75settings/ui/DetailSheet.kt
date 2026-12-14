@@ -13,10 +13,12 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Star
@@ -26,6 +28,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.material3.Switch
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
@@ -92,6 +95,7 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
 
     ModalBottomSheet(
         onDismissRequest = { vm.closeDetail() },
+        sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
         containerColor = MaterialTheme.colorScheme.surface,
         dragHandle = {
             Box(
@@ -105,10 +109,10 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
         Column(
             modifier = Modifier
                 .fillMaxWidth()
-                .navigationBarsPadding()
-                .padding(horizontal = 18.dp)
-                .padding(bottom = 24.dp),
+                .statusBarsPadding()
+                .navigationBarsPadding(),
         ) {
+            Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 18.dp)) {
             // Breadcrumb + favorite star
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
@@ -164,6 +168,14 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
             )
             Spacer(Modifier.heightIn(min = 12.dp))
 
+            }
+            Column(
+                modifier = Modifier
+                    .weight(1f, fill = false)
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState())
+                    .padding(horizontal = 18.dp),
+            ) {
             // Control
             Text(
                 "NEW VALUE",
@@ -248,6 +260,8 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
                 }
             }
 
+            }
+            Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 18.dp).padding(bottom = 16.dp)) {
             // Actions
             Spacer(Modifier.heightIn(min = 12.dp))
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -274,6 +288,7 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
                     val n = ui.dirtyCount
                     Text("Apply & verify ($n)", color = D75Primary, fontWeight = FontWeight.Bold)
                 }
+            }
             }
         }
     }
