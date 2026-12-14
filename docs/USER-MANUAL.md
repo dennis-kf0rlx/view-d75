@@ -32,7 +32,7 @@ and a red message appears at the top (for example `Bluetooth read failed:
 Bluetooth is off`). Fix Bluetooth or range, then tap **Connect**. Tapping the green
 **Read** re-reads all 255 settings.
 
-![Connected](manual/items/preface-main.png)
+<img src="manual/items/preface-main.png" width="300" alt="Connected">
 
 ## 3. Finding a setting
 
@@ -54,7 +54,7 @@ Tap **Apply & verify**: only the changed pages are written, read back and checke
 the app reports `Verify passed — 1 written & read back OK (Bluetooth)` and releases
 the radio. **Revert** drops the staged value. A mismatch keeps the change staged.
 
-![Staged change](manual/items/preface-sheet.png)
+<img src="manual/items/preface-sheet.png" width="300" alt="Staged change">
 
 ## 5. Sections, favorites, About
 
@@ -63,7 +63,7 @@ the radio. **Revert** drops the staged value. A mismatch keeps the change staged
 - **About**: version, catalog, connection type, how writes work, privacy, manual
   location, credits and the MIT licence notice.
 
-![No radio](manual/items/preface-connect.png)
+<img src="manual/items/preface-connect.png" width="300" alt="No radio">
 
 ## 6. Safety and troubleshooting
 
