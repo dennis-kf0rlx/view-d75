@@ -11,7 +11,7 @@ read/write with read-back verification.
 ## Features
 
 - Eight usage-ordered sections over the full catalog: Favorites, APRS, D-STAR/DV,
-  GPS, Radio basics, Audio, Display, Connections.
+  GPS, Radio Basics, Audio, Display, Connections.
 - Search (label / keywords / menu number), favorites, collapsible sections and
   sub-groups; dark Material 3 theme, ≥48 dp touch targets.
 - Detail sheet with the right control per type (select / toggle / number / text
