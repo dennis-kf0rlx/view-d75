@@ -91,7 +91,7 @@ fun SettingsScreen(vm: SettingsViewModel) {
             .fillMaxSize()
             .background(
                 Brush.verticalGradient(
-                    listOf(Color(0xFF1A0A3D), Color(0xFF0B0620), Color(0xFF041019))
+                    listOf(Color(0xFF2B0A24), Color(0xFF140812), Color(0xFF1E0A06))
                 )
             ),
     ) {
@@ -149,7 +149,7 @@ private fun AppTopBar(onOrder: () -> Unit, onAbout: () -> Unit, onRead: () -> Un
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .background(Brush.horizontalGradient(listOf(Color(0xFF3A0E6E), Color(0xFF0B1E55), Color(0xFF00526B))))
+            .background(Brush.horizontalGradient(listOf(Color(0xFF4A0B3F), Color(0xFF7A1E22), Color(0xFF3F1A05))))
             .padding(horizontal = 4.dp, vertical = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
