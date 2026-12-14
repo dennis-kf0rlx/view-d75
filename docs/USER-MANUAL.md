@@ -61,7 +61,7 @@ Text settings (e.g. *Power On Message*) show the current string and an editable 
 
 ## 6. High-risk settings
 
-13 settings are marked high-risk (TX inhibit, interface routing, Bluetooth on/off…). Applying any batch that contains one opens a consolidated confirmation listing every affected setting and old → new. **Cancel** keeps the changes staged and writes nothing.
+No settings are flagged high-risk in the current catalog. If any are flagged again, applying a batch containing one opens a consolidated confirmation listing every affected setting and old → new. **Cancel** keeps the changes staged and writes nothing.
 
 ![High-risk confirm](12-highrisk-dialog.png)
 

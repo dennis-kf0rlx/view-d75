@@ -16,7 +16,7 @@ read/write with read-back verification.
   sub-groups; dark Material 3 theme, ≥48 dp touch targets.
 - Detail sheet with the right control per type (select / toggle / number / text
   with validation), staged changes, sticky Apply bar.
-- 13 high-risk settings get a consolidated confirm dialog; a hard guard refuses
+- No settings are flagged high-risk (confirm-dialog path remains); a hard guard refuses
   `radio.BluetoothOnOff=false` over a Bluetooth session.
 - Read-back verification after every write; changed pages only.
 - Transports: MOCK (offline), HTTP bridge (settings-ui on a LAN host), Bluetooth

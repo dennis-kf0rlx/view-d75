@@ -418,7 +418,7 @@
    "menu": "903",
    "offset": "0x010C0",
    "keywords": "PowerOnMessage radio.PowerOnMessage 903 Power On Message",
-   "risk": "high",
+   "risk": "normal",
    "meta": {
     "kind": "fixed_string",
     "type": "text",
@@ -6151,7 +6151,7 @@
    "menu": "110",
    "offset": "0x01001",
    "keywords": "TxInhibit radio.TxInhibit 110 TX Inhibit",
-   "risk": "high",
+   "risk": "normal",
    "meta": {
     "kind": "bool",
     "type": "toggle"
@@ -6167,7 +6167,7 @@
    "menu": "311",
    "offset": "0x01032",
    "keywords": "TxMonitor radio.TxMonitor 311 TX Monitor",
-   "risk": "high",
+   "risk": "normal",
    "meta": {
     "kind": "bool",
     "type": "toggle"
@@ -6981,7 +6981,7 @@
    "menu": "510",
    "offset": "0x0136A",
    "keywords": "BeaconTxMethod aprs.BeaconTxMethod 510 Beacon TX Method",
-   "risk": "high",
+   "risk": "normal",
    "meta": {
     "kind": "byte",
     "type": "select",
@@ -9054,7 +9054,7 @@
    "menu": "613",
    "offset": "0x01A01",
    "keywords": "AutoReplyTimingTxRx dv.AutoReplyTimingTxRx 613 Auto Reply Timing TX RX",
-   "risk": "high",
+   "risk": "normal",
    "meta": {
     "kind": "byte",
     "type": "select",
@@ -9230,7 +9230,7 @@
    "menu": "614",
    "offset": "0x01A02",
    "keywords": "DataTxEndTimingTxRx dv.DataTxEndTimingTxRx 614 Data TX End Timing TX RX",
-   "risk": "high",
+   "risk": "normal",
    "meta": {
     "kind": "byte",
     "type": "select",
@@ -9417,7 +9417,7 @@
    "menu": "650",
    "offset": "0x01CA0",
    "keywords": "DvGatewayModeDvGateway dv.DvGatewayModeDvGateway 650 DV Gateway Mode DV Gateway",
-   "risk": "high",
+   "risk": "normal",
    "meta": {
     "kind": "byte",
     "type": "select",
@@ -9962,7 +9962,7 @@
    "menu": "936",
    "offset": "0x01079",
    "keywords": "BluetoothAutoConnect radio.BluetoothAutoConnect 936 Bluetooth Auto Connect",
-   "risk": "high",
+   "risk": "normal",
    "meta": {
     "kind": "bool",
     "type": "toggle"
@@ -9997,7 +9997,7 @@
    "menu": "930",
    "offset": "0x01078",
    "keywords": "BluetoothOnOff radio.BluetoothOnOff 930 Bluetooth On/Off",
-   "risk": "high",
+   "risk": "normal",
    "meta": {
     "kind": "bool",
     "type": "toggle"
@@ -10013,7 +10013,7 @@
    "menu": "984",
    "offset": "0x01091",
    "keywords": "DigitalModeInterface radio.DigitalModeInterface 984 Digital Mode Interface",
-   "risk": "high",
+   "risk": "normal",
    "meta": {
     "kind": "byte",
     "type": "select",
@@ -10040,7 +10040,7 @@
    "menu": "985",
    "offset": "0x01093",
    "keywords": "DvGatewayInterface radio.DvGatewayInterface 985 DV Gateway Interface",
-   "risk": "high",
+   "risk": "normal",
    "meta": {
     "kind": "byte",
     "type": "select",
@@ -10067,7 +10067,7 @@
    "menu": "983",
    "offset": "0x01090",
    "keywords": "KissModeInterface radio.KissModeInterface 983 Kiss Mode Interface",
-   "risk": "high",
+   "risk": "normal",
    "meta": {
     "kind": "byte",
     "type": "select",
@@ -10148,7 +10148,7 @@
    "menu": "980",
    "offset": "0x0108D",
    "keywords": "UsbFunction radio.UsbFunction 980 USB Function",
-   "risk": "high",
+   "risk": "normal",
    "meta": {
     "kind": "byte",
     "type": "select",
