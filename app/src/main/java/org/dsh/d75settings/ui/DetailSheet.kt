@@ -10,6 +10,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -104,6 +105,7 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
         Column(
             modifier = Modifier
                 .fillMaxWidth()
+                .navigationBarsPadding()
                 .padding(horizontal = 18.dp)
                 .padding(bottom = 24.dp),
         ) {
@@ -250,7 +252,7 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
             Spacer(Modifier.heightIn(min = 12.dp))
             Row(verticalAlignment = Alignment.CenterVertically) {
                 TextButton(onClick = { vm.readFromRadio(setting.id) }) {
-                    Text("↺ Read from radio (mock)", color = D75Primary, fontSize = 13.sp)
+                    Text("↺ Re-read from radio", color = D75Primary, fontSize = 13.sp)
                 }
                 if (staged != null) {
                     TextButton(onClick = {
