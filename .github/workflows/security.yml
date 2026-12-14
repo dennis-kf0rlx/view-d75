@@ -42,8 +42,10 @@ jobs:
           set -euo pipefail
           SDKM=$(ls -d "$ANDROID_HOME"/cmdline-tools/*/bin/sdkmanager | tail -1)
           echo "Using $SDKM"
-          yes | "$SDKM" --licenses >/dev/null 2>&1 || true
-          yes | "$SDKM" "platforms;android-35" "build-tools;35.0.0" >/dev/null
+          { yes || true; } | "$SDKM" --licenses >/dev/null 2>&1 || true
+          { yes || true; } | "$SDKM" "platforms;android-35" "build-tools;35.0.0" >/dev/null 2>&1
+          test -d "$ANDROID_HOME/platforms/android-35"
+          test -d "$ANDROID_HOME/build-tools/35.0.0"
 
       - name: Build debug APK for scanning
         run: ./gradlew assembleDebug
@@ -114,7 +116,7 @@ jobs:
           PY
 
       - name: Upload MobSF SARIF
-        if: always() && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+        if: always() && hashFiles('mobsfscan.sarif') != '' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
         uses: github/codeql-action/upload-sarif@v4
         with:
           sarif_file: mobsfscan.sarif
