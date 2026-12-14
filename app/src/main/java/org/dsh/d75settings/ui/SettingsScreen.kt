@@ -118,8 +118,6 @@ fun SettingsScreen(vm: SettingsViewModel) {
             SettingsList(vm, ui)
         }
 
-        StatusBar(ui)
-
         if (ui.staged.isNotEmpty()) {
             ApplyBar(vm, ui)
         }
@@ -573,38 +571,6 @@ private fun EmptyHint(text: String) {
 }
 
 // ---------------------------------------------------------------- status + apply bar
-
-@Composable
-private fun StatusBar(ui: SettingsUiState) {
-    Row(
-        modifier = Modifier
-            .fillMaxWidth()
-            .background(D75Surface)
-            .padding(horizontal = 16.dp, vertical = 6.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Box(
-            modifier = Modifier
-                .size(8.dp)
-                .clip(CircleShape)
-                .background(D75Ok),
-        )
-        Spacer(Modifier.width(8.dp))
-        Column(modifier = Modifier.weight(1f)) {
-            if (ui.bridgeConnected) {
-                Text(
-                    if (ui.transport == "BT") "Radio: connected (Bluetooth SPP)" else "Radio: connected (bridge)",
-                    color = D75Text2,
-                    fontSize = 14.5.sp,
-                )
-                Text(ui.bridgeInfo, color = D75Text3, fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
-            } else {
-                Text("MOCK radio — connected", color = D75Text2, fontSize = 14.5.sp)
-                Text("(simulated · BT SPP mock)", color = D75Text3, fontSize = 13.sp)
-            }
-        }
-    }
-}
 
 @Composable
 private fun ApplyBar(vm: SettingsViewModel, ui: SettingsUiState) {
