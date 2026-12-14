@@ -55,7 +55,7 @@
  },
  {
   "id": "gps.PcOutput",
-  "label": "Pc Output",
+  "label": "PC Output",
   "menu": "405",
   "type": "toggle",
   "risk": "normal",
@@ -82,7 +82,7 @@
  },
  {
   "id": "gps.Sentence_Gpgga",
-  "label": "Sentence_Gpgga",
+  "label": "GPS Sentence \u2014 GPGGA",
   "menu": "406",
   "type": "toggle",
   "risk": "normal",
@@ -91,7 +91,7 @@
  },
  {
   "id": "gps.Sentence_Gpgll",
-  "label": "Sentence_Gpgll",
+  "label": "GPS Sentence \u2014 GPGLL",
   "menu": "406",
   "type": "toggle",
   "risk": "normal",
@@ -100,7 +100,7 @@
  },
  {
   "id": "gps.Sentence_Gpgsa",
-  "label": "Sentence_Gpgsa",
+  "label": "GPS Sentence \u2014 GPGSA",
   "menu": "406",
   "type": "toggle",
   "risk": "normal",
@@ -109,7 +109,7 @@
  },
  {
   "id": "gps.Sentence_Gpgsv",
-  "label": "Sentence_Gpgsv",
+  "label": "GPS Sentence \u2014 GPGSV",
   "menu": "406",
   "type": "toggle",
   "risk": "normal",
@@ -118,7 +118,7 @@
  },
  {
   "id": "gps.Sentence_Gprmc",
-  "label": "Sentence_Gprmc",
+  "label": "GPS Sentence \u2014 GPRMC",
   "menu": "406",
   "type": "toggle",
   "risk": "normal",
@@ -127,7 +127,7 @@
  },
  {
   "id": "gps.Sentence_Gpvtg",
-  "label": "Sentence_Gpvtg",
+  "label": "GPS Sentence \u2014 GPVTG",
   "menu": "406",
   "type": "toggle",
   "risk": "normal",

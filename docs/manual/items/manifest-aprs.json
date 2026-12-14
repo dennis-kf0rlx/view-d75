@@ -172,7 +172,7 @@
  },
  {
   "id": "aprs.FilterType_1Way",
-  "label": "Filter Type_1 Way",
+  "label": "Filter Type \u2014 1 Way",
   "menu": "551",
   "type": "toggle",
   "risk": "normal",
@@ -181,7 +181,7 @@
  },
  {
   "id": "aprs.FilterType_Digipeater",
-  "label": "Filter Type_Digipeater",
+  "label": "Filter Type \u2014 Digipeater",
   "menu": "551",
   "type": "toggle",
   "risk": "normal",
@@ -190,7 +190,7 @@
  },
  {
   "id": "aprs.FilterType_Mobile",
-  "label": "Filter Type_Mobile",
+  "label": "Filter Type \u2014 Mobile",
   "menu": "551",
   "type": "toggle",
   "risk": "normal",
@@ -199,7 +199,7 @@
  },
  {
   "id": "aprs.FilterType_Navitra",
-  "label": "Filter Type_Navitra",
+  "label": "Filter Type \u2014 Navitra",
   "menu": "551",
   "type": "toggle",
   "risk": "normal",
@@ -208,7 +208,7 @@
  },
  {
   "id": "aprs.FilterType_Object",
-  "label": "Filter Type_Object",
+  "label": "Filter Type \u2014 Object",
   "menu": "551",
   "type": "toggle",
   "risk": "normal",
@@ -217,7 +217,7 @@
  },
  {
   "id": "aprs.FilterType_Others",
-  "label": "Filter Type_Others",
+  "label": "Filter Type \u2014 Others",
   "menu": "551",
   "type": "toggle",
   "risk": "normal",
@@ -226,7 +226,7 @@
  },
  {
   "id": "aprs.FilterType_Weather",
-  "label": "Filter Type_Weather",
+  "label": "Filter Type \u2014 Weather",
   "menu": "551",
   "type": "toggle",
   "risk": "normal",
@@ -460,7 +460,7 @@
  },
  {
   "id": "aprs.PcOutput",
-  "label": "Pc Output",
+  "label": "PC Output",
   "menu": "590",
   "type": "select",
   "risk": "normal",
@@ -487,7 +487,7 @@
  },
  {
   "id": "aprs.QsyInStatus",
-  "label": "Qsy In Status",
+  "label": "QSY In Status",
   "menu": "520",
   "type": "toggle",
   "risk": "normal",
@@ -496,7 +496,7 @@
  },
  {
   "id": "aprs.QsyLimit",
-  "label": "Qsy Limit",
+  "label": "QSY Limit",
   "menu": "523",
   "type": "number",
   "risk": "normal",
@@ -505,7 +505,7 @@
  },
  {
   "id": "aprs.QsyShiftOffset",
-  "label": "Qsy Shift Offset",
+  "label": "QSY Shift Offset",
   "menu": "522",
   "type": "toggle",
   "risk": "normal",
@@ -514,7 +514,7 @@
  },
  {
   "id": "aprs.QsyToneNarrow",
-  "label": "Qsy Tone Narrow",
+  "label": "QSY Tone Narrow",
   "menu": "521",
   "type": "toggle",
   "risk": "normal",
@@ -577,7 +577,7 @@
  },
  {
   "id": "aprs.TncDcdSense",
-  "label": "TNC Dcd Sense",
+  "label": "TNC DCD Sense",
   "menu": "507",
   "type": "select",
   "risk": "normal",

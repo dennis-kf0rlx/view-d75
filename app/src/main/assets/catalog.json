@@ -4479,14 +4479,14 @@
   },
   {
    "id": "radio.LedControl_FmRadio",
-   "label": "Led Control_Fm Radio",
+   "label": "LED Control \u2014 FM Radio",
    "category": "radio",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "181",
    "offset": "0x01028",
-   "keywords": "LedControl_FmRadio radio.LedControl_FmRadio 181 Led Control_Fm Radio",
+   "keywords": "LedControl_FmRadio radio.LedControl_FmRadio 181 LED Control \u2014 FM Radio",
    "risk": "normal",
    "meta": {
     "kind": "bit",
@@ -4497,14 +4497,14 @@
   },
   {
    "id": "radio.LedControl_Receive",
-   "label": "Led Control_Receive",
+   "label": "LED Control \u2014 Receive",
    "category": "radio",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "181",
    "offset": "0x01028",
-   "keywords": "LedControl_Receive radio.LedControl_Receive 181 Led Control_Receive",
+   "keywords": "LedControl_Receive radio.LedControl_Receive 181 LED Control \u2014 Receive",
    "risk": "normal",
    "meta": {
     "kind": "bit",
@@ -4515,14 +4515,14 @@
   },
   {
    "id": "radio.MicKeys",
-   "label": "Mic Keys",
+   "label": "MIC Keys",
    "category": "radio",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "962",
    "offset": "0x01086",
-   "keywords": "MicKeys radio.MicKeys 962 Mic Keys",
+   "keywords": "MicKeys radio.MicKeys 962 MIC Keys",
    "risk": "normal",
    "meta": {
     "kind": "bool",
@@ -4531,14 +4531,14 @@
   },
   {
    "id": "radio.MicSensitivity",
-   "label": "Mic Sensitivity",
+   "label": "MIC Sensitivity",
    "category": "radio",
    "description": "",
    "type": "select",
    "value": 0,
    "menu": "112",
    "offset": "0x01006",
-   "keywords": "MicSensitivity radio.MicSensitivity 112 Mic Sensitivity",
+   "keywords": "MicSensitivity radio.MicSensitivity 112 MIC Sensitivity",
    "risk": "normal",
    "meta": {
     "kind": "byte",
@@ -4562,14 +4562,14 @@
   },
   {
    "id": "radio.Pf1Mic",
-   "label": "Pf1 Mic",
+   "label": "PF1 MIC",
    "category": "radio",
    "description": "",
    "type": "select",
    "value": 0,
    "menu": "942",
    "offset": "0x0107C",
-   "keywords": "Pf1Mic radio.Pf1Mic 942 Pf1 Mic",
+   "keywords": "Pf1Mic radio.Pf1Mic 942 PF1 MIC",
    "risk": "normal",
    "meta": {
     "kind": "byte",
@@ -4781,14 +4781,14 @@
   },
   {
    "id": "radio.Pf1PfKey",
-   "label": "Pf1 PF Key",
+   "label": "PF1 PF Key",
    "category": "radio",
    "description": "",
    "type": "select",
    "value": 0,
    "menu": "940",
    "offset": "0x0107A",
-   "keywords": "Pf1PfKey radio.Pf1PfKey 940 Pf1 PF Key",
+   "keywords": "Pf1PfKey radio.Pf1PfKey 940 PF1 PF Key",
    "risk": "normal",
    "meta": {
     "kind": "byte",
@@ -4908,14 +4908,14 @@
   },
   {
    "id": "radio.Pf2Mic",
-   "label": "Pf2 Mic",
+   "label": "PF2 MIC",
    "category": "radio",
    "description": "",
    "type": "select",
    "value": 0,
    "menu": "943",
    "offset": "0x0107D",
-   "keywords": "Pf2Mic radio.Pf2Mic 943 Pf2 Mic",
+   "keywords": "Pf2Mic radio.Pf2Mic 943 PF2 MIC",
    "risk": "normal",
    "meta": {
     "kind": "byte",
@@ -5127,14 +5127,14 @@
   },
   {
    "id": "radio.Pf2PfKey",
-   "label": "Pf2 PF Key",
+   "label": "PF2 PF Key",
    "category": "radio",
    "description": "",
    "type": "select",
    "value": 0,
    "menu": "941",
    "offset": "0x0107B",
-   "keywords": "Pf2PfKey radio.Pf2PfKey 941 Pf2 PF Key",
+   "keywords": "Pf2PfKey radio.Pf2PfKey 941 PF2 PF Key",
    "risk": "normal",
    "meta": {
     "kind": "byte",
@@ -5254,14 +5254,14 @@
   },
   {
    "id": "radio.Pf3Mic",
-   "label": "Pf3 Mic",
+   "label": "PF3 MIC",
    "category": "radio",
    "description": "",
    "type": "select",
    "value": 0,
    "menu": "944",
    "offset": "0x0107E",
-   "keywords": "Pf3Mic radio.Pf3Mic 944 Pf3 Mic",
+   "keywords": "Pf3Mic radio.Pf3Mic 944 PF3 MIC",
    "risk": "normal",
    "meta": {
     "kind": "byte",
@@ -6127,14 +6127,14 @@
   },
   {
    "id": "radio.TxHold1750Hz",
-   "label": "TX Hold1750 Hz",
+   "label": "TX Hold 1750 Hz",
    "category": "radio",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "143",
    "offset": "0x0101A",
-   "keywords": "TxHold1750Hz radio.TxHold1750Hz 143 TX Hold1750 Hz",
+   "keywords": "TxHold1750Hz radio.TxHold1750Hz 143 TX Hold 1750 Hz",
    "risk": "normal",
    "meta": {
     "kind": "bool",
@@ -6340,14 +6340,14 @@
   },
   {
    "id": "radio.WxAlert",
-   "label": "Wx Alert",
+   "label": "WX Alert",
    "category": "radio",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "105",
    "offset": "0x01007",
-   "keywords": "WxAlert radio.WxAlert 105 Wx Alert",
+   "keywords": "WxAlert radio.WxAlert 105 WX Alert",
    "risk": "normal",
    "meta": {
     "kind": "bool",
@@ -6437,6 +6437,114 @@
    "step": 1
   },
   {
+   "id": "gps.Sentence_Gpgga",
+   "label": "GPS Sentence \u2014 GPGGA",
+   "category": "gps",
+   "description": "",
+   "type": "toggle",
+   "value": false,
+   "menu": "406",
+   "offset": "0x01105",
+   "keywords": "Sentence_Gpgga gps.Sentence_Gpgga 406 GPS Sentence \u2014 GPGGA",
+   "risk": "normal",
+   "meta": {
+    "kind": "bit",
+    "type": "toggle",
+    "bit": 0,
+    "width": 1
+   }
+  },
+  {
+   "id": "gps.Sentence_Gpgll",
+   "label": "GPS Sentence \u2014 GPGLL",
+   "category": "gps",
+   "description": "",
+   "type": "toggle",
+   "value": false,
+   "menu": "406",
+   "offset": "0x01105",
+   "keywords": "Sentence_Gpgll gps.Sentence_Gpgll 406 GPS Sentence \u2014 GPGLL",
+   "risk": "normal",
+   "meta": {
+    "kind": "bit",
+    "type": "toggle",
+    "bit": 1,
+    "width": 1
+   }
+  },
+  {
+   "id": "gps.Sentence_Gpgsa",
+   "label": "GPS Sentence \u2014 GPGSA",
+   "category": "gps",
+   "description": "",
+   "type": "toggle",
+   "value": false,
+   "menu": "406",
+   "offset": "0x01105",
+   "keywords": "Sentence_Gpgsa gps.Sentence_Gpgsa 406 GPS Sentence \u2014 GPGSA",
+   "risk": "normal",
+   "meta": {
+    "kind": "bit",
+    "type": "toggle",
+    "bit": 2,
+    "width": 1
+   }
+  },
+  {
+   "id": "gps.Sentence_Gpgsv",
+   "label": "GPS Sentence \u2014 GPGSV",
+   "category": "gps",
+   "description": "",
+   "type": "toggle",
+   "value": false,
+   "menu": "406",
+   "offset": "0x01105",
+   "keywords": "Sentence_Gpgsv gps.Sentence_Gpgsv 406 GPS Sentence \u2014 GPGSV",
+   "risk": "normal",
+   "meta": {
+    "kind": "bit",
+    "type": "toggle",
+    "bit": 3,
+    "width": 1
+   }
+  },
+  {
+   "id": "gps.Sentence_Gprmc",
+   "label": "GPS Sentence \u2014 GPRMC",
+   "category": "gps",
+   "description": "",
+   "type": "toggle",
+   "value": false,
+   "menu": "406",
+   "offset": "0x01105",
+   "keywords": "Sentence_Gprmc gps.Sentence_Gprmc 406 GPS Sentence \u2014 GPRMC",
+   "risk": "normal",
+   "meta": {
+    "kind": "bit",
+    "type": "toggle",
+    "bit": 4,
+    "width": 1
+   }
+  },
+  {
+   "id": "gps.Sentence_Gpvtg",
+   "label": "GPS Sentence \u2014 GPVTG",
+   "category": "gps",
+   "description": "",
+   "type": "toggle",
+   "value": false,
+   "menu": "406",
+   "offset": "0x01105",
+   "keywords": "Sentence_Gpvtg gps.Sentence_Gpvtg 406 GPS Sentence \u2014 GPVTG",
+   "risk": "normal",
+   "meta": {
+    "kind": "bit",
+    "type": "toggle",
+    "bit": 5,
+    "width": 1
+   }
+  },
+  {
    "id": "gps.Interval",
    "label": "Interval",
    "category": "gps",
@@ -6510,14 +6618,14 @@
   },
   {
    "id": "gps.PcOutput",
-   "label": "Pc Output",
+   "label": "PC Output",
    "category": "gps",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "405",
    "offset": "0x01104",
-   "keywords": "PcOutput gps.PcOutput 405 Pc Output",
+   "keywords": "PcOutput gps.PcOutput 405 PC Output",
    "risk": "normal",
    "meta": {
     "kind": "bool",
@@ -6593,114 +6701,6 @@
      "Beacon"
     ]
    ]
-  },
-  {
-   "id": "gps.Sentence_Gpgga",
-   "label": "Sentence_Gpgga",
-   "category": "gps",
-   "description": "",
-   "type": "toggle",
-   "value": false,
-   "menu": "406",
-   "offset": "0x01105",
-   "keywords": "Sentence_Gpgga gps.Sentence_Gpgga 406 Sentence_Gpgga",
-   "risk": "normal",
-   "meta": {
-    "kind": "bit",
-    "type": "toggle",
-    "bit": 0,
-    "width": 1
-   }
-  },
-  {
-   "id": "gps.Sentence_Gpgll",
-   "label": "Sentence_Gpgll",
-   "category": "gps",
-   "description": "",
-   "type": "toggle",
-   "value": false,
-   "menu": "406",
-   "offset": "0x01105",
-   "keywords": "Sentence_Gpgll gps.Sentence_Gpgll 406 Sentence_Gpgll",
-   "risk": "normal",
-   "meta": {
-    "kind": "bit",
-    "type": "toggle",
-    "bit": 1,
-    "width": 1
-   }
-  },
-  {
-   "id": "gps.Sentence_Gpgsa",
-   "label": "Sentence_Gpgsa",
-   "category": "gps",
-   "description": "",
-   "type": "toggle",
-   "value": false,
-   "menu": "406",
-   "offset": "0x01105",
-   "keywords": "Sentence_Gpgsa gps.Sentence_Gpgsa 406 Sentence_Gpgsa",
-   "risk": "normal",
-   "meta": {
-    "kind": "bit",
-    "type": "toggle",
-    "bit": 2,
-    "width": 1
-   }
-  },
-  {
-   "id": "gps.Sentence_Gpgsv",
-   "label": "Sentence_Gpgsv",
-   "category": "gps",
-   "description": "",
-   "type": "toggle",
-   "value": false,
-   "menu": "406",
-   "offset": "0x01105",
-   "keywords": "Sentence_Gpgsv gps.Sentence_Gpgsv 406 Sentence_Gpgsv",
-   "risk": "normal",
-   "meta": {
-    "kind": "bit",
-    "type": "toggle",
-    "bit": 3,
-    "width": 1
-   }
-  },
-  {
-   "id": "gps.Sentence_Gprmc",
-   "label": "Sentence_Gprmc",
-   "category": "gps",
-   "description": "",
-   "type": "toggle",
-   "value": false,
-   "menu": "406",
-   "offset": "0x01105",
-   "keywords": "Sentence_Gprmc gps.Sentence_Gprmc 406 Sentence_Gprmc",
-   "risk": "normal",
-   "meta": {
-    "kind": "bit",
-    "type": "toggle",
-    "bit": 4,
-    "width": 1
-   }
-  },
-  {
-   "id": "gps.Sentence_Gpvtg",
-   "label": "Sentence_Gpvtg",
-   "category": "gps",
-   "description": "",
-   "type": "toggle",
-   "value": false,
-   "menu": "406",
-   "offset": "0x01105",
-   "keywords": "Sentence_Gpvtg gps.Sentence_Gpvtg 406 Sentence_Gpvtg",
-   "risk": "normal",
-   "meta": {
-    "kind": "bit",
-    "type": "toggle",
-    "bit": 5,
-    "width": 1
-   }
   },
   {
    "id": "gps.TrackLog",
@@ -7157,14 +7157,14 @@
   },
   {
    "id": "aprs.FilterType_1Way",
-   "label": "Filter Type_1 Way",
+   "label": "Filter Type \u2014 1 Way",
    "category": "aprs",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "551",
    "offset": "0x01366",
-   "keywords": "FilterType_1Way aprs.FilterType_1Way 551 Filter Type_1 Way",
+   "keywords": "FilterType_1Way aprs.FilterType_1Way 551 Filter Type \u2014 1 Way",
    "risk": "normal",
    "meta": {
     "kind": "bit",
@@ -7175,14 +7175,14 @@
   },
   {
    "id": "aprs.FilterType_Digipeater",
-   "label": "Filter Type_Digipeater",
+   "label": "Filter Type \u2014 Digipeater",
    "category": "aprs",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "551",
    "offset": "0x01366",
-   "keywords": "FilterType_Digipeater aprs.FilterType_Digipeater 551 Filter Type_Digipeater",
+   "keywords": "FilterType_Digipeater aprs.FilterType_Digipeater 551 Filter Type \u2014 Digipeater",
    "risk": "normal",
    "meta": {
     "kind": "bit",
@@ -7193,14 +7193,14 @@
   },
   {
    "id": "aprs.FilterType_Mobile",
-   "label": "Filter Type_Mobile",
+   "label": "Filter Type \u2014 Mobile",
    "category": "aprs",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "551",
    "offset": "0x01366",
-   "keywords": "FilterType_Mobile aprs.FilterType_Mobile 551 Filter Type_Mobile",
+   "keywords": "FilterType_Mobile aprs.FilterType_Mobile 551 Filter Type \u2014 Mobile",
    "risk": "normal",
    "meta": {
     "kind": "bit",
@@ -7211,14 +7211,14 @@
   },
   {
    "id": "aprs.FilterType_Navitra",
-   "label": "Filter Type_Navitra",
+   "label": "Filter Type \u2014 Navitra",
    "category": "aprs",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "551",
    "offset": "0x01366",
-   "keywords": "FilterType_Navitra aprs.FilterType_Navitra 551 Filter Type_Navitra",
+   "keywords": "FilterType_Navitra aprs.FilterType_Navitra 551 Filter Type \u2014 Navitra",
    "risk": "normal",
    "meta": {
     "kind": "bit",
@@ -7229,14 +7229,14 @@
   },
   {
    "id": "aprs.FilterType_Object",
-   "label": "Filter Type_Object",
+   "label": "Filter Type \u2014 Object",
    "category": "aprs",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "551",
    "offset": "0x01366",
-   "keywords": "FilterType_Object aprs.FilterType_Object 551 Filter Type_Object",
+   "keywords": "FilterType_Object aprs.FilterType_Object 551 Filter Type \u2014 Object",
    "risk": "normal",
    "meta": {
     "kind": "bit",
@@ -7247,14 +7247,14 @@
   },
   {
    "id": "aprs.FilterType_Others",
-   "label": "Filter Type_Others",
+   "label": "Filter Type \u2014 Others",
    "category": "aprs",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "551",
    "offset": "0x01366",
-   "keywords": "FilterType_Others aprs.FilterType_Others 551 Filter Type_Others",
+   "keywords": "FilterType_Others aprs.FilterType_Others 551 Filter Type \u2014 Others",
    "risk": "normal",
    "meta": {
     "kind": "bit",
@@ -7265,14 +7265,14 @@
   },
   {
    "id": "aprs.FilterType_Weather",
-   "label": "Filter Type_Weather",
+   "label": "Filter Type \u2014 Weather",
    "category": "aprs",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "551",
    "offset": "0x01366",
-   "keywords": "FilterType_Weather aprs.FilterType_Weather 551 Filter Type_Weather",
+   "keywords": "FilterType_Weather aprs.FilterType_Weather 551 Filter Type \u2014 Weather",
    "risk": "normal",
    "meta": {
     "kind": "bit",
@@ -8015,14 +8015,14 @@
   },
   {
    "id": "aprs.PcOutput",
-   "label": "Pc Output",
+   "label": "PC Output",
    "category": "aprs",
    "description": "",
    "type": "select",
    "value": 0,
    "menu": "590",
    "offset": "0x01216",
-   "keywords": "PcOutput aprs.PcOutput 590 Pc Output",
+   "keywords": "PcOutput aprs.PcOutput 590 PC Output",
    "risk": "normal",
    "meta": {
     "kind": "byte",
@@ -8143,14 +8143,14 @@
   },
   {
    "id": "aprs.QsyInStatus",
-   "label": "Qsy In Status",
+   "label": "QSY In Status",
    "category": "aprs",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "520",
    "offset": "0x01361",
-   "keywords": "QsyInStatus aprs.QsyInStatus 520 Qsy In Status",
+   "keywords": "QsyInStatus aprs.QsyInStatus 520 QSY In Status",
    "risk": "normal",
    "meta": {
     "kind": "bool",
@@ -8159,14 +8159,14 @@
   },
   {
    "id": "aprs.QsyLimit",
-   "label": "Qsy Limit",
+   "label": "QSY Limit",
    "category": "aprs",
    "description": "",
    "type": "number",
    "value": 0,
    "menu": "523",
    "offset": "0x01364",
-   "keywords": "QsyLimit aprs.QsyLimit 523 Qsy Limit",
+   "keywords": "QsyLimit aprs.QsyLimit 523 QSY Limit",
    "risk": "normal",
    "meta": {
     "kind": "byte",
@@ -8181,14 +8181,14 @@
   },
   {
    "id": "aprs.QsyShiftOffset",
-   "label": "Qsy Shift Offset",
+   "label": "QSY Shift Offset",
    "category": "aprs",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "522",
    "offset": "0x01363",
-   "keywords": "QsyShiftOffset aprs.QsyShiftOffset 522 Qsy Shift Offset",
+   "keywords": "QsyShiftOffset aprs.QsyShiftOffset 522 QSY Shift Offset",
    "risk": "normal",
    "meta": {
     "kind": "bool",
@@ -8197,14 +8197,14 @@
   },
   {
    "id": "aprs.QsyToneNarrow",
-   "label": "Qsy Tone Narrow",
+   "label": "QSY Tone Narrow",
    "category": "aprs",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "521",
    "offset": "0x01362",
-   "keywords": "QsyToneNarrow aprs.QsyToneNarrow 521 Qsy Tone Narrow",
+   "keywords": "QsyToneNarrow aprs.QsyToneNarrow 521 QSY Tone Narrow",
    "risk": "normal",
    "meta": {
     "kind": "bool",
@@ -8377,14 +8377,14 @@
   },
   {
    "id": "aprs.TncDcdSense",
-   "label": "TNC Dcd Sense",
+   "label": "TNC DCD Sense",
    "category": "aprs",
    "description": "",
    "type": "select",
    "value": 0,
    "menu": "507",
    "offset": "0x0120D",
-   "keywords": "TncDcdSense aprs.TncDcdSense 507 TNC Dcd Sense",
+   "keywords": "TncDcdSense aprs.TncDcdSense 507 TNC DCD Sense",
    "risk": "normal",
    "meta": {
     "kind": "byte",
@@ -9686,6 +9686,132 @@
    }
   },
   {
+   "id": "dv.SentenceGpsDataTx_Aprs",
+   "label": "GPS Sentence Data TX \u2014 APRS",
+   "category": "dv",
+   "description": "",
+   "type": "toggle",
+   "value": false,
+   "menu": "631",
+   "offset": "0x01A0B",
+   "keywords": "SentenceGpsDataTx_Aprs dv.SentenceGpsDataTx_Aprs 631 GPS Sentence Data TX \u2014 APRS",
+   "risk": "normal",
+   "meta": {
+    "kind": "bit",
+    "type": "toggle",
+    "bit": 6,
+    "width": 1
+   }
+  },
+  {
+   "id": "dv.SentenceGpsDataTx_Gpgga",
+   "label": "GPS Sentence Data TX \u2014 GPGGA",
+   "category": "dv",
+   "description": "",
+   "type": "toggle",
+   "value": false,
+   "menu": "631",
+   "offset": "0x01A0B",
+   "keywords": "SentenceGpsDataTx_Gpgga dv.SentenceGpsDataTx_Gpgga 631 GPS Sentence Data TX \u2014 GPGGA",
+   "risk": "normal",
+   "meta": {
+    "kind": "bit",
+    "type": "toggle",
+    "bit": 0,
+    "width": 1
+   }
+  },
+  {
+   "id": "dv.SentenceGpsDataTx_Gpgll",
+   "label": "GPS Sentence Data TX \u2014 GPGLL",
+   "category": "dv",
+   "description": "",
+   "type": "toggle",
+   "value": false,
+   "menu": "631",
+   "offset": "0x01A0B",
+   "keywords": "SentenceGpsDataTx_Gpgll dv.SentenceGpsDataTx_Gpgll 631 GPS Sentence Data TX \u2014 GPGLL",
+   "risk": "normal",
+   "meta": {
+    "kind": "bit",
+    "type": "toggle",
+    "bit": 1,
+    "width": 1
+   }
+  },
+  {
+   "id": "dv.SentenceGpsDataTx_Gpgsa",
+   "label": "GPS Sentence Data TX \u2014 GPGSA",
+   "category": "dv",
+   "description": "",
+   "type": "toggle",
+   "value": false,
+   "menu": "631",
+   "offset": "0x01A0B",
+   "keywords": "SentenceGpsDataTx_Gpgsa dv.SentenceGpsDataTx_Gpgsa 631 GPS Sentence Data TX \u2014 GPGSA",
+   "risk": "normal",
+   "meta": {
+    "kind": "bit",
+    "type": "toggle",
+    "bit": 2,
+    "width": 1
+   }
+  },
+  {
+   "id": "dv.SentenceGpsDataTx_Gpgsv",
+   "label": "GPS Sentence Data TX \u2014 GPGSV",
+   "category": "dv",
+   "description": "",
+   "type": "toggle",
+   "value": false,
+   "menu": "631",
+   "offset": "0x01A0B",
+   "keywords": "SentenceGpsDataTx_Gpgsv dv.SentenceGpsDataTx_Gpgsv 631 GPS Sentence Data TX \u2014 GPGSV",
+   "risk": "normal",
+   "meta": {
+    "kind": "bit",
+    "type": "toggle",
+    "bit": 3,
+    "width": 1
+   }
+  },
+  {
+   "id": "dv.SentenceGpsDataTx_Gprmc",
+   "label": "GPS Sentence Data TX \u2014 GPRMC",
+   "category": "dv",
+   "description": "",
+   "type": "toggle",
+   "value": false,
+   "menu": "631",
+   "offset": "0x01A0B",
+   "keywords": "SentenceGpsDataTx_Gprmc dv.SentenceGpsDataTx_Gprmc 631 GPS Sentence Data TX \u2014 GPRMC",
+   "risk": "normal",
+   "meta": {
+    "kind": "bit",
+    "type": "toggle",
+    "bit": 4,
+    "width": 1
+   }
+  },
+  {
+   "id": "dv.SentenceGpsDataTx_Gpvtg",
+   "label": "GPS Sentence Data TX \u2014 GPVTG",
+   "category": "dv",
+   "description": "",
+   "type": "toggle",
+   "value": false,
+   "menu": "631",
+   "offset": "0x01A0B",
+   "keywords": "SentenceGpsDataTx_Gpvtg dv.SentenceGpsDataTx_Gpvtg 631 GPS Sentence Data TX \u2014 GPVTG",
+   "risk": "normal",
+   "meta": {
+    "kind": "bit",
+    "type": "toggle",
+    "bit": 5,
+    "width": 1
+   }
+  },
+  {
    "id": "dv.MyCallsignSelectDvGateway",
    "label": "My Callsign Select DV Gateway",
    "category": "dv",
@@ -9769,144 +9895,18 @@
   },
   {
    "id": "dv.RxAfcTxRx",
-   "label": "RX Afc TX RX",
+   "label": "RX AFC TX RX",
    "category": "dv",
    "description": "",
    "type": "toggle",
    "value": false,
    "menu": "616",
    "offset": "0x01A04",
-   "keywords": "RxAfcTxRx dv.RxAfcTxRx 616 RX Afc TX RX",
+   "keywords": "RxAfcTxRx dv.RxAfcTxRx 616 RX AFC TX RX",
    "risk": "normal",
    "meta": {
     "kind": "bool",
     "type": "toggle"
-   }
-  },
-  {
-   "id": "dv.SentenceGpsDataTx_Aprs",
-   "label": "Sentence GPS Data Tx_Aprs",
-   "category": "dv",
-   "description": "",
-   "type": "toggle",
-   "value": false,
-   "menu": "631",
-   "offset": "0x01A0B",
-   "keywords": "SentenceGpsDataTx_Aprs dv.SentenceGpsDataTx_Aprs 631 Sentence GPS Data Tx_Aprs",
-   "risk": "normal",
-   "meta": {
-    "kind": "bit",
-    "type": "toggle",
-    "bit": 6,
-    "width": 1
-   }
-  },
-  {
-   "id": "dv.SentenceGpsDataTx_Gpgga",
-   "label": "Sentence GPS Data Tx_Gpgga",
-   "category": "dv",
-   "description": "",
-   "type": "toggle",
-   "value": false,
-   "menu": "631",
-   "offset": "0x01A0B",
-   "keywords": "SentenceGpsDataTx_Gpgga dv.SentenceGpsDataTx_Gpgga 631 Sentence GPS Data Tx_Gpgga",
-   "risk": "normal",
-   "meta": {
-    "kind": "bit",
-    "type": "toggle",
-    "bit": 0,
-    "width": 1
-   }
-  },
-  {
-   "id": "dv.SentenceGpsDataTx_Gpgll",
-   "label": "Sentence GPS Data Tx_Gpgll",
-   "category": "dv",
-   "description": "",
-   "type": "toggle",
-   "value": false,
-   "menu": "631",
-   "offset": "0x01A0B",
-   "keywords": "SentenceGpsDataTx_Gpgll dv.SentenceGpsDataTx_Gpgll 631 Sentence GPS Data Tx_Gpgll",
-   "risk": "normal",
-   "meta": {
-    "kind": "bit",
-    "type": "toggle",
-    "bit": 1,
-    "width": 1
-   }
-  },
-  {
-   "id": "dv.SentenceGpsDataTx_Gpgsa",
-   "label": "Sentence GPS Data Tx_Gpgsa",
-   "category": "dv",
-   "description": "",
-   "type": "toggle",
-   "value": false,
-   "menu": "631",
-   "offset": "0x01A0B",
-   "keywords": "SentenceGpsDataTx_Gpgsa dv.SentenceGpsDataTx_Gpgsa 631 Sentence GPS Data Tx_Gpgsa",
-   "risk": "normal",
-   "meta": {
-    "kind": "bit",
-    "type": "toggle",
-    "bit": 2,
-    "width": 1
-   }
-  },
-  {
-   "id": "dv.SentenceGpsDataTx_Gpgsv",
-   "label": "Sentence GPS Data Tx_Gpgsv",
-   "category": "dv",
-   "description": "",
-   "type": "toggle",
-   "value": false,
-   "menu": "631",
-   "offset": "0x01A0B",
-   "keywords": "SentenceGpsDataTx_Gpgsv dv.SentenceGpsDataTx_Gpgsv 631 Sentence GPS Data Tx_Gpgsv",
-   "risk": "normal",
-   "meta": {
-    "kind": "bit",
-    "type": "toggle",
-    "bit": 3,
-    "width": 1
-   }
-  },
-  {
-   "id": "dv.SentenceGpsDataTx_Gprmc",
-   "label": "Sentence GPS Data Tx_Gprmc",
-   "category": "dv",
-   "description": "",
-   "type": "toggle",
-   "value": false,
-   "menu": "631",
-   "offset": "0x01A0B",
-   "keywords": "SentenceGpsDataTx_Gprmc dv.SentenceGpsDataTx_Gprmc 631 Sentence GPS Data Tx_Gprmc",
-   "risk": "normal",
-   "meta": {
-    "kind": "bit",
-    "type": "toggle",
-    "bit": 4,
-    "width": 1
-   }
-  },
-  {
-   "id": "dv.SentenceGpsDataTx_Gpvtg",
-   "label": "Sentence GPS Data Tx_Gpvtg",
-   "category": "dv",
-   "description": "",
-   "type": "toggle",
-   "value": false,
-   "menu": "631",
-   "offset": "0x01A0B",
-   "keywords": "SentenceGpsDataTx_Gpvtg dv.SentenceGpsDataTx_Gpvtg 631 Sentence GPS Data Tx_Gpvtg",
-   "risk": "normal",
-   "meta": {
-    "kind": "bit",
-    "type": "toggle",
-    "bit": 5,
-    "width": 1
    }
   },
   {
@@ -10059,14 +10059,14 @@
   },
   {
    "id": "radio.KissModeInterface",
-   "label": "Kiss Mode Interface",
+   "label": "KISS Mode Interface",
    "category": "interfaces",
    "description": "",
    "type": "select",
    "value": 0,
    "menu": "983",
    "offset": "0x01090",
-   "keywords": "KissModeInterface radio.KissModeInterface 983 Kiss Mode Interface",
+   "keywords": "KissModeInterface radio.KissModeInterface 983 KISS Mode Interface",
    "risk": "normal",
    "meta": {
     "kind": "byte",
@@ -10086,14 +10086,14 @@
   },
   {
    "id": "radio.PcOutputInterfaceAprs",
-   "label": "Pc Output Interface APRS",
+   "label": "PC Output Interface APRS",
    "category": "interfaces",
    "description": "",
    "type": "select",
    "value": 0,
    "menu": "982",
    "offset": "0x0108F",
-   "keywords": "PcOutputInterfaceAprs radio.PcOutputInterfaceAprs 982 Pc Output Interface APRS",
+   "keywords": "PcOutputInterfaceAprs radio.PcOutputInterfaceAprs 982 PC Output Interface APRS",
    "risk": "normal",
    "meta": {
     "kind": "byte",
@@ -10113,14 +10113,14 @@
   },
   {
    "id": "radio.PcOutputInterfaceGps",
-   "label": "Pc Output Interface GPS",
+   "label": "PC Output Interface GPS",
    "category": "interfaces",
    "description": "",
    "type": "select",
    "value": 0,
    "menu": "981",
    "offset": "0x0108E",
-   "keywords": "PcOutputInterfaceGps radio.PcOutputInterfaceGps 981 Pc Output Interface GPS",
+   "keywords": "PcOutputInterfaceGps radio.PcOutputInterfaceGps 981 PC Output Interface GPS",
    "risk": "normal",
    "meta": {
     "kind": "byte",

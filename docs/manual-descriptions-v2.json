@@ -60,7 +60,7 @@
   "ref": "TH-D75E User Manual p.12-12 'Setting the PC Output (APRS) Interface' and p.12-13 duplicated-interface notes (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=52)"
  },
  "radio.PcOutputInterfaceGps": {
-  "what": "Selects whether GPS NMEA data output to a PC is sent over USB or Bluetooth. Works together with the GPS 'Pc Output' on/off setting. Caveat: GPS output stops in KISS or DV/DR mode; and if PC Output (GPS) and the DV Gateway interface are set to the same port, NMEA sentences are not output even with GPS PC output turned on.",
+  "what": "Selects whether GPS NMEA data output to a PC is sent over USB or Bluetooth. Works together with the GPS 'PC Output' on/off setting. Caveat: GPS output stops in KISS or DV/DR mode; and if PC Output (GPS) and the DV Gateway interface are set to the same port, NMEA sentences are not output even with GPS PC output turned on.",
   "input": "Select USB or Bluetooth (Menu No. 981; console shows raw 0/1).",
   "ref": "TH-D75E User Manual p.12-12 'Setting the PC Output (GPS) Interface' and p.12-13 notes; \u00a716 GPS \u2014 'You can select USB or Bluetooth by Menu No. 981' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=52)"
  },
@@ -342,7 +342,7 @@
  "dv.MyCallsignSelectDvGateway": {
   "what": "Selects which of the registered 'My Callsign' entries (up to 6, each up to 8 characters plus an optional 4-character identification code) is used in DV Gateway / Reflector Terminal Mode. DV Gateway operation requires a dedicated callsign here \u2014 the Menu 610 callsign (DV/DR mode) does not apply in Reflector Terminal Mode.",
   "input": "Pick the callsign slot 0\u20135 in the console (manual: select a number for registration in Menu No. 651, press [A/B], enter the callsign). Raw-value\u2194slot mapping unverified; registration is done on the radio in Menu 651.",
-  "ref": "TH-D75E User Manual (TH-D75A/E, B5A-4505-00-01) docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=99 p.16-13 'DV GATEWAY MODE \u2014 My Callsign'; TH-D75A/E In-Depth Manual docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=99 \u00a74.5.1 (Menu No.651 setup)"
+  "ref": "TH-D75E User Manual (TH-D75A/E, B5A-4505-00-01) docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=99 p.16-13 'DV GATEWAY MODE \u2014 My Callsign'; TH-D75A/E In-Depth Manual docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=99 \u00a74.5.1 (Menu No. 651 setup)"
  },
  "dv.MyDvMessageSelect": {
   "what": "Selects/registers the TX Message used in DV/DR voice operation: Menu 611 ('TX Message') holds up to five messages of up to 20 characters each, and the selected message is what gets transmitted when you press [PTT] (per the manual's registering procedure). The console labels this item 'My DV Message Select' and exposes a raw 0\u20135 selector; the exact mapping of raw values to message slots is unverified.",
@@ -417,62 +417,62 @@
  "aprs.AprsKey": {
   "what": "The 'APRS key' check box of the APRS Lock function (Menu No. 509), which prevents accidentally changing the data-band frequency or transmitting on the data band. With this lock checked, the data-band frequency cannot be changed and, while in APRS mode, pressing [F],[TNC] will not exit APRS mode. The console exposes the three APRS Lock check boxes (Frequency, PTT, APRS key) as separate toggles.",
   "input": "Toggle On/Off (Menu No. 509 'APRS Lock': check or uncheck [APRS key], then press [ENT]/[A/B]).",
-  "ref": "TH-D75E User Manual p.14-13 'APRS LOCK' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74); menu table p.6-3 '509 APRS Lock \u2014 Frequency/PTT/APRS Key: All unchecked'"
+  "ref": "TH-D75E User Manual p.14-13 'APRS LOCK' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74); menu table p.6-3 '509 APRS Lock \u2014 Frequency/PTT/APRS Key: All unchecked'"
  },
  "aprs.AprsVoice": {
   "what": "Announces by voice the sending station's callsign and message/content information when an APRS signal or message is received, so you can hear who is calling without looking at the screen. The manual notes this function operates regardless of the Voice Guidance mode setting (Menu No. 916).",
   "input": "Select Off or On (Menu No. 575).",
-  "ref": "TH-D75E User Manual p.14-21 'APRS VOICE' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=82 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=82); menu table p.6-4 '575 APRS Voice \u2014 Off/On'"
+  "ref": "TH-D75E User Manual p.14-21 'APRS VOICE' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=82; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=82); menu table p.6-4 '575 APRS Voice \u2014 Off/On'"
  },
  "aprs.AutoReplyDelayTime": {
   "what": "The wait time before the auto-reply message is sent after an APRS message is received. If you operate the transceiver during the delay the auto-reply is canceled; a message received while the countdown is running resets it, and several messages from the same caller during the delay produce only one reply. At 0 seconds the reply goes out immediately after the received message is acknowledged; the default is 10 seconds.",
   "input": "Select 0, 10, 20, 30, or 60 seconds (Menu No. 563); default 10.",
-  "ref": "TH-D75E User Manual p.14-20 'Reply Delay Time' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=81 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=81); menu table p.6-4 '563 Reply Delay Time \u2014 0/10/20/30/60 [sec]'"
+  "ref": "TH-D75E User Manual p.14-20 'Reply Delay Time' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=81; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=81); menu table p.6-4 '563 Reply Delay Time \u2014 0/10/20/30/60 [sec]'"
  },
  "aprs.AutoReplyMessage": {
   "what": "The text that is automatically sent back as a reply when an APRS message is received and Auto Reply is On. The radio adds 'AA:' ('Auto Answer message') to the beginning of every auto-reply message, per the recommendations of APRS SPEC Addendum 1.1. The radio's entry screen counts up to 50 characters, while the console field is larger (67 bytes) \u2014 stay within the manual's 50-character limit.",
   "input": "Text, alphanumeric plus special ASCII characters, up to 50 characters (Menu No. 564; console maxlength 67). Example: entering 'QRT, driving' is sent as 'AA:QRT, driving'.",
-  "ref": "TH-D75E User Manual p.14-19 'STORING AUTO MESSAGE REPLY / Auto Reply' (AA: note) and p.14-20 'Reply Message Text' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=80 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=80); menu table p.6-4 '564 Reply Message Text \u2014 Up to 50 characters'"
+  "ref": "TH-D75E User Manual p.14-19 'STORING AUTO MESSAGE REPLY / Auto Reply' (AA: note) and p.14-20 'Reply Message Text' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=80; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=80); menu table p.6-4 '564 Reply Message Text \u2014 Up to 50 characters'"
  },
  "aprs.AutoReplyOnOff": {
   "what": "Turns the APRS auto-reply function on or off: when On, a preset message is automatically returned when a message is received (the manual's example is driving, when you cannot answer immediately). 'AA:' is automatically added to the beginning of all auto-reply messages. Which stations get the reply is limited by Auto Reply Target Call, and the timing by Auto Reply Delay Time.",
   "input": "Select Off or On (Menu No. 561).",
-  "ref": "TH-D75E User Manual p.14-19 'STORING AUTO MESSAGE REPLY / Auto Reply' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=80 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=80); menu table p.6-4 '561 Auto Reply \u2014 Off/On'"
+  "ref": "TH-D75E User Manual p.14-19 'STORING AUTO MESSAGE REPLY / Auto Reply' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=80; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=80); menu table p.6-4 '561 Auto Reply \u2014 Off/On'"
  },
  "aprs.AutoReplyTargetCall": {
   "what": "Presets the callsign of the station(s) that should receive the automatic reply \u2014 'when there is a message you would like to reply to for the specific Callsign, preset that Callsign for automatic responses'. The wildcard mark (*) is supported, so e.g. 'JA1*' sends a response to all callsigns beginning with JA1. The manual does not state what happens when this is left empty (presumably any sender is replied to) \u2014 unverified.",
   "input": "Callsign text, up to 9 characters, * wildcard allowed (Menu No. 562). Example: JA1*.",
-  "ref": "TH-D75E User Manual p.14-20 'Reply To Callsign' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=81 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=81); menu table p.6-4 '562 Reply To \u2014 Up to 9 characters'"
+  "ref": "TH-D75E User Manual p.14-20 'Reply To Callsign' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=81; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=81); menu table p.6-4 '562 Reply To \u2014 Up to 9 characters'"
  },
  "aprs.BeaconAltitudeOff": {
   "what": "Selects whether altitude information is transmitted with your APRS position/beacon data \u2014 when off, altitude is omitted from transmitted APRS data. Note: when the beacon type is NAVITRA, this information will not appear on the display either way. The console item is labeled 'Beacon Altitude Off'; the radio's menu is 'Altitude' (Off/On), so confirm the toggle polarity on the radio before relying on the console switch.",
   "input": "Select Off or On (Menu No. 515 'Altitude').",
-  "ref": "TH-D75E User Manual p.14-14 'Altitude Information' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75); menu table p.6-4 '515 Altitude \u2014 Off/On'"
+  "ref": "TH-D75E User Manual p.14-14 'Altitude Information' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75); menu table p.6-4 '515 Altitude \u2014 Off/On'"
  },
  "aprs.BeaconSpeedOff": {
   "what": "Selects whether GPS-derived speed information is included in the APRS position/beacon packets you transmit (Menu No. 514 'Speed'). Off omits your speed from the beacon; On sends it so tracking services can show how fast you are moving. The console item is labeled 'Beacon Speed Off' and exposed as a plain toggle (default Off), so confirm the real polarity on the radio before relying on the console switch.",
   "input": "Select On or Off (Menu No. 514). Example: Off if you do not want your driving speed published in your beacons.",
-  "ref": "TH-D75E User Manual p.14-14 'Speed Information' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75); menu table p.6-4 '514 Speed \u2014 Off/On'"
+  "ref": "TH-D75E User Manual p.14-14 'Speed Information' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75); menu table p.6-4 '514 Speed \u2014 Off/On'"
  },
  "aprs.BeaconTxDecay": {
   "what": "Decay Algorithm: continuously extends the beacon transmission interval while your position data does not change, so a parked or stationary station does not flood the channel (with a 1-minute interval the manual's example runs 2, 4, 8, 16 minutes, capped at 32 minutes); when your position changes again, transmission returns to the set Initial Interval, and a busy channel defers the send. Manual note: when jointly used with Proportional Pathing, speeds of 1 knot or slower use the decay pattern while 3 knots or faster switch to Proportional Pathing. Has no effect when Beacon TX Method is SmartBeaconing.",
   "input": "Select On or Off (Menu No. 512).",
-  "ref": "TH-D75E User Manual p.14-14 'Decay Algorithm' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75); menu table p.6-4 '512 Decay Algorithm \u2014 Off/On'"
+  "ref": "TH-D75E User Manual p.14-14 'Decay Algorithm' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75); menu table p.6-4 '512 Decay Algorithm \u2014 Off/On'"
  },
  "aprs.BeaconTxInterval": {
   "what": "The 'Initial Interval' \u2014 how often beacons/APRS packets are transmitted automatically when Beacon TX Method is 'Auto' (Menu No. 511); the default is 1 minute. While signals are present a packet is not sent at the interval and goes out after the channel drops; with Auto and Beacon ON, finishing the setting also fires one immediate transmission. Has no effect when Method is SmartBeaconing, which computes its own intervals from speed/direction.",
   "input": "Select 0.2, 0.5, 1, 2, 3, 5, 10, 20, 30, or 60 minutes (Menu No. 511); default 1. Example: 5 for a less aggressive mobile beacon.",
-  "ref": "TH-D75E User Manual p.14-13 'Initial Interval Time' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74); menu table p.6-4 '511 Initial Interval \u2014 0.2/0.5/1/2/3/5/10/20/30/60 [min]'"
+  "ref": "TH-D75E User Manual p.14-13 'Initial Interval Time' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74); menu table p.6-4 '511 Initial Interval \u2014 0.2/0.5/1/2/3/5/10/20/30/60 [min]'"
  },
  "aprs.BeaconTxMethod": {
   "what": "Selects how your APRS beacon is transmitted (Menu No. 510). Manual: each [BCN] press sends one beacon. PTT: arm with [BCN], then press and hold [PTT] and speak into the microphone; releasing [PTT] transmits the beacon, and you cannot retransmit until the Initial Interval has passed (wait for the BCN indicator to blink). Auto: arm with [BCN], which sends one beacon and then transmits automatically at the Initial Interval period. SmartBeaconing: after one manual position transmission, beacons go out automatically at intervals computed from your speed and direction (Menus 530-535); selecting it disables the Initial Interval, Decay Algorithm and Proportional Pathing features. The console flags this item high-risk because it changes how (and whether) your station appears on air.",
   "input": "Select Manual, PTT, Auto, or SmartBeaconing (Menu No. 510). SmartBeaconing additionally needs Menus 530-535 configured (low/high speed, slow/fast rate, turn angle/slope/time).",
-  "ref": "TH-D75E User Manual p.14-13 'SETTING TX BEACON / Beacon Transmit Method' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74) and p.14-17 'SETTING SmartBeaconing' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74); menu table p.6-4 '510 Method \u2014 Manual/PTT/Auto/SmartBeaconing'"
+  "ref": "TH-D75E User Manual p.14-13 'SETTING TX BEACON / Beacon Transmit Method' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74) and p.14-17 'SETTING SmartBeaconing' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74); menu table p.6-4 '510 Method \u2014 Manual/PTT/Auto/SmartBeaconing'"
  },
  "aprs.BeaconTxProportion": {
   "what": "Proportional Pathing: automatically varies the digipeater path used for each beacon transmission over elapsed time to reduce channel occupancy (Menu No. 513). Manual example with a 2-minute interval and path WIDE1-1, WIDE2-1: transmissions alternate DIRECT, WIDE1-1 (1 hop), DIRECT, WIDE1-1+WIDE2-1 (2 hops), repeating. When Decay Algorithm is On its extended interval takes precedence. Has no effect when Method is SmartBeaconing.",
   "input": "Select On or Off (Menu No. 513).",
-  "ref": "TH-D75E User Manual p.14-14 'Proportional Pathing' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75); menu table p.6-4 '513 Prop. Pathing \u2014 Off/On'"
+  "ref": "TH-D75E User Manual p.14-14 'Proportional Pathing' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=75); menu table p.6-4 '513 Prop. Pathing \u2014 Off/On'"
  },
  "aprs.BeaconType": {
   "what": "A raw 0/1 byte exposed by the console as 'Beacon Type' with no matching menu number in the TH-D75 user manual; the meaning of the two values is unverified. On older Kenwood APRS radios (TM-D710/RC-D710, Menu 600) 'Beacon Type' selects the APRS or NAVITRA beacon format, and the TH-D75 manual only mentions NAVITRA in passing \u2014 e.g. 'When the beacon type is [NAVITRA], this information will not appear on the display' under Altitude Information, plus NAVITRA as a station-list filter type. Leave this setting alone unless you have confirmed on the radio what the raw values do.",
@@ -482,17 +482,17 @@
  "aprs.BulletinGroup": {
   "what": "Bulletin group codes filter which APRS bulletins you receive: once you program one or more codes, bulletins addressed to groups that do not use any of your codes are not received (Menu No. 595). Up to 6 codes can be programmed, each up to 5 characters, separated by commas \u2014 which matches the console's 35-character field (6 x 5 chars + 5 commas).",
   "input": "Text, 0-9, A-Z, comma and hyphen; up to 5 characters per code, up to 6 codes comma-separated (Menu No. 595). Example: 'RACES,SKYWARN'. Leave empty to receive bulletins for all groups.",
-  "ref": "TH-D75E User Manual p.14-24 'Bulletin Group Code' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=85 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=85); menu table p.6-5 '595 Bulletin Group Code \u2014 Up to 5 characters x 6 codes'"
+  "ref": "TH-D75E User Manual p.14-24 'Bulletin Group Code' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=85; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=85); menu table p.6-5 '595 Bulletin Group Code \u2014 Up to 5 characters x 6 codes'"
  },
  "aprs.CursorControl": {
   "what": "Chooses how the cursor behaves on the APRS station list screen. Followed: the cursor follows the highlighted callsign and the detail screen keeps showing the selected callsign. Fixed: the cursor is pinned at the latest station (list number 1, with a pin symbol) and the detail screen always shows the newest station. On the radio this is switched by pressing [MODE] on the station list; the console exposes it as a raw 0/1 byte and which value is Followed vs Fixed is unverified.",
   "input": "Raw byte 0 or 1 (console-only; no menu number \u2014 on the radio it is the [MODE] toggle on the station list screen). 0/1 mapping unverified.",
-  "ref": "TH-D75E User Manual p.14-7 'Cursor Control' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=68 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=68)"
+  "ref": "TH-D75E User Manual p.14-7 'Cursor Control' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=68; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=68)"
  },
  "aprs.DigipeatMyCallsign": {
   "what": "Decides whether the radio relays (digipeats) received packets whose path contains your own callsign (set in Menu No. 500) when it is used as a standalone digipeater. With On, a matching packet is retransmitted with the digipeat completion flag (*) added to your callsign in the path (manual example: W4DJY-1 becomes W4DJY-1*); with Off, such packets are not relayed. It operates independently of the alias-based relay methods UIdigipeat, UIflood and UItrace (Menu No. 582/584/587), which the In-Depth Manual's digipeater setup examples also turn on alongside it.",
   "input": "Select Off or On (Menu No. 580 'Digipeat(MyCall)').",
-  "ref": "TH-D75E User Manual p.14-21 'Digipeat (My Call)' and the p.14-22 note 'Each Digipeat(MyCall), UIdigipeat, UIfood, UItrace can operate independently' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=82); menu table p.6-4 '580 Digipeat(MyCall) \u2014 Off/On'; TH-D75A/E In-Depth Manual \u00a72.5 digipeater configuration examples set Menu No.580 to On (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=82)"
+  "ref": "TH-D75E User Manual p.14-21 'Digipeat (My Call)' and the p.14-22 note 'Each Digipeat(MyCall), UIdigipeat, UIfood, UItrace can operate independently' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=82); menu table p.6-4 '580 Digipeat(MyCall) \u2014 Off/On'; TH-D75A/E In-Depth Manual \u00a72.5 digipeater configuration examples set Menu No. 580 to On (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=82)"
  },
  "aprs.FastRateTime": {
   "what": "The beacon transmission interval used by SmartBeaconing when you are driving faster than the High Speed threshold (Menu No. 530), so it only takes effect when the beacon method is SmartBeaconing (Menu No. 510). Between the Low and High Speed thresholds the interval is interpolated (Fast Rate \u00d7 High Speed \u00f7 current speed), and below Low Speed the Slow Rate interval (Menu No. 531) applies. Shorter values give more frequent position reports at speed but use more airtime; the manual's example uses 120 s.",
@@ -542,12 +542,12 @@
  "aprs.Frequency": {
   "what": "The 'Frequency' check box of the APRS Lock function (Menu No. 509). With the lock checked, the data-band (APRS) frequency is locked and cannot be changed, preventing accidental retuning away from the APRS frequency while working APRS; it is one of the three APRS Lock check boxes (Frequency, PTT, APRS Key).",
   "input": "Toggle On/Off (Menu No. 509 'APRS Lock': check or uncheck [Frequency], then press [ENT]/[A/B]).",
-  "ref": "TH-D75E User Manual p.14-13 'APRS LOCK' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74); menu table p.6-3 '509 APRS Lock \u2014 Frequency/PTT/APRS Key'"
+  "ref": "TH-D75E User Manual p.14-13 'APRS LOCK' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74); menu table p.6-3 '509 APRS Lock \u2014 Frequency/PTT/APRS Key'"
  },
  "aprs.HiSpeedSpeed": {
   "what": "The SmartBeaconing high-speed threshold (Menu No. 530). When your moving speed exceeds this value, position beacons are transmitted at the Fast Rate interval (Menu No. 532); between the Low Speed and High Speed values SmartBeaconing shortens the interval proportionally as speed rises, so beacons keep up when driving fast.",
   "input": "Choose a speed from 2 to 90 in the radio's speed unit (mi/h, km/h or knots) (Menu No. 530, set together with Low Speed Speed).",
-  "ref": "TH-D75E User Manual p.78 'SETTING SmartBeaconing \u2014 Low Speed/High Speed', Menu No. 530 (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
+  "ref": "TH-D75E User Manual p.78 'SETTING SmartBeaconing \u2014 Low Speed/High Speed', Menu No. 530 (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
  },
  "aprs.IconNavitra": {
   "what": "Selects one of 15 Navitra icon variants (0\u201314) in the Menu No. 501 icon settings. The manual evidence and console docs do not document what the 15 variants map to \u2014 presumably Navitra station symbol variants shown for Navitra traffic; marked unverified.",
@@ -667,22 +667,22 @@
  "aprs.PcOutput": {
   "what": "Decides what the radio sends out of its USB port/Bluetooth after receiving APRS packet or waypoint data, so you can verify received data on a connected PC or app: Off (nothing), Raw Packets (raw packet data) or Waypoints (waypoint-format data). Per the manual's note, only received information frames are output \u2014 connect/disconnect/acknowledgement control frames are not.",
   "input": "Pick Off, Raw Packets or Waypoints (Menu No. 590 'PC Output').",
-  "ref": "TH-D75E User Manual 'PC OUTPUT' section, Menu No. 590 (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf ; docs/refs/TH-D75E-IDM-manual.pdf)"
+  "ref": "TH-D75E User Manual 'PC OUTPUT' section, Menu No. 590 (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf; docs/refs/TH-D75E-IDM-manual.pdf)"
  },
  "aprs.PositionComment": {
   "what": "Selects the position comment that is always attached to your transmitted APRS position data \u2014 one of 15 preset comments such as [Off Duty], [Enroute], [In Service], [PRIORITY] or [EMERGENCY!], chosen to match your situation. Unlike the free-form Status Text (Menu 503: any 42-character comment, 5 memory channels), position comments are fixed presets.",
   "input": "Pick one of the 15 comments (Menu No. 502), e.g., 'Enroute' while mobile or 'EMERGENCY!' in an emergency; the available text does not describe how the CUSTOM 0\u20136 slots are filled (unverified).",
-  "ref": "TH-D75E User Manual 'POSITION COMMENT / STATUS TEXT' section, Menu No. 502 (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf ; English PDF: docs/refs/TH-D75E-IDM-manual.pdf)"
+  "ref": "TH-D75E User Manual 'POSITION COMMENT / STATUS TEXT' section, Menu No. 502 (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf; English PDF: docs/refs/TH-D75E-IDM-manual.pdf)"
  },
  "aprs.Ptt": {
   "what": "The 'PTT' check box of the APRS Lock function (Menu No. 509): with it checked, PTT transmission is locked so the radio cannot transmit on the data band while APRS is in use, preventing accidental transmits \u2014 one of the three APRS Lock check boxes alongside Frequency and APRS Key. It ships unchecked.",
   "input": "Toggle On/Off (Menu No. 509 'APRS Lock': check or uncheck [PTT], then press [ENT]/[A/B]).",
-  "ref": "TH-D75E User Manual p.14-13 'APRS LOCK' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74 ; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74); menu table p.6-3 '509 APRS Lock \u2014 Frequency/PTT/APRS Key'"
+  "ref": "TH-D75E User Manual p.14-13 'APRS LOCK' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74; docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf#page=74); menu table p.6-3 '509 APRS Lock \u2014 Frequency/PTT/APRS Key'"
  },
  "aprs.QsyInStatus": {
   "what": "Master switch for the QSY function: when on, the radio automatically embeds the voice frequency of the non-APRS band at the beginning of your beacon's status text (format FFF.FFF MHz), so a receiving station can press [Tune] to jump straight to your voice frequency. Receiving QSY data shows an 'F' marker and enables the Tune operation.",
   "input": "Toggle On/Off (Menu No. 520); menus 521\u2013523 control what extra QSY details are included and how far Tune is allowed.",
-  "ref": "TH-D75E User Manual p.77 'QSY FUNCTION' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf ; English PDF docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf); TH-D75A/E In-Depth Manual \u00a72.3.3 (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
+  "ref": "TH-D75E User Manual p.77 'QSY FUNCTION' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf; English PDF docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf); TH-D75A/E In-Depth Manual \u00a72.3.3 (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
  },
  "aprs.QsyLimit": {
   "what": "QSY limit distance (receiving side): restricts the 'Tune' operation to QSY beacons from stations within this distance of your station, so you cannot tune to a station too far away to actually hear (e.g. one you could never reach by radio). Per the In-Depth Manual \u00a72.3.5, 0 presumably disables the restriction \u2014 unverified.",
@@ -702,7 +702,7 @@
  "aprs.RxBeepType": {
   "what": "Chooses which received APRS packets make the radio beep: Off = no beep; Message Only = beep only for messages addressed to your station; Mine = messages to your station plus when your own transmitted data is heard via a digipeater; All New = messages to your station plus new packet data; All = beep for all received APRS packets. Useful to keep quiet chatter silent while still hearing your mail and digipeat confirmations.",
   "input": "Select All, All New, Mine, Message Only or Off (Menu No. 570); console values 0\u20134 map to those options in that order.",
-  "ref": "TH-D75 User Manual p.81 'SETTING NOTIFICATION SOUND \u2014 RX Beep Type' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf ; JVC TH-D75A manual option definitions, docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
+  "ref": "TH-D75 User Manual p.81 'SETTING NOTIFICATION SOUND \u2014 RX Beep Type' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf; JVC TH-D75A manual option definitions, docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
  },
  "aprs.SlowRateTime": {
   "what": "The SmartBeaconing slow-rate beacon interval: when your speed is below the Low Speed threshold (Menu No. 530), position beacons are sent at this interval in minutes \u2014 e.g. 30 means roughly one beacon every 30 minutes while parked or crawling, saving airtime and battery.",
@@ -722,7 +722,7 @@
  "aprs.TncDataBand": {
   "what": "Selects which band the built-in TNC uses for APRS packet data (A-Band or B-Band); the other band stays free for voice. The console also exposes options '2' and '3', which are not explained in the manual (likely firmware variants for other band configurations \u2014 unverified). Note: in KISS mode this menu and Menu No. 505 remain the only active APRS settings.",
   "input": "Select A-Band, B-Band (or 2/3) (Menu No. 506); console values 0\u20133 map to those options in order.",
-  "ref": "TH-D75A/E In-Depth Manual \u00a72.8.1 KISS-mode note ('exceptions of Menu No.505 (Data Speed) and Menu No.506 (Data Band)', docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
+  "ref": "TH-D75A/E In-Depth Manual \u00a72.8.1 KISS-mode note ('exceptions of Menu No. 505 (Data Speed) and Menu No. 506 (Data Band)', docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
  },
  "aprs.TncDataSpeed": {
   "what": "Sets the air speed of the built-in TNC for APRS packets: 1200 bps (standard AFSK packet used by most VHF/UHF APRS networks) or 9600 bps (faster, but only useful where 9600-bps packet stations exist). Like Menu No. 506, it stays active even while the radio is in KISS mode.",
@@ -757,7 +757,7 @@
  "aprs.TxBeepOnOff": {
   "what": "Toggles the confirmation beep that sounds when the radio transmits a beacon. Per the TH-D74E manual (same menu No.), with On a beep sounds when a beacon is transmitted via [PTT] or transmitted automatically \u2014 including when an auto-reply message is sent \u2014 while Off transmits silently; Kenwood's SmartBeaconing instructions recommend On so you can hear beacon transmissions without watching the screen.",
   "input": "Toggle On/Off (Menu No. 571 'TX Beep').",
-  "ref": "Kenwood TH-D74E User Manual 'APRS \u2192 TX Beep' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf ; docs/refs/TH-D75E-IDM-manual.pdf) and SmartBeaconing note 'Menu No. 571 (TX Beep) to [On]' (docs/refs/TH-D75E-IDM-manual.pdf); TH-D75E equivalent section not separately verified (same menu No.)"
+  "ref": "Kenwood TH-D74E User Manual 'APRS \u2192 TX Beep' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf; docs/refs/TH-D75E-IDM-manual.pdf) and SmartBeaconing note 'Menu No. 571 (TX Beep) to [On]' (docs/refs/TH-D75E-IDM-manual.pdf); TH-D75E equivalent section not separately verified (same menu No.)"
  },
  "aprs.UIcheck": {
   "what": "A numeric setting in the APRS Digipeat menu group (between 'Digipeat (My Call)' and 'UIdigipeat'); Kenwood's TM-D750A menu table describes UIcheck as setting the 'RX UI frame relay' \u2014 how received UI frames are handled in digipeat mode. The meaning of the 0\u2013250 range is not documented in the TH-D75 material available for this batch, so treat this as an advanced digipeater parameter (unverified) and leave it at the default 0 unless Kenwood support directs otherwise.",
@@ -787,7 +787,7 @@
  "aprs.UIfloodSubstitution": {
   "what": "Selects how the UIflood digipeater handles substitution in relayed flood frames; both of the manual's digipeater configuration examples set it to ID. The precise meaning of the ID / NOID / First options is not documented in the TH-D75 material available for this batch, so any option-level interpretation here is unverified.",
   "input": "Pick ID, NOID or First (Menu No. 586); the manual's fill-in and wide digipeater examples both use ID.",
-  "ref": "TH-D75A/E In-Depth Manual \u00a72.5.1\u20132.5.2 ('Menu No.586 [APRS - Digipeat - UIfloodSubstitution] : ID', docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf); option semantics unverified"
+  "ref": "TH-D75A/E In-Depth Manual \u00a72.5.1\u20132.5.2 ('Menu No. 586 [APRS - Digipeat - UIfloodSubstitution] : ID', docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf); option semantics unverified"
  },
  "aprs.UItrace": {
   "what": "Enables UI-trace digipeating: when on, the radio forwards UI frames containing its UItrace alias (e.g. WIDE) by decrementing the hop count, adding its own callsign and the * completion flag \u2014 e.g. WIDE2-2 \u2192 W4DJY-1*, WIDE2-1 \u2014 while documenting every digipeater in the path so the exact route of a packet can be verified. The manual recommends mobile stations enable it, but using the TEMP alias (acting as TEMPn-N digipeaters) rather than WIDE to minimize interference with standard WIDEn-N use.",
@@ -812,22 +812,22 @@
  "aprs.WaypointFormat": {
   "what": "Selects the format of waypoint data the radio outputs to connected equipment \u2014 NMEA (standard sentence format), MAGELLAN or KENWOOD (proprietary) \u2014 per Kenwood's menu table entry 'Way point format'. The TH-D75E manual section for this menu was not available in the evidence for this batch, so the exact output destination and sentence details are unverified.",
   "input": "Pick NMEA, MAGELLAN or KENWOOD (Menu No. 540 'Waypoint Format').",
-  "ref": "Kenwood TH-D74A/E User Guide menu table 'APRS \u2014 540 Way point format: NMEA/MAGELLAN/KENWOOD' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf ; docs/refs/TH-D75E-IDM-manual.pdf); TH-D75E section unverified"
+  "ref": "Kenwood TH-D74A/E User Guide menu table 'APRS \u2014 540 Way point format: NMEA/MAGELLAN/KENWOOD' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf; docs/refs/TH-D75E-IDM-manual.pdf); TH-D75E section unverified"
  },
  "aprs.WaypointLength": {
   "what": "Sets the waypoint name length used in the radio's waypoint output \u2014 Kenwood's menu table labels it 'Way point name length' with 6- to 9-character choices. Longer names carry more identifying information but produce longer output; the exact effect on the emitted data is not documented in the available material (unverified).",
   "input": "Pick 6-Character, 7-Character, 8-Character or 9-Character (Menu No. 541 'Waypoint Length').",
-  "ref": "Kenwood TH-D74A/E User Guide menu table 'APRS \u2014 541 Way point name length: 6/7/8/9-Char' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf ; docs/refs/TH-D75E-IDM-manual.pdf); TH-D75E section unverified"
+  "ref": "Kenwood TH-D74A/E User Guide menu table 'APRS \u2014 541 Way point name length: 6/7/8/9-Char' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf; docs/refs/TH-D75E-IDM-manual.pdf); TH-D75E section unverified"
  },
  "aprs.WaypointOutput": {
   "what": "Selects which waypoints are included in the radio's waypoint output \u2014 all waypoints, only local ones, or only those passing the active packet filter \u2014 per Kenwood's menu table entry 'Way point output type'. The precise definitions of 'Local' versus 'Filtered' are not documented in the material verified for this batch (unverified).",
   "input": "Pick All, Local or Filtered (Menu No. 542 'Waypoint Output').",
-  "ref": "Kenwood TH-D74A/E User Guide menu table 'APRS \u2014 542 Way point output type: All/Local/Filtered' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf ; docs/refs/TH-D75E-IDM-manual.pdf); TH-D75E section unverified"
+  "ref": "Kenwood TH-D74A/E User Guide menu table 'APRS \u2014 542 Way point output type: All/Local/Filtered' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf; docs/refs/TH-D75E-IDM-manual.pdf); TH-D75E section unverified"
  },
  "radio.AltitudeRain": {
   "what": "Selects the display units for altitude and rain data \u2014 feet/inch or metres/millimetres. The manual's 'Configuration \u2013 Units' menu table lists 'Altitude, Rain' with feet, inch for the TH-D75A and m, mm for the TH-D75E (the bold value is each model's default).",
-  "input": "Pick 'feet , inch' or 'm , mm' (Menu No. 971); e.g. choose m , mm for metric altitude/rain readouts.",
-  "ref": "TH-D75E User Manual 'Configuration \u2013 Units' menu table, No. 971 'Altitude, Rain \u2014 feet, inch (TH-D75A)/ m, mm (TH-D75E)' (local copy: docs/refs/sites/72b7a7d58e-www_pmr_funkgeraete_de_media_products_15802_bedienungsanleit.pdf ; Dutch table: docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
+  "input": "Pick 'feet, inch' or 'm, mm' (Menu No. 971); e.g. choose m, mm for metric altitude/rain readouts.",
+  "ref": "TH-D75E User Manual 'Configuration \u2013 Units' menu table, No. 971 'Altitude, Rain \u2014 feet, inch (TH-D75A)/ m, mm (TH-D75E)' (local copy: docs/refs/sites/72b7a7d58e-www_pmr_funkgeraete_de_media_products_15802_bedienungsanleit.pdf; Dutch table: docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
  },
  "radio.AmHighCut": {
   "what": "Sets the high-cut frequency of the AM-mode receive filter, attenuating everything above it to trim AM hiss and adjacent interference. Low-cut is fixed at 200 Hz and the IF filter passband is double the high-cut value (e.g. 4.5 kHz setting gives a 9 kHz passband).",
@@ -855,7 +855,7 @@
   "ref": "TH-D75A/E In-Depth Manual \u00a74.3.4.2 'Automatic configuration (Direct Reply function)' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf); Menu 312 option meanings: unverified"
  },
  "radio.AutoWeatherScan": {
-  "what": "By name and its Off/15/30/60 options this appears to control an automatic scan related to weather information (the radio also has a separate 'Wx Alert' menu, No. 105). Its exact behaviour is not documented in the available manual evidence \u2014 treat as unverified.",
+  "what": "By name and its Off/15/30/60 options this appears to control an automatic scan related to weather information (the radio also has a separate 'WX Alert' menu, No. 105). Its exact behaviour is not documented in the available manual evidence \u2014 treat as unverified.",
   "input": "Select Off, 15, 30 or 60 (Menu No. 136); confirm the unit/meaning on the radio before relying on it.",
   "ref": "unverified (menu number 136 per the console catalog)"
  },
@@ -1097,12 +1097,12 @@
  "radio.KeyLockTypeFrequencyLock": {
   "what": "Enables the 'Frequency Lock' type in Menu No. 960 'Keys Lock Type': when the lock is engaged (hold [F]), the frequency/memory channel is blocked and [MHz], [ENT], [MR], [BAND], scanning and the group-up/WX PF keys cannot be used, protecting your tuned frequency against accidental changes.",
   "input": "Toggle on/off (Menu No. 960); combine with Key Lock to block all keys and frequency changes together.",
-  "ref": "TH-D75E User Manual 'Key Lock' section and menu table No. 960 'Keys Lock Type' \u2014 Key Lock / Frequency Lock (German PDF: local copy: docs/refs/sites/72b7a7d58e-www_pmr_funkgeraete_de_media_products_15802_bedienungsanleit.pdf ; French: docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
+  "ref": "TH-D75E User Manual 'Key Lock' section and menu table No. 960 'Keys Lock Type' \u2014 Key Lock / Frequency Lock (German PDF: local copy: docs/refs/sites/72b7a7d58e-www_pmr_funkgeraete_de_media_products_15802_bedienungsanleit.pdf; French: docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
  },
  "radio.KeyLockTypeKeyLock": {
   "what": "Enables the 'Key Lock' type in Menu No. 960 'Keys Lock Type': when the lock is engaged (hold [F]), all front-panel keys are disabled until you hold [F] again, so settings cannot be changed accidentally. The other type, Frequency Lock, only blocks frequency/memory changes.",
   "input": "Toggle on/off (Menu No. 960); combine with Frequency Lock to block all keys and frequency changes together.",
-  "ref": "TH-D75E User Manual 'Key Lock' section and menu table No. 960 'Keys Lock Type' (German PDF: local copy: docs/refs/sites/72b7a7d58e-www_pmr_funkgeraete_de_media_products_15802_bedienungsanleit.pdf ; French: docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
+  "ref": "TH-D75E User Manual 'Key Lock' section and menu table No. 960 'Keys Lock Type' (German PDF: local copy: docs/refs/sites/72b7a7d58e-www_pmr_funkgeraete_de_media_products_15802_bedienungsanleit.pdf; French: docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
  },
  "radio.Language": {
   "what": "Selects the language used by the transceiver (Menu No. 990). The console offers values 0 and 1, but none of the provided manuals or evidence documents which language each value maps to \u2014 unverified.",
@@ -1117,12 +1117,12 @@
  "radio.LedControl_FmRadio": {
   "what": "The 'FM Radio' item of the LED Control menu (No. 181): controls the Busy LED's behavior during FM broadcast reception. Because FM broadcasts are continuously received, the manual recommends leaving this setting disabled (default).",
   "input": "Toggle on/off (Menu No. 181); keep off (default) per the manual.",
-  "ref": "TH-D75A/E In-Depth Manual \u00a75.2.5 note \u2014 'Since FM broadcasts are continuously received, it is recommended that the \"FM Radio\" setting in Menu No.181 be left disabled (default)' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
+  "ref": "TH-D75A/E In-Depth Manual \u00a75.2.5 note \u2014 'Since FM broadcasts are continuously received, it is recommended that the \"FM Radio\" setting in Menu No. 181 be left disabled (default)' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
  },
  "radio.LedControl_Receive": {
   "what": "The 'RX' item of the LED Control menu (No. 181): controls whether the green Busy LED lights up when a radio signal is received. It is on by default; turning it off helps reduce battery consumption.",
   "input": "Toggle on/off (Menu No. 181); default on.",
-  "ref": "TH-D75A/E In-Depth Manual \u00a75.2.5 'Disable Busy LED Indicator' \u2014 'Turning the \"RX\" setting in the \"LED Control\" menu from on (default) to off will help to reduce battery consumption. (\u2192 Menu No.181)' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
+  "ref": "TH-D75A/E In-Depth Manual \u00a75.2.5 'Disable Busy LED Indicator' \u2014 'Turning the \"RX\" setting in the \"LED Control\" menu from on (default) to off will help to reduce battery consumption. (\u2192 Menu No. 181)' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
  },
  "radio.MicKeys": {
   "what": "A toggle whose exact function is not documented in the available manual evidence. From its name and position next to the Key Lock (960) and Volume Lock (963) menus it appears to enable or disable the programmable 'mic keys' on an optional speaker microphone (e.g. the SMC-34) \u2014 treat as unverified.",
@@ -1140,7 +1140,7 @@
   "ref": "TH-D75A/E In-Depth Manual \u00a75.4.1 'Screen Capture' \u2014 'assigning the Screen Capture function to any key on the optional SMC-34 \u2026 (\u2192 Menu No. 942/943/944)' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
  },
  "radio.Pf1PfKey": {
-  "what": "A companion menu that also assigns a function to a PF1 key, but with a shorter option list (27 entries ending in M.IN; no Screen Capture or panel keys). The available manuals do not explain how this differs from 'Pf1 Mic' (942), so which physical key it programs is unverified.",
+  "what": "A companion menu that also assigns a function to a PF1 key, but with a shorter option list (27 entries ending in M.IN; no Screen Capture or panel keys). The available manuals do not explain how this differs from 'PF1 MIC' (942), so which physical key it programs is unverified.",
   "input": "Pick one of 27 functions, e.g. 'Key Lock' or 'DTMF CH0' (Menu No. 940).",
   "ref": "unverified (menu number 940 per the console catalog; IDM \u00a75.4.1 references only 942\u2013944 for SMC-34 PF keys)"
  },
@@ -1150,7 +1150,7 @@
   "ref": "TH-D75A/E In-Depth Manual \u00a75.4.1 'Screen Capture' \u2014 '(\u2192 Menu No. 942/943/944)' (docs/refs/sites/77eb82eee5-dl_nordwest_com_wp_content_uploads_2024_02_B5A_4505_00_01_EN.pdf)"
  },
  "radio.Pf2PfKey": {
-  "what": "A companion menu that also assigns a function to a PF2 key, but with a shorter option list (27 entries ending in M.IN; no Screen Capture or panel keys). The available manuals do not explain how this differs from 'Pf2 Mic' (943), so which physical key it programs is unverified.",
+  "what": "A companion menu that also assigns a function to a PF2 key, but with a shorter option list (27 entries ending in M.IN; no Screen Capture or panel keys). The available manuals do not explain how this differs from 'PF2 MIC' (943), so which physical key it programs is unverified.",
   "input": "Pick one of 27 functions, e.g. 'Key Lock' or 'DTMF CH0' (Menu No. 941).",
   "ref": "unverified (menu number 941 per the console catalog; IDM \u00a75.4.1 references only 942\u2013944 for SMC-34 PF keys)"
  },
@@ -1201,7 +1201,7 @@
  },
  "radio.SpeedDistance": {
   "what": "Selects the units used for GPS-derived speed and distance readings (e.g. speed and distance shown with GPS/position data). Changing it only changes how speed/distance is presented \u2014 mi/h with miles, km/h with km, or knots with nautical miles \u2014 not the underlying GPS data.",
-  "input": "Select mi/h , mile, km/h , km, or knots , nm (Menu No. 970).",
+  "input": "Select mi/h, mile, km/h, km, or knots, nm (Menu No. 970).",
   "ref": "unverified (menu number and options per the console catalog; no manual text found in the available evidence)"
  },
  "radio.SsbHighCut": {

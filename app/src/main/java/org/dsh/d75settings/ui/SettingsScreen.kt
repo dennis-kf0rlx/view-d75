@@ -204,8 +204,7 @@ private fun ProtoBanner(onDismiss: () -> Unit) {
         Text("ⓘ", color = D75Primary, fontSize = 17.sp)
         Spacer(Modifier.width(8.dp))
         Text(
-            text = "MOCK radio — no hardware. Layout/values are simulated; the shipped app " +
-                "holds the radio in settings mode while connected.",
+            text = "No radio connected. Showing catalog defaults — tap Read to connect.",
             color = D75Text2,
             fontSize = 14.5.sp,
             modifier = Modifier.weight(1f),

@@ -154,7 +154,7 @@
  },
  {
   "id": "dv.RxAfcTxRx",
-  "label": "RX Afc TX RX",
+  "label": "RX AFC TX RX",
   "menu": "616",
   "type": "toggle",
   "risk": "normal",
@@ -163,7 +163,7 @@
  },
  {
   "id": "dv.SentenceGpsDataTx_Aprs",
-  "label": "Sentence GPS Data Tx_Aprs",
+  "label": "GPS Sentence Data TX \u2014 APRS",
   "menu": "631",
   "type": "toggle",
   "risk": "normal",
@@ -172,7 +172,7 @@
  },
  {
   "id": "dv.SentenceGpsDataTx_Gpgga",
-  "label": "Sentence GPS Data Tx_Gpgga",
+  "label": "GPS Sentence Data TX \u2014 GPGGA",
   "menu": "631",
   "type": "toggle",
   "risk": "normal",
@@ -181,7 +181,7 @@
  },
  {
   "id": "dv.SentenceGpsDataTx_Gpgll",
-  "label": "Sentence GPS Data Tx_Gpgll",
+  "label": "GPS Sentence Data TX \u2014 GPGLL",
   "menu": "631",
   "type": "toggle",
   "risk": "normal",
@@ -190,7 +190,7 @@
  },
  {
   "id": "dv.SentenceGpsDataTx_Gpgsa",
-  "label": "Sentence GPS Data Tx_Gpgsa",
+  "label": "GPS Sentence Data TX \u2014 GPGSA",
   "menu": "631",
   "type": "toggle",
   "risk": "normal",
@@ -199,7 +199,7 @@
  },
  {
   "id": "dv.SentenceGpsDataTx_Gpgsv",
-  "label": "Sentence GPS Data Tx_Gpgsv",
+  "label": "GPS Sentence Data TX \u2014 GPGSV",
   "menu": "631",
   "type": "toggle",
   "risk": "normal",
@@ -208,7 +208,7 @@
  },
  {
   "id": "dv.SentenceGpsDataTx_Gprmc",
-  "label": "Sentence GPS Data Tx_Gprmc",
+  "label": "GPS Sentence Data TX \u2014 GPRMC",
   "menu": "631",
   "type": "toggle",
   "risk": "normal",
@@ -217,7 +217,7 @@
  },
  {
   "id": "dv.SentenceGpsDataTx_Gpvtg",
-  "label": "Sentence GPS Data Tx_Gpvtg",
+  "label": "GPS Sentence Data TX \u2014 GPVTG",
   "menu": "631",
   "type": "toggle",
   "risk": "normal",

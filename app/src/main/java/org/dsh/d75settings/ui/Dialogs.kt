@@ -200,7 +200,7 @@ fun OrderSheet(vm: SettingsViewModel, ui: SettingsUiState) {
                 fontWeight = FontWeight.SemiBold,
             )
             Text(
-                "Favorites stays pinned on top. Arrows reorder; the eye toggles visibility.",
+                "Favorites always stays on top. Arrows reorder; the eye toggles visibility.",
                 color = D75Text3,
                 fontSize = 15.sp,
             )

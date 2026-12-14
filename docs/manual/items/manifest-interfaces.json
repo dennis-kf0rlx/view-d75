@@ -19,7 +19,7 @@
  },
  {
   "id": "radio.KissModeInterface",
-  "label": "Kiss Mode Interface",
+  "label": "KISS Mode Interface",
   "menu": "983",
   "type": "select",
   "risk": "high",
@@ -28,7 +28,7 @@
  },
  {
   "id": "radio.PcOutputInterfaceAprs",
-  "label": "Pc Output Interface APRS",
+  "label": "PC Output Interface APRS",
   "menu": "982",
   "type": "select",
   "risk": "normal",
@@ -37,7 +37,7 @@
  },
  {
   "id": "radio.PcOutputInterfaceGps",
-  "label": "Pc Output Interface GPS",
+  "label": "PC Output Interface GPS",
   "menu": "981",
   "type": "select",
   "risk": "normal",

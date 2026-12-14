@@ -523,7 +523,7 @@
  },
  {
   "id": "radio.LedControl_FmRadio",
-  "label": "Led Control_Fm Radio",
+  "label": "LED Control \u2014 FM Radio",
   "menu": "181",
   "type": "toggle",
   "risk": "normal",
@@ -532,7 +532,7 @@
  },
  {
   "id": "radio.LedControl_Receive",
-  "label": "Led Control_Receive",
+  "label": "LED Control \u2014 Receive",
   "menu": "181",
   "type": "toggle",
   "risk": "normal",
@@ -541,7 +541,7 @@
  },
  {
   "id": "radio.MicKeys",
-  "label": "Mic Keys",
+  "label": "MIC Keys",
   "menu": "962",
   "type": "toggle",
   "risk": "normal",
@@ -550,7 +550,7 @@
  },
  {
   "id": "radio.MicSensitivity",
-  "label": "Mic Sensitivity",
+  "label": "MIC Sensitivity",
   "menu": "112",
   "type": "select",
   "risk": "normal",
@@ -559,7 +559,7 @@
  },
  {
   "id": "radio.Pf1Mic",
-  "label": "Pf1 Mic",
+  "label": "PF1 MIC",
   "menu": "942",
   "type": "select",
   "risk": "normal",
@@ -568,7 +568,7 @@
  },
  {
   "id": "radio.Pf1PfKey",
-  "label": "Pf1 PF Key",
+  "label": "PF1 PF Key",
   "menu": "940",
   "type": "select",
   "risk": "normal",
@@ -577,7 +577,7 @@
  },
  {
   "id": "radio.Pf2Mic",
-  "label": "Pf2 Mic",
+  "label": "PF2 MIC",
   "menu": "943",
   "type": "select",
   "risk": "normal",
@@ -586,7 +586,7 @@
  },
  {
   "id": "radio.Pf2PfKey",
-  "label": "Pf2 PF Key",
+  "label": "PF2 PF Key",
   "menu": "941",
   "type": "select",
   "risk": "normal",
@@ -595,7 +595,7 @@
  },
  {
   "id": "radio.Pf3Mic",
-  "label": "Pf3 Mic",
+  "label": "PF3 MIC",
   "menu": "944",
   "type": "select",
   "risk": "normal",
@@ -730,7 +730,7 @@
  },
  {
   "id": "radio.TxHold1750Hz",
-  "label": "TX Hold1750 Hz",
+  "label": "TX Hold 1750 Hz",
   "menu": "143",
   "type": "toggle",
   "risk": "normal",
@@ -802,7 +802,7 @@
  },
  {
   "id": "radio.WxAlert",
-  "label": "Wx Alert",
+  "label": "WX Alert",
   "menu": "105",
   "type": "toggle",
   "risk": "normal",
