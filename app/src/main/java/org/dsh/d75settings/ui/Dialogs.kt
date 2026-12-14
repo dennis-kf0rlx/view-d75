@@ -66,7 +66,7 @@ fun ConfirmHighRiskDialog(vm: SettingsViewModel, ui: SettingsUiState) {
                 Text(
                     "These staged settings can affect radio operation. Review before applying:",
                     color = D75Text2,
-                    fontSize = 13.sp,
+                    fontSize = 15.5.sp,
                 )
                 for ((s, section, id) in rows) {
                     val old = ui.values[id]?.let { Formatting.formatValue(s, it) } ?: "—"
@@ -78,11 +78,11 @@ fun ConfirmHighRiskDialog(vm: SettingsViewModel, ui: SettingsUiState) {
                             .border(1.dp, D75Warn.copy(alpha = 0.4f), MaterialTheme.shapes.small)
                             .padding(horizontal = 12.dp, vertical = 8.dp),
                     ) {
-                        Text(s.label, color = D75Text, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+                        Text(s.label, color = D75Text, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
                         Text(
                             "$section · $old → $new",
                             color = D75Text2,
-                            fontSize = 12.5.sp,
+                            fontSize = 15.sp,
                         )
                     }
                 }
@@ -113,19 +113,19 @@ fun AboutDialog(vm: SettingsViewModel, ui: SettingsUiState) {
                 Text(
                     "Version 0.1.0-mock — M1 (mock transport, no radio hardware).",
                     color = D75Text,
-                    fontSize = 13.5.sp,
+                    fontSize = 16.sp,
                 )
                 Text(
                     "Catalog: schema v${ui.schemaVersion} · ${vm.settings.size} settings" +
                         (if (ui.catalogVersion.isNotBlank()) " · generated ${ui.catalogVersion}" else ""),
                     color = D75Text2,
-                    fontSize = 12.5.sp,
+                    fontSize = 15.sp,
                 )
                 Text(
                     "Favorites, section order, and collapse state persist on-device (DataStore). " +
                         "Nothing is logged.",
                     color = D75Text3,
-                    fontSize = 12.sp,
+                    fontSize = 14.5.sp,
                 )
                 Spacer(Modifier.heightIn(min = 6.dp))
                 Row(verticalAlignment = Alignment.CenterVertically) {
@@ -133,14 +133,14 @@ fun AboutDialog(vm: SettingsViewModel, ui: SettingsUiState) {
                         Text(
                             "Simulate verify failure",
                             color = D75Text,
-                            fontSize = 13.5.sp,
+                            fontSize = 16.sp,
                             fontWeight = FontWeight.SemiBold,
                         )
                         Text(
                             "Debug: the next Apply & verify reports a read-back mismatch " +
                                 "and keeps changes staged (one-shot).",
                             color = D75Text3,
-                            fontSize = 12.sp,
+                            fontSize = 14.5.sp,
                         )
                     }
                     Spacer(Modifier.width(10.dp))
@@ -174,13 +174,13 @@ fun OrderSheet(vm: SettingsViewModel, ui: SettingsUiState) {
             Text(
                 "Section order",
                 color = D75Text,
-                fontSize = 18.sp,
+                fontSize = 21.5.sp,
                 fontWeight = FontWeight.SemiBold,
             )
             Text(
                 "Favorites stays pinned on top. Arrows reorder; the eye toggles visibility.",
                 color = D75Text3,
-                fontSize = 12.5.sp,
+                fontSize = 15.sp,
             )
             Spacer(Modifier.heightIn(min = 10.dp))
             ui.sectionOrder.forEachIndexed { i, section ->
@@ -196,13 +196,13 @@ fun OrderSheet(vm: SettingsViewModel, ui: SettingsUiState) {
                         Text(
                             section.title,
                             color = if (visible) D75Text else D75Text3,
-                            fontSize = 15.sp,
+                            fontSize = 18.sp,
                             fontWeight = if (visible) FontWeight.SemiBold else FontWeight.Normal,
                         )
                         Text(
                             if (pinned) "pinned" else section.id,
                             color = D75Text3,
-                            fontSize = 11.5.sp,
+                            fontSize = 14.sp,
                         )
                     }
                     if (!pinned) {

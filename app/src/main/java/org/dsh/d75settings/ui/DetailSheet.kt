@@ -118,7 +118,7 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
                 Text(
                     crumb,
                     color = D75Text3,
-                    fontSize = 12.5.sp,
+                    fontSize = 15.sp,
                     modifier = Modifier.weight(1f),
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
@@ -137,7 +137,7 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
                 Text(
                     setting.label,
                     color = D75Text,
-                    fontSize = 19.sp,
+                    fontSize = 23.sp,
                     fontWeight = FontWeight.SemiBold,
                     modifier = Modifier.weight(1f, fill = false),
                 )
@@ -148,7 +148,7 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
                             .border(1.dp, D75Warn, RoundedCornerShape(10.dp))
                             .padding(horizontal = 8.dp, vertical = 2.dp),
                     ) {
-                        Text("⚠ high-risk", color = D75Warn, fontSize = 11.sp, fontWeight = FontWeight.Bold)
+                        Text("⚠ high-risk", color = D75Warn, fontSize = 13.sp, fontWeight = FontWeight.Bold)
                     }
                 }
             }
@@ -158,12 +158,12 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
             Text(
                 "Current (read from radio): ",
                 color = D75Text2,
-                fontSize = 13.5.sp,
+                fontSize = 16.sp,
             )
             Text(
                 Formatting.formatValue(setting, committed),
                 color = D75Text,
-                fontSize = 13.5.sp,
+                fontSize = 16.sp,
                 fontWeight = FontWeight.SemiBold,
             )
             Spacer(Modifier.heightIn(min = 12.dp))
@@ -180,7 +180,7 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
             Text(
                 "NEW VALUE",
                 color = D75Text3,
-                fontSize = 12.sp,
+                fontSize = 14.5.sp,
                 fontWeight = FontWeight.Bold,
                 letterSpacing = 0.08.sp,
             )
@@ -222,7 +222,7 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
 
             if (fieldError != null) {
                 Spacer(Modifier.heightIn(min = 8.dp))
-                Text(fieldError!!, color = D75Danger, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                Text(fieldError!!, color = D75Danger, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold)
             }
 
             // Staged line
@@ -231,7 +231,7 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
                 Text(
                     "Staged: " + Formatting.formatValue(setting, staged),
                     color = D75Primary,
-                    fontSize = 13.5.sp,
+                    fontSize = 16.sp,
                     fontWeight = FontWeight.SemiBold,
                 )
             }
@@ -250,12 +250,12 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
                         Text(
                             "CATALOG HELP",
                             color = D75Text3,
-                            fontSize = 10.5.sp,
+                            fontSize = 12.5.sp,
                             fontWeight = FontWeight.Bold,
                             letterSpacing = 0.06.sp,
                         )
                         Spacer(Modifier.heightIn(min = 3.dp))
-                        Text(help, color = D75Text2, fontSize = 12.5.sp)
+                        Text(help, color = D75Text2, fontSize = 15.sp)
                     }
                 }
             }
@@ -266,7 +266,7 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
             Spacer(Modifier.heightIn(min = 12.dp))
             Row(verticalAlignment = Alignment.CenterVertically) {
                 TextButton(onClick = { vm.readFromRadio(setting.id) }) {
-                    Text("↺ Re-read from radio", color = D75Primary, fontSize = 13.sp)
+                    Text("↺ Re-read from radio", color = D75Primary, fontSize = 15.5.sp)
                 }
                 if (staged != null) {
                     TextButton(onClick = {
@@ -275,7 +275,7 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
                         textInput = committed.asTextString()
                         fieldError = null
                     }) {
-                        Text("Revert", color = D75Primary, fontSize = 13.sp)
+                        Text("Revert", color = D75Primary, fontSize = 15.5.sp)
                     }
                 }
             }
@@ -306,7 +306,7 @@ private fun SelectControl(setting: CatalogSetting, shown: Value, vm: SettingsVie
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .heightIn(min = 48.dp)
+                    .heightIn(min = 56.dp)
                     .background(
                         if (selected) D75Primary.copy(alpha = 0.12f) else D75Surface2,
                         RoundedCornerShape(12.dp),
@@ -317,13 +317,13 @@ private fun SelectControl(setting: CatalogSetting, shown: Value, vm: SettingsVie
                         RoundedCornerShape(12.dp),
                     )
                     .clickable { vm.stageValue(setting.id, Value.Num(opt.raw)) }
-                    .padding(horizontal = 14.dp, vertical = 12.dp),
+                    .padding(horizontal = 14.dp, vertical = 14.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 Text(
                     opt.label,
                     color = if (selected) D75Primary else D75Text,
-                    fontSize = 15.sp,
+                    fontSize = 18.sp,
                     fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Normal,
                     modifier = Modifier.weight(1f),
                 )
@@ -334,7 +334,7 @@ private fun SelectControl(setting: CatalogSetting, shown: Value, vm: SettingsVie
             Spacer(Modifier.heightIn(min = 6.dp))
         }
         if (options.isEmpty()) {
-            Text("No options defined for this setting.", color = D75Text3, fontSize = 13.sp)
+            Text("No options defined for this setting.", color = D75Text3, fontSize = 15.5.sp)
         }
     }
 }
@@ -345,13 +345,13 @@ private fun ToggleControl(setting: CatalogSetting, shown: Value, vm: SettingsVie
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .heightIn(min = 56.dp)
+            .heightIn(min = 64.dp)
             .background(D75Surface2, RoundedCornerShape(14.dp))
             .border(1.dp, D75Outline, RoundedCornerShape(14.dp))
             .padding(horizontal = 14.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Text(if (on) "On" else "Off", color = D75Text, fontSize = 15.sp, modifier = Modifier.weight(1f))
+        Text(if (on) "On" else "Off", color = D75Text, fontSize = 18.sp, modifier = Modifier.weight(1f))
         Switch(
             checked = on,
             onCheckedChange = { vm.stageValue(setting.id, Value.Flag(it)) },
@@ -381,6 +381,7 @@ private fun NumberControl(
             onValueChange = onText,
             singleLine = true,
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+            textStyle = androidx.compose.ui.text.TextStyle(fontSize = 20.sp),
             modifier = Modifier.weight(1f),
         )
         Spacer(Modifier.width(8.dp))
@@ -390,7 +391,7 @@ private fun NumberControl(
     Text(
         "Allowed $lo – $hi" + (if (!setting.allowed_values.isNullOrEmpty()) " · restricted set" else ""),
         color = D75Text3,
-        fontSize = 12.sp,
+        fontSize = 14.5.sp,
     )
 }
 
@@ -398,13 +399,13 @@ private fun NumberControl(
 private fun StepButton(label: String, onClick: () -> Unit) {
     Box(
         modifier = Modifier
-            .size(width = 52.dp, height = 52.dp)
+            .size(width = 60.dp, height = 60.dp)
             .background(D75Surface2, RoundedCornerShape(14.dp))
             .border(1.dp, D75Outline, RoundedCornerShape(14.dp))
             .clickable(onClick = onClick),
         contentAlignment = Alignment.Center,
     ) {
-        Text(label, color = D75Text, fontSize = 22.sp)
+        Text(label, color = D75Text, fontSize = 26.5.sp)
     }
 }
 
@@ -416,6 +417,7 @@ private fun TextControl(setting: CatalogSetting, textInput: String, onText: (Str
         value = textInput,
         onValueChange = onText,
         singleLine = true,
+        textStyle = androidx.compose.ui.text.TextStyle(fontSize = 20.sp),
         modifier = Modifier.fillMaxWidth(),
     )
     Spacer(Modifier.heightIn(min = 6.dp))
@@ -427,7 +429,7 @@ private fun TextControl(setting: CatalogSetting, textInput: String, onText: (Str
             }
         },
         color = D75Text3,
-        fontSize = 12.sp,
+        fontSize = 14.5.sp,
     )
 }
 

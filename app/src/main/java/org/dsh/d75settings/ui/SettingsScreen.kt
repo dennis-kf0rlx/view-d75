@@ -141,7 +141,7 @@ private fun AppTopBar(onOrder: () -> Unit, onAbout: () -> Unit, onRead: () -> Un
         Text(
             text = "TH-D75 Settings",
             color = D75Text,
-            fontSize = 19.sp,
+            fontSize = 23.sp,
             fontWeight = FontWeight.SemiBold,
             modifier = Modifier.weight(1f).padding(start = 10.dp),
             maxLines = 1,
@@ -172,13 +172,13 @@ private fun ProtoBanner(onDismiss: () -> Unit) {
             .padding(start = 14.dp, end = 4.dp, top = 8.dp, bottom = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Text("ⓘ", color = D75Primary, fontSize = 14.sp)
+        Text("ⓘ", color = D75Primary, fontSize = 17.sp)
         Spacer(Modifier.width(8.dp))
         Text(
             text = "MOCK radio — no hardware. Layout/values are simulated; the shipped app " +
                 "holds the radio in settings mode while connected.",
             color = D75Text2,
-            fontSize = 12.sp,
+            fontSize = 14.5.sp,
             modifier = Modifier.weight(1f),
         )
         IconButton(onClick = onDismiss) {
@@ -195,7 +195,7 @@ private fun SearchField(value: String, onValueChange: (String) -> Unit) {
         modifier = Modifier
             .fillMaxWidth()
             .padding(start = 14.dp, end = 14.dp, top = 10.dp, bottom = 6.dp)
-            .heightIn(min = 48.dp)
+            .heightIn(min = 56.dp)
             .clip(RoundedCornerShape(24.dp))
             .background(D75Surface2)
             .border(1.dp, D75Outline, RoundedCornerShape(24.dp))
@@ -209,12 +209,12 @@ private fun SearchField(value: String, onValueChange: (String) -> Unit) {
             onValueChange = onValueChange,
             modifier = Modifier.weight(1f),
             singleLine = true,
-            textStyle = MaterialTheme.typography.bodyMedium.copy(color = D75Text),
+            textStyle = MaterialTheme.typography.bodyMedium.copy(color = D75Text, fontSize = 18.sp),
             cursorBrush = SolidColor(D75Primary),
             decorationBox = { inner ->
                 Box {
                     if (value.isEmpty()) {
-                        Text("Search name, keyword, menu #…", color = D75Text3, fontSize = 15.sp)
+                        Text("Search name, keyword, menu #…", color = D75Text3, fontSize = 18.sp)
                     }
                     inner()
                 }
@@ -377,7 +377,7 @@ private fun SearchResultsHeader(shown: Int, total: Int, query: String) {
         Text(
             "Search results — $shown of $total",
             color = D75Text2,
-            fontSize = 13.sp,
+            fontSize = 15.5.sp,
             fontWeight = FontWeight.SemiBold,
         )
     }
@@ -394,7 +394,7 @@ private fun SectionHeader(
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .heightIn(min = 52.dp)
+            .heightIn(min = 62.dp)
             .background(MaterialTheme.colorScheme.background)
             .border(1.dp, D75Outline)
             .clickable(onClick = onClick)
@@ -404,19 +404,19 @@ private fun SectionHeader(
         Text(
             text = if (collapsed) "▸" else "▾",
             color = D75Text3,
-            fontSize = 12.sp,
+            fontSize = 14.5.sp,
             modifier = Modifier.width(16.dp),
         )
         Spacer(Modifier.width(8.dp))
         Text(
             text = section.title + if (section.virtual) "  (pinned)" else "",
             color = D75Text,
-            fontSize = 15.sp,
+            fontSize = 18.sp,
             fontWeight = FontWeight.SemiBold,
             modifier = Modifier.weight(1f),
         )
         if (highRiskCount > 0) {
-            Text("⚠$highRiskCount", color = D75Warn, fontSize = 12.sp, modifier = Modifier.padding(end = 8.dp))
+            Text("⚠$highRiskCount", color = D75Warn, fontSize = 14.5.sp, modifier = Modifier.padding(end = 8.dp))
         }
         Box(
             modifier = Modifier
@@ -425,7 +425,7 @@ private fun SectionHeader(
                 .border(1.dp, D75Outline, RoundedCornerShape(12.dp))
                 .padding(horizontal = 9.dp, vertical = 2.dp),
         ) {
-            Text("$count", color = D75Text2, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
+            Text("$count", color = D75Text2, fontSize = 14.5.sp, fontWeight = FontWeight.SemiBold)
         }
     }
 }
@@ -435,7 +435,7 @@ private fun SubgroupLabel(name: String, count: Int, collapsed: Boolean, onClick:
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .heightIn(min = 36.dp)
+            .heightIn(min = 44.dp)
             .clickable(onClick = onClick)
             .padding(start = 16.dp, end = 16.dp, top = 14.dp, bottom = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -443,19 +443,19 @@ private fun SubgroupLabel(name: String, count: Int, collapsed: Boolean, onClick:
         Text(
             text = if (collapsed) "▸" else "▾",
             color = D75Text3,
-            fontSize = 9.sp,
+            fontSize = 11.sp,
             modifier = Modifier.width(12.dp),
         )
         Spacer(Modifier.width(6.dp))
         Text(
             text = name.uppercase(),
             color = D75Text3,
-            fontSize = 11.sp,
+            fontSize = 13.sp,
             fontWeight = FontWeight.Bold,
             letterSpacing = 0.14.sp,
             modifier = Modifier.weight(1f),
         )
-        Text("$count", color = D75Text3, fontSize = 11.sp, fontWeight = FontWeight.SemiBold)
+        Text("$count", color = D75Text3, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
     }
 }
 
@@ -475,17 +475,17 @@ private fun SettingRow(
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .heightIn(min = 52.dp)
+            .heightIn(min = 62.dp)
             .background(MaterialTheme.colorScheme.surface)
             .clickable(onClick = onClick)
-            .padding(start = 20.dp, end = 4.dp, top = 6.dp, bottom = 6.dp),
+            .padding(start = 20.dp, end = 4.dp, top = 8.dp, bottom = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Column(modifier = Modifier.weight(1f)) {
             Text(
                 setting.label,
                 color = D75Text,
-                fontSize = 15.sp,
+                fontSize = 18.sp,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
             )
@@ -493,7 +493,7 @@ private fun SettingRow(
                 Text(
                     crumb,
                     color = D75Text3,
-                    fontSize = 11.sp,
+                    fontSize = 13.sp,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
@@ -514,7 +514,7 @@ private fun SettingRow(
                     .border(1.dp, D75Danger, RoundedCornerShape(8.dp))
                     .padding(horizontal = 6.dp, vertical = 1.dp),
             ) {
-                Text("unverified", color = D75Danger, fontSize = 10.sp, fontWeight = FontWeight.Bold)
+                Text("unverified", color = D75Danger, fontSize = 12.sp, fontWeight = FontWeight.Bold)
             }
             Spacer(Modifier.width(6.dp))
         }
@@ -531,7 +531,7 @@ private fun SettingRow(
             Text(
                 text = Formatting.formatValue(setting, shown),
                 color = if (isStaged) D75Primary else D75Text2,
-                fontSize = 13.5.sp,
+                fontSize = 16.sp,
                 fontWeight = if (isStaged) FontWeight.SemiBold else FontWeight.Normal,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis,
@@ -552,7 +552,7 @@ private fun EmptyHint(text: String) {
     Text(
         text,
         color = D75Text3,
-        fontSize = 13.5.sp,
+        fontSize = 16.sp,
         modifier = Modifier.padding(horizontal = 20.dp, vertical = 18.dp),
     )
 }
@@ -579,14 +579,14 @@ private fun StatusBar(ui: SettingsUiState) {
             Text(
                 if (ui.transport == "BT") "Radio: connected (Bluetooth SPP)" else "Radio: connected (bridge)",
                 color = D75Text2,
-                fontSize = 12.sp,
+                fontSize = 14.5.sp,
             )
             Spacer(Modifier.width(6.dp))
-            Text(ui.bridgeInfo, color = D75Text3, fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Text(ui.bridgeInfo, color = D75Text3, fontSize = 14.5.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
         } else {
-            Text("MOCK radio — connected", color = D75Text2, fontSize = 12.sp)
+            Text("MOCK radio — connected", color = D75Text2, fontSize = 14.5.sp)
             Spacer(Modifier.width(6.dp))
-            Text("(simulated · BT SPP mock)", color = D75Text3, fontSize = 12.sp)
+            Text("(simulated · BT SPP mock)", color = D75Text3, fontSize = 14.5.sp)
         }
     }
 }
@@ -612,11 +612,11 @@ private fun ApplyBar(vm: SettingsViewModel, ui: SettingsUiState) {
                         append(" staged")
                     },
                     color = D75Text,
-                    fontSize = 13.5.sp,
+                    fontSize = 16.sp,
                 )
                 if (highCount > 0) {
                     Spacer(Modifier.width(6.dp))
-                    Text("· ⚠$highCount high-risk", color = D75Warn, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                    Text("· ⚠$highCount high-risk", color = D75Warn, fontSize = 15.5.sp, fontWeight = FontWeight.SemiBold)
                 }
             }
         }
@@ -662,7 +662,7 @@ private fun ToastOverlay(toast: UiMessage) {
                     .background(accent),
             )
             Spacer(Modifier.width(10.dp))
-            Text(toast.text, color = D75Text, fontSize = 13.5.sp, modifier = Modifier.weight(1f))
+            Text(toast.text, color = D75Text, fontSize = 16.sp, modifier = Modifier.weight(1f))
         }
     }
 }
