@@ -10,7 +10,7 @@ Version **0.1.0** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware
 
 After it first loads — connected over Bluetooth (green **Read**), every section folded:
 
-![view-d75 after first load](docs/images/first-load.png)
+<img src="docs/images/first-load.png" width="280" alt="view-d75 after first load">
 
 ## What it does
 
