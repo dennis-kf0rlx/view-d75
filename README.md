@@ -38,8 +38,9 @@ Version **0.1.0** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware
 
 Android 8.0 or newer with Bluetooth. No store listing yet — install from the APK:
 
-1. Open the APK link on the phone (or copy the APK over) and allow the browser or
-   file manager to *install unknown apps*; tap **Install**.
+1. Download the APK from the **Releases** page —
+   https://github.com/dennis-kf0rlx/view-d75/releases/latest — open it on the phone
+   and allow the browser or file manager to *install unknown apps*; tap **Install**.
 2. Open **TH-D75 Settings** and allow **Nearby devices** (Bluetooth).
 3. For development: `adb install -r app/build/outputs/apk/debug/app-debug.apk`
    and `adb shell pm grant org.dsh.d75settings android.permission.BLUETOOTH_CONNECT`.

@@ -9,8 +9,10 @@ description, input help, references and a screenshot — is
 
 ## 1. Install and pair
 
-1. Install the APK (sideload; allow *install unknown apps* for the browser/file
-   manager), open **TH-D75 Settings**, and allow **Nearby devices** (Bluetooth).
+1. Download the APK from the **Releases** page
+   (https://github.com/dennis-kf0rlx/view-d75/releases/latest), allow *install
+   unknown apps* for the browser/file manager, open **TH-D75 Settings**, and allow
+   **Nearby devices** (Bluetooth).
 2. Phone: **Settings → Bluetooth → on → Pair new device**.
 3. TH-D75: **Menu No. 934 (Pairing Mode)** → **[A/B]** (OK); a 60-second countdown
    starts. Tap **TH-D75** on the phone when it appears.
