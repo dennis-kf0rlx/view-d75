@@ -105,7 +105,7 @@ fun ConfirmHighRiskDialog(vm: SettingsViewModel, ui: SettingsUiState) {
     )
 }
 
-/** About dialog: what the app is, version, catalog, connection, safety, privacy, manual. */
+/** About dialog. */
 @Composable
 fun AboutDialog(vm: SettingsViewModel, ui: SettingsUiState) {
     val ctx = LocalContext.current
@@ -118,50 +118,47 @@ fun AboutDialog(vm: SettingsViewModel, ui: SettingsUiState) {
     }
     AlertDialog(
         onDismissRequest = { vm.showAbout(false) },
-        title = { Text("About TH-D75 Settings") },
+        title = { Text("TH-D75 Settings") },
         text = {
             Column(
                 modifier = Modifier.verticalScroll(rememberScrollState()),
-                verticalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp),
             ) {
                 Text(
-                    "A phone-first editor for every Kenwood TH-D75 setting. Search or browse all " +
-                        "${vm.settings.size} MCP settings, read them from the radio over Bluetooth SPP, " +
-                        "change them and apply with read-back verification.",
-                    color = D75Text,
-                    fontSize = 16.sp,
+                    "Edit every TH-D75 menu setting from your phone over Bluetooth. All " +
+                        "${vm.settings.size} settings, searchable by name or menu number.",
+                    color = D75Text, fontSize = 16.sp,
                 )
-                AboutLine("Version", version)
-                AboutLine(
-                    "Catalog",
-                    "schema v${ui.schemaVersion} · ${vm.settings.size} settings" +
-                        (if (ui.catalogVersion.isNotBlank()) " · generated ${ui.catalogVersion}" else ""),
+                Text(
+                    "Version $version · catalog schema v${ui.schemaVersion}" +
+                        (if (ui.catalogVersion.isNotBlank()) ", generated ${ui.catalogVersion}" else ""),
+                    color = D75Text2, fontSize = 15.sp,
                 )
-                AboutLine(
-                    "Connection",
+                Text(
                     when {
-                        !ui.bridgeConnected -> "Not connected"
-                        ui.transport == "BT" -> "Bluetooth SPP"
-                        else -> "LAN bridge (settings-ui)"
+                        !ui.bridgeConnected -> "Not connected to the radio."
+                        ui.transport == "BT" -> "Connected over Bluetooth."
+                        else -> "Connected over the LAN bridge."
                     },
+                    color = D75Text2, fontSize = 15.sp,
                 )
-                AboutLine(
-                    "Safety",
-                    "Changes are staged; nothing is written until Apply & verify. Only changed pages are " +
-                        "written and immediately read back — a mismatch keeps changes staged. Turning " +
-                        "Bluetooth off over a Bluetooth connection is refused.",
+                Text(
+                    "Nothing changes on the radio until you tap Apply & verify. Only the pages that " +
+                        "changed get written, then read back to make sure they stuck.",
+                    color = D75Text2, fontSize = 15.sp,
                 )
-                AboutLine(
-                    "On-device",
-                    "Favorites, section order and collapse state stay on this phone. No analytics, no " +
-                        "logging, and no network use beyond the radio link.",
+                Text(
+                    "Favorites and layout stay on this phone. Nothing is logged or sent anywhere.",
+                    color = D75Text2, fontSize = 15.sp,
                 )
-                AboutLine(
-                    "Manual",
-                    "docs/VIEW-D75-USER-MANUAL.pdf — one page per setting with what it is, input help " +
-                        "and clickable references.",
+                Text(
+                    "Manual: docs/VIEW-D75-USER-MANUAL.pdf",
+                    color = D75Text2, fontSize = 15.sp,
                 )
-                AboutLine("Tested on", "Kenwood TH-D75 firmware 1.03 over Bluetooth SPP")
+                Text(
+                    "Tested on TH-D75 firmware 1.03.",
+                    color = D75Text3, fontSize = 14.sp,
+                )
             }
         },
         confirmButton = {
@@ -171,14 +168,6 @@ fun AboutDialog(vm: SettingsViewModel, ui: SettingsUiState) {
         },
         containerColor = MaterialTheme.colorScheme.surface,
     )
-}
-
-@Composable
-private fun AboutLine(label: String, value: String) {
-    Column {
-        Text(label, color = D75Primary, fontSize = 13.sp, fontWeight = FontWeight.Bold)
-        Text(value, color = D75Text2, fontSize = 15.sp)
-    }
 }
 
 /** Section order panel: reorder (Favorites pinned on top), show/hide, reset. */
