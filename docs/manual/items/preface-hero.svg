@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="620" viewBox="0 0 1800 620">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2B0A24"/>
+    <stop offset="0.55" stop-color="#140812"/>
+    <stop offset="1" stop-color="#0D0A1F"/>
+  </linearGradient>
+  <linearGradient id="phoneScreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0C2A45"/>
+    <stop offset="1" stop-color="#071426"/>
+  </linearGradient>
+  <linearGradient id="radioScreen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#12213B"/>
+    <stop offset="1" stop-color="#08111F"/>
+  </linearGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="10" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="34"/>
+  </filter>
+</defs>
+
+<rect x="0" y="0" width="1800" height="620" rx="42" fill="url(#bg)"/>
+<circle cx="900" cy="210" r="380" fill="#0077FF" opacity="0.16" filter="url(#soft)"/>
+<circle cx="180" cy="560" r="300" fill="#FF3DF2" opacity="0.13" filter="url(#soft)"/>
+<circle cx="1680" cy="560" r="300" fill="#FF9A3D" opacity="0.12" filter="url(#soft)"/>
+
+<!-- beam cone from phone to radio -->
+<path d="M600,300 L1130,250 L1110,380 Z" fill="#00C8FF" opacity="0.16"/>
+<path d="M600,300 L1120,300 L1100,370 Z" fill="#00E5FF" opacity="0.10"/>
+<!-- beam core -->
+<path d="M598,296 C760,110 940,120 1120,305" stroke="#00E5FF" stroke-width="18" fill="none" stroke-linecap="round" opacity="0.85" filter="url(#glow)"/>
+<path d="M598,296 C760,110 940,120 1120,305" stroke="#E8FFFF" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M640,330 C780,220 930,225 1080,345" stroke="#4CD9FF" stroke-width="6" fill="none" stroke-linecap="round" stroke-dasharray="14 14" opacity="0.9"/>
+<!-- Bluetooth rune in the beam -->
+<g transform="translate(865,168) scale(1.5)" stroke="#D6FBFF" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+  <path d="M0,-30 L0,30"/>
+  <path d="M-16,-16 L16,16 L0,30"/>
+  <path d="M-16,16 L16,-16 L0,-30"/>
+</g>
+<!-- sparkles -->
+<g fill="#9FF3FF">
+  <circle cx="690" cy="180" r="5"/><circle cx="760" cy="250" r="4"/><circle cx="1010" cy="200" r="5"/>
+  <circle cx="960" cy="300" r="4"/><circle cx="1080" cy="235" r="5"/><circle cx="620" cy="360" r="4"/>
+</g>
+<!-- signal arcs at phone -->
+<g stroke="#00E5FF" fill="none" stroke-linecap="round" opacity="0.9">
+  <path d="M560,200 Q600,160 640,200" stroke-width="7" opacity="0.0"/>
+</g>
+
+<!-- phone character -->
+<g transform="rotate(-7 365 350)">
+  <rect x="225" y="115" width="285" height="475" rx="48" fill="#1B0F30" stroke="#FF4F9E" stroke-width="9"/>
+  <rect x="327" y="134" width="82" height="14" rx="7" fill="#0B0718"/>
+  <rect x="252" y="162" width="231" height="389" rx="27" fill="url(#phoneScreen)" stroke="#00F0FF" stroke-width="3"/>
+  <g fill="#3DDC84">
+    <path d="M332,212 A35,35 0 0 1 402,212 Z"/>
+    <rect x="330" y="212" width="74" height="7" rx="3.5"/>
+    <path d="M341,190 L331,174" stroke="#3DDC84" stroke-width="5" stroke-linecap="round"/>
+    <path d="M393,190 L403,174" stroke="#3DDC84" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <circle cx="351" cy="200" r="4.5" fill="#0B0718"/>
+  <circle cx="383" cy="200" r="4.5" fill="#0B0718"/>
+  <text x="367" y="239" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="bold" fill="#3DDC84">Android</text>
+  <text x="367" y="262" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="19.5" font-weight="bold" fill="#7DFFB0">TH-D75 Settings</text>
+  <circle cx="316" cy="320" r="27" fill="#EAF9FF"/>
+  <circle cx="330" cy="328" r="12" fill="#0B0718"/>
+  <circle cx="434" cy="320" r="27" fill="#EAF9FF"/>
+  <circle cx="448" cy="328" r="12" fill="#0B0718"/>
+  <path d="M320,388 Q368,432 426,390" stroke="#00F0FF" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <rect x="285" y="452" width="170" height="16" rx="8" fill="#7DFFB0" opacity="0.85"/>
+  <rect x="285" y="482" width="138" height="16" rx="8" fill="#B56BFF" opacity="0.75"/>
+  <rect x="285" y="512" width="154" height="16" rx="8" fill="#FF9A3D" opacity="0.75"/>
+  <path d="M228,392 C178,374 160,350 146,330" stroke="#FF4F9E" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <circle cx="142" cy="326" r="17" fill="#FF4F9E"/>
+  <path d="M504,372 C556,350 576,322 590,292" stroke="#FF4F9E" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <circle cx="592" cy="288" r="17" fill="#FF4F9E"/>
+</g>
+
+<!-- radio character -->
+<g transform="rotate(4 1430 350)">
+  <path d="M1560,165 L1632,24" stroke="#E6E1F5" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="1637" cy="16" r="15" fill="#FF9A3D"/>
+  <rect x="1228" y="158" width="365" height="445" rx="50" fill="#1A0E2E" stroke="#FF9A3D" stroke-width="9"/>
+  <circle cx="1548" cy="180" r="34" fill="#2B1B5A" stroke="#FF4F9E" stroke-width="6"/>
+  <rect x="1268" y="212" width="285" height="162" rx="20" fill="url(#radioScreen)" stroke="#00F0FF" stroke-width="4"/>
+  <text x="1410" y="248" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="bold" fill="#7DFFB0">TH-D75</text>
+  <circle cx="1350" cy="305" r="24" fill="#EAF9FF"/>
+  <circle cx="1362" cy="312" r="10" fill="#0B0718"/>
+  <circle cx="1468" cy="305" r="24" fill="#EAF9FF"/>
+  <circle cx="1480" cy="312" r="10" fill="#0B0718"/>
+  <path d="M1352,345 Q1410,386 1468,345" stroke="#00F0FF" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <g stroke="#3A2B7A" stroke-width="10" stroke-linecap="round">
+    <line x1="1292" y1="412" x2="1528" y2="412"/>
+    <line x1="1292" y1="436" x2="1528" y2="436"/>
+    <line x1="1292" y1="460" x2="1528" y2="460"/>
+  </g>
+  <g fill="#2B1B5A" stroke="#4A3A80" stroke-width="2">
+    <rect x="1302" y="492" width="66" height="34" rx="9"/>
+    <rect x="1392" y="492" width="66" height="34" rx="9"/>
+    <rect x="1482" y="492" width="66" height="34" rx="9"/>
+    <rect x="1302" y="540" width="66" height="34" rx="9"/>
+    <rect x="1392" y="540" width="66" height="34" rx="9"/>
+    <rect x="1482" y="540" width="66" height="34" rx="9"/>
+  </g>
+  <rect x="1210" y="255" width="20" height="112" rx="10" fill="#FF4F9E"/>
+  <path d="M1230,352 C1180,342 1140,326 1104,306" stroke="#FF9A3D" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <circle cx="1099" cy="303" r="17" fill="#FF9A3D"/>
+  <path d="M1594,392 C1644,382 1672,356 1692,326" stroke="#FF9A3D" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <circle cx="1697" cy="321" r="17" fill="#FF9A3D"/>
+</g>
+</svg>
