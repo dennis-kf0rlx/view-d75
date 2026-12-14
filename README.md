@@ -8,6 +8,10 @@ phone and reads/writes them straight from the radio over **Bluetooth Classic SPP
 
 Version **0.1.0** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware 1.03.
 
+After it first loads — connected over Bluetooth (green **Read**), every section folded:
+
+![view-d75 after first load](docs/images/first-load.png)
+
 ## What it does
 
 - **Connects by itself at startup.** The title-bar button reads *Reading…* while
