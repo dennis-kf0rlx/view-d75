@@ -20,8 +20,8 @@ val D75Outline2 = Color(0xFFFF4FA2)
 
 // Text
 val D75Text = Color(0xFFFFF2E8)
-val D75Text2 = Color(0xFFD8B6C6)
-val D75Text3 = Color(0xFFA67A90)
+val D75Text2 = Color(0xFF9DFF9D)
+val D75Text3 = Color(0xFF4CFF6E)
 
 // Brand
 val D75Primary = Color(0xFFFF4F9E)     // hot pink
