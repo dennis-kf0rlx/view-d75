@@ -172,7 +172,7 @@ private fun AppTopBar(onOrder: () -> Unit, onAbout: () -> Unit, onRead: () -> Un
             Icon(Icons.Filled.Settings, contentDescription = "Section order", tint = D75Text2)
         }
         TextButton(onClick = onAbout, contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 6.dp, vertical = 2.dp)) {
-            Text("About", color = D75Primary, fontWeight = FontWeight.SemiBold)
+            Text("About", color = Color(0xFF9E9E9E), fontWeight = FontWeight.SemiBold)
         }
     }
 }
