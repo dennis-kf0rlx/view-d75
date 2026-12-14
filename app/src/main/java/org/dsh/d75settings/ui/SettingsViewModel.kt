@@ -1,8 +1,11 @@
 package org.dsh.d75settings.ui
 
+import android.Manifest
 import android.app.Application
 import android.bluetooth.BluetoothManager
 import android.content.Context
+import android.content.pm.PackageManager
+import android.os.Build
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Dispatchers
@@ -105,6 +108,18 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
             values = committed,
         )
         loadPrefs()
+        autoRead()
+    }
+
+    /** Connect at launch; on failure the user gets an error toast. */
+    private fun autoRead() {
+        if (Build.VERSION.SDK_INT >= 31 &&
+            app.checkSelfPermission(Manifest.permission.BLUETOOTH_CONNECT) != PackageManager.PERMISSION_GRANTED
+        ) {
+            showMessage("Bluetooth permission not granted — allow it, then tap Read.", MessageKind.ERR)
+            return
+        }
+        readFromBluetooth()
     }
 
     private fun loadCatalog(): CatalogFile =

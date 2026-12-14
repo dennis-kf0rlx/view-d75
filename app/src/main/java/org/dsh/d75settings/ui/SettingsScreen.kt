@@ -100,6 +100,7 @@ fun SettingsScreen(vm: SettingsViewModel) {
             onAbout = { vm.showAbout(true) },
             onRead = { vm.readFromBluetooth() },
             reading = ui.readingBridge,
+            connected = ui.bridgeConnected,
         )
         Box(
             modifier = Modifier
@@ -143,7 +144,7 @@ fun SettingsScreen(vm: SettingsViewModel) {
 // ---------------------------------------------------------------- app bar
 
 @Composable
-private fun AppTopBar(onOrder: () -> Unit, onAbout: () -> Unit, onRead: () -> Unit, reading: Boolean) {
+private fun AppTopBar(onOrder: () -> Unit, onAbout: () -> Unit, onRead: () -> Unit, reading: Boolean, connected: Boolean) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -163,7 +164,7 @@ private fun AppTopBar(onOrder: () -> Unit, onAbout: () -> Unit, onRead: () -> Un
         TextButton(onClick = onRead, enabled = !reading, contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 6.dp, vertical = 2.dp)) {
             Text(
                 text = if (reading) "Reading…" else "Read",
-                color = if (reading) D75Text3 else D75Primary,
+                color = if (reading) D75Text3 else if (connected) D75Ok else D75Primary,
                 fontWeight = FontWeight.SemiBold,
             )
         }
