@@ -90,8 +90,8 @@ Every push and pull request runs on GitHub Actions:
 - **Security** — Gitleaks secret scan, MobSF static scan (uploaded to the Security tab),
   Quark malware-behaviour score of the debug APK (fails on High Risk), and an optional
   VirusTotal scan when a `VIRUSTOTAL_API_KEY` repository secret is set.
-- **Dependabot** alerts and security updates, with weekly update pull requests for
-  Gradle and GitHub Actions.
+- **Dependabot** alerts and security updates; weekly grouped patch/minor update pull
+  requests for Gradle and GitHub Actions (major versions are ignored).
 
 ## Documentation
 
