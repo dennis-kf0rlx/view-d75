@@ -112,6 +112,36 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
                 .statusBarsPadding()
                 .navigationBarsPadding(),
         ) {
+            // Pinned at the top: Re-read / Revert / Apply & verify, never scrolls away
+            Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 18.dp).padding(top = 4.dp)) {
+            // Actions
+            Spacer(Modifier.heightIn(min = 12.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                TextButton(onClick = { vm.readFromRadio(setting.id) }) {
+                    Text("↺ Re-read from radio", color = D75Primary, fontSize = 15.5.sp)
+                }
+                if (staged != null) {
+                    TextButton(onClick = {
+                        vm.revertValue(setting.id)
+                        numText = committed.asNumberString()
+                        textInput = committed.asTextString()
+                        fieldError = null
+                    }) {
+                        Text("Revert", color = D75Primary, fontSize = 15.5.sp)
+                    }
+                }
+            }
+            if (staged != null) {
+                Spacer(Modifier.heightIn(min = 8.dp))
+                TextButton(
+                    onClick = { vm.requestApply() },
+                    modifier = Modifier.fillMaxWidth(),
+                ) {
+                    val n = ui.dirtyCount
+                    Text("Apply & verify ($n)", color = D75Primary, fontWeight = FontWeight.Bold)
+                }
+            }            }
+            Box(modifier = Modifier.fillMaxWidth().heightIn(min = 1.dp).background(D75Outline))
             Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 18.dp)) {
             // Breadcrumb + favorite star
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -168,6 +198,14 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
             )
             Spacer(Modifier.heightIn(min = 12.dp))
 
+            }
+            Column(
+                modifier = Modifier
+                    .weight(1f, fill = false)
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState())
+                    .padding(horizontal = 18.dp),
+            ) {
             }
             Column(
                 modifier = Modifier
@@ -262,33 +300,6 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
 
             }
             Column(modifier = Modifier.fillMaxWidth().padding(horizontal = 18.dp).padding(bottom = 16.dp)) {
-            // Actions
-            Spacer(Modifier.heightIn(min = 12.dp))
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                TextButton(onClick = { vm.readFromRadio(setting.id) }) {
-                    Text("↺ Re-read from radio", color = D75Primary, fontSize = 15.5.sp)
-                }
-                if (staged != null) {
-                    TextButton(onClick = {
-                        vm.revertValue(setting.id)
-                        numText = committed.asNumberString()
-                        textInput = committed.asTextString()
-                        fieldError = null
-                    }) {
-                        Text("Revert", color = D75Primary, fontSize = 15.5.sp)
-                    }
-                }
-            }
-            if (staged != null) {
-                Spacer(Modifier.heightIn(min = 8.dp))
-                TextButton(
-                    onClick = { vm.requestApply() },
-                    modifier = Modifier.fillMaxWidth(),
-                ) {
-                    val n = ui.dirtyCount
-                    Text("Apply & verify ($n)", color = D75Primary, fontWeight = FontWeight.Bold)
-                }
-            }
             }
         }
     }
