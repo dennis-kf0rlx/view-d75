@@ -222,7 +222,7 @@ fun OrderSheet(vm: SettingsViewModel, ui: SettingsUiState) {
                             fontWeight = if (visible) FontWeight.SemiBold else FontWeight.Normal,
                         )
                         Text(
-                            if (pinned) "pinned" else section.id,
+                            if (pinned) "always first" else section.id,
                             color = D75Text3,
                             fontSize = 14.sp,
                         )

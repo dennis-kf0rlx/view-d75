@@ -14,7 +14,7 @@ object Taxonomy {
         APRS("aprs", "APRS"),
         DV("dv", "D-STAR / DV"),
         GPS("gps", "GPS"),
-        RADIO("radio", "Radio basics"),
+        RADIO("radio", "Radio Basics"),
         AUDIO("audio", "Audio"),
         DISPLAY("display", "Display"),
         CONNECTIONS("connections", "Connections"),

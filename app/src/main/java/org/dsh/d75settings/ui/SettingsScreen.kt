@@ -423,7 +423,7 @@ private fun SectionHeader(
         )
         Spacer(Modifier.width(8.dp))
         Text(
-            text = section.title + if (section.virtual) "  (pinned)" else "",
+            text = section.title,
             color = D75Text,
             fontSize = 18.sp,
             fontWeight = FontWeight.SemiBold,
