@@ -135,8 +135,11 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
                     favorites = if (firstRun) DEFAULT_FAVORITES else p.favorites,
                     sectionOrder = parseOrder(p.sectionOrder),
                     hiddenSections = parseSections(p.hiddenSections),
-                    collapsedSections = parseSections(p.collapsedSections),
-                    collapsedSubgroups = p.collapsedSubgroups,
+                    // Startup: everything folded; the user can expand from here.
+                    collapsedSections = Section.values().toSet(),
+                    collapsedSubgroups = Taxonomy.subOrder.flatMap { (sec, groups) ->
+                        groups.map { "${sec.id}|${it.name}" }
+                    }.toSet(),
                     bannerDismissed = p.bannerDismissed,
                 )
             }
