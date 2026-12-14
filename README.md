@@ -1,5 +1,8 @@
 # view-d75 — TH-D75 settings for Android
 
+[![CI](https://github.com/dennis-kf0rlx/view-d75/actions/workflows/ci.yml/badge.svg)](https://github.com/dennis-kf0rlx/view-d75/actions/workflows/ci.yml)
+[![Security](https://github.com/dennis-kf0rlx/view-d75/actions/workflows/security.yml/badge.svg)](https://github.com/dennis-kf0rlx/view-d75/actions/workflows/security.yml)
+
 ![view-d75: the Android phone talks to the TH-D75 over Bluetooth](docs/images/hero.png)
 
 A Kotlin / Jetpack Compose app that puts all **255 Kenwood TH-D75 settings** on the
@@ -76,6 +79,19 @@ export ANDROID_HOME=$HOME/Android/Sdk JAVA_HOME=/usr/lib/jvm/java-17-openjdk
 ./gradlew assembleDebug
 # app/build/outputs/apk/debug/app-debug.apk
 ```
+
+## Checks
+
+Every push and pull request runs on GitHub Actions:
+
+- **CI** — Gradle wrapper validation, unit tests, Android lint, debug and release builds,
+  APK signature check, and a permission gate that fails if anything other than the
+  Bluetooth permissions is declared.
+- **Security** — Gitleaks secret scan, MobSF static scan (uploaded to the Security tab),
+  Quark malware-behaviour score of the debug APK (fails on High Risk), and an optional
+  VirusTotal scan when a `VIRUSTOTAL_API_KEY` repository secret is set.
+- **Dependency review** on pull requests, with weekly Dependabot updates for Gradle and
+  GitHub Actions.
 
 ## Documentation
 

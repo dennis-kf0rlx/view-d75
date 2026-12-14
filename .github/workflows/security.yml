@@ -1,0 +1,131 @@
+name: Security
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  security-events: write
+
+concurrency:
+  group: security-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    env:
+      VIRUSTOTAL_API_KEY: ${{ secrets.VIRUSTOTAL_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Gitleaks secret scan
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_ENABLE_COMMENTS: false
+          GITLEAKS_ENABLE_UPLOAD_ARTIFACT: false
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android SDK packages
+        run: sdkmanager "platforms;android-35" "build-tools;35.0.0" >/dev/null
+
+      - name: Build debug APK for scanning
+        run: ./gradlew assembleDebug
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install scanners
+        run: |
+          pip install --quiet mobsfscan semgrep quark-engine
+          git clone --depth 1 --quiet https://github.com/quark-engine/quark-rules "$RUNNER_TEMP/quark-rules"
+
+      - name: MobSF static security scan
+        run: |
+          set -euo pipefail
+          mobsfscan --sarif --no-fail -o mobsfscan.sarif app/src/main
+          mobsfscan --json --no-fail -o mobsfscan.json app/src/main
+          python3 - <<'PY'
+          import json
+          d = json.load(open('mobsfscan.json'))
+          r = d.get('results', {})
+          print('MobSF rule hits:', len(r) if isinstance(r, dict) else len(r))
+          PY
+
+      - name: Quark malware-behaviour score
+        run: |
+          set -euo pipefail
+          quark -a app/build/outputs/apk/debug/app-debug.apk -s \
+            -r "$RUNNER_TEMP/quark-rules/rules" -o quark-report.json
+          python3 - <<'PY'
+          import json
+          d = json.load(open('quark-report.json'))
+          level = d.get('threat_level', 'unknown')
+          score = d.get('total_score')
+          print(f'Quark threat level: {level} (score {score})')
+          if level == 'High Risk':
+              raise SystemExit('Quark rated the APK High Risk')
+          PY
+
+      - name: VirusTotal scan (only when VIRUSTOTAL_API_KEY secret is set)
+        if: env.VIRUSTOTAL_API_KEY != ''
+        run: |
+          set -euo pipefail
+          APK="app/build/outputs/apk/debug/app-debug.apk"
+          SHA=$(sha256sum "$APK" | cut -d' ' -f1)
+          echo "APK SHA-256: $SHA"
+          code=$(curl -s -o vt.json -w '%{http_code}' -H "x-apikey: $VIRUSTOTAL_API_KEY" "https://www.virustotal.com/api/v3/files/$SHA")
+          if [ "$code" != "200" ]; then
+            echo "Not on VirusTotal yet (HTTP $code); uploading..."
+            id=$(curl -s -X POST --form "file=@$APK" -H "x-apikey: $VIRUSTOTAL_API_KEY" https://www.virustotal.com/api/v3/files | python3 -c "import sys,json;print(json.load(sys.stdin)['data']['id'])")
+            for i in $(seq 1 30); do
+              curl -s -H "x-apikey: $VIRUSTOTAL_API_KEY" "https://www.virustotal.com/api/v3/analyses/$id" -o vt.json
+              st=$(python3 -c "import json;print(json.load(open('vt.json'))['data']['attributes']['status'])" 2>/dev/null || echo pending)
+              [ "$st" = "completed" ] && break
+              sleep 10
+            done
+          fi
+          python3 - <<'PY'
+          import json
+          d = json.load(open('vt.json'))
+          a = d.get('data', {}).get('attributes', {})
+          stats = a.get('last_analysis_stats') or a.get('stats') or {}
+          print('VirusTotal stats:', stats)
+          if int(stats.get('malicious', 0)) or int(stats.get('suspicious', 0)):
+              raise SystemExit('VirusTotal flagged the APK')
+          PY
+
+      - name: Upload MobSF SARIF
+        if: always() && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: mobsfscan.sarif
+          category: mobsfscan
+
+      - name: Upload scan reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: security-reports
+          path: |
+            mobsfscan.sarif
+            mobsfscan.json
+            quark-report.json
+            vt.json
+          if-no-files-found: warn
