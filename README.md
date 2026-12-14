@@ -2,6 +2,8 @@
 
 ![view-d75: the Android phone talks to the TH-D75 over Bluetooth](docs/images/hero.png)
 
+<img align="left" width="320" src="docs/images/first-load.png" alt="view-d75 after first load">
+
 A Kotlin / Jetpack Compose app that puts all **255 Kenwood TH-D75 settings** on the
 phone and reads/writes them straight from the radio over **Bluetooth Classic SPP**
 (the CAT/MCP `0M` / page protocol) — no PC or web bridge in the loop.
@@ -11,7 +13,7 @@ Version **0.1.0** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware
 The picture shows the app after it first loads — connected over Bluetooth (green
 **Read**), every section folded.
 
-<p align="center"><img src="docs/images/first-load.png" width="420" alt="view-d75 after first load"></p>
+<br clear="left">
 
 ## What it does
 
