@@ -8,3 +8,8 @@ build/
 .externalNativeBuild
 .cxx
 *.log
+
+# JVCKENWOOD copyrighted reference material — local use only, do not redistribute
+/docs/refs/TH-D75E-IDM-manual.pdf
+/docs/refs/sites/
+/docs/TH-D75-IDM-text.txt
