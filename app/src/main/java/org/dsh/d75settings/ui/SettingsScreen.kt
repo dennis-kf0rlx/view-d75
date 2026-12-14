@@ -115,6 +115,21 @@ fun SettingsScreen(vm: SettingsViewModel) {
 
         SearchField(value = ui.searchQuery, onValueChange = vm::setSearch)
 
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 10.dp),
+            horizontalArrangement = Arrangement.End,
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            TextButton(onClick = vm::collapseAll, contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 8.dp, vertical = 2.dp)) {
+                Text("Collapse all", color = D75Primary, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+            }
+            TextButton(onClick = vm::expandAll, contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 8.dp, vertical = 2.dp)) {
+                Text("Expand all", color = D75Text3, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+            }
+        }
+
         Box(modifier = Modifier.weight(1f)) {
             SettingsList(vm, ui)
         }

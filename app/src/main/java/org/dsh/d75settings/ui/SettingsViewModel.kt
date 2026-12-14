@@ -186,6 +186,26 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
 
     // --- section / subgroup collapse ---
 
+    fun collapseAll() {
+        val sections = Section.values().toSet()
+        val subgroups = Taxonomy.subOrder.flatMap { (sec, groups) ->
+            groups.map { "${sec.id}|${it.name}" }
+        }.toSet()
+        _ui.update { it.copy(collapsedSections = sections, collapsedSubgroups = subgroups) }
+        persist {
+            it.setCollapsedSections(sections.map { s -> s.id }.toSet())
+            it.setCollapsedSubgroups(subgroups)
+        }
+    }
+
+    fun expandAll() {
+        _ui.update { it.copy(collapsedSections = emptySet(), collapsedSubgroups = emptySet()) }
+        persist {
+            it.setCollapsedSections(emptySet())
+            it.setCollapsedSubgroups(emptySet())
+        }
+    }
+
     fun toggleSection(section: Section) {
         _ui.update { st ->
             val c = st.collapsedSections.toMutableSet()
