@@ -1,122 +1,85 @@
-# view-d75 — user manual (TH-D75 settings on Android)
+# view-d75 — short user guide
 
-How to browse, change and verify the TH-D75's 255 settings from the phone. Screenshots are from a Moto Stylus (2022) connected to a TH-D75 over Bluetooth Classic SPP.
+TH-D75 settings on Android. Version 0.1.0. Screenshots: Moto Stylus 5G (2022),
+TH-D75 firmware 1.03 over Bluetooth SPP, 2026-12-14.
 
----
+The full manual — install, pairing, using the app, and one page per setting with
+description, input help, references and a screenshot — is
+[VIEW-D75-USER-MANUAL.pdf](VIEW-D75-USER-MANUAL.pdf) (257 pages, 253 settings).
 
-## 1. Before you start
+## 1. Install and pair
 
-1. On the radio: **Menu 930 = Bluetooth On**; pair once via **Menu 934 (Pairing Mode)** from Android Bluetooth settings.
-2. Install the APK and grant the Bluetooth permission:
-   `adb install -r app-debug.apk` · `adb shell pm grant org.dsh.d75settings android.permission.BLUETOOTH_CONNECT`
-3. Tap **Read** — the app enters MCP settings mode, reads all pages, and exits. Status turns **"Radio: connected (Bluetooth SPP) · 255 settings"**.
+1. Install the APK (sideload; allow *install unknown apps* for the browser/file
+   manager), open **TH-D75 Settings**, and allow **Nearby devices** (Bluetooth).
+2. Phone: **Settings → Bluetooth → on → Pair new device**.
+3. TH-D75: **Menu No. 934 (Pairing Mode)** → **[A/B]** (OK); a 60-second countdown
+   starts. Tap **TH-D75** on the phone when it appears.
+4. A passkey shows on both screens: press **[A/B]** (OK) on the radio first, then
+   **Pair** on the phone.
+5. When the radio shows **Pairing is completed**, press **[A/B]** (OK).
 
-![Launch](01-launch.png)  ![Connected](02-connected.png)
+Pairing is done once per phone. To re-pair, forget the device on the phone and
+repeat from step 2.
 
----
+## 2. Starting up
 
-## 2. Finding a setting
+Open the app. It looks for the paired TH-D75 over Bluetooth straight away — no tap
+needed. While connecting the button reads **Reading…**; when the radio is connected
+it becomes a **green `Read`**; if it cannot connect it becomes a **red `Connect`**
+and a red message appears at the top (for example `Bluetooth read failed:
+Bluetooth is off`). Fix Bluetooth or range, then tap **Connect**. Tapping the green
+**Read** re-reads all 255 settings.
 
-Tap the search field and type a label, a keyword, or a **menu number** (e.g. `510`). Results are grouped under a "Search results — N of 255" header.
+![Connected](manual/items/preface-main.png)
 
-![Search](03-search.png)
+## 3. Finding a setting
 
----
+The list opens with every section and sub-row **collapsed**. Tap a section heading
+to open it, or use **Collapse all / Expand all** under the search box.
 
-## 3. Changing a select value
+Type the start of a word — `back` finds Background Color, Backlight Control and
+Backlight Timer — and the results fill in below as you type. A menu number works
+too (`906`). Clear the search with the ×.
 
-Tap the row (e.g. *Backlight Control*, menu 900). The detail sheet shows the breadcrumb, menu number, current value and the options; the current value is ticked.
+## 4. Changing a setting
 
-![Select sheet](04-select-sheet.png)
+Tap a row to open its sheet. **Current (read from radio)** is what the radio has
+now. Pick or type a new value: it is only **staged** (Staged line; cyan dot on the
+row) — nothing is written yet. **Re-read from radio**, **Revert** and **Apply &
+verify** are pinned at the top of the sheet and never scroll out of view.
 
-Pick a different option (it highlights immediately) — nothing is written yet.
+Tap **Apply & verify**: only the changed pages are written, read back and checked;
+the app reports `Verify passed — 1 written & read back OK (Bluetooth)` and releases
+the radio. **Revert** drops the staged value. A mismatch keeps the change staged.
 
-![Chosen](05-select-chosen.png)
+![Staged change](manual/items/preface-sheet.png)
 
-Close the sheet: the row shows a **cyan dot** (staged) and the bottom bar appears with **"1 change staged"**, **Discard** and **Apply & verify**.
+## 5. Sections, favorites, About
 
-![Staged](06-staged-applybar.png)
+- Star on a row = Favorite (Favorites sits on top).
+- Gear in the title bar = Section order: reorder, show/hide; Favorites always first.
+- **About**: version, catalog, connection type, how writes work, privacy, manual
+  location, credits and the MIT licence notice.
 
-Tap **Apply & verify** — the app writes only the changed pages, reads them back, and reports:
+![No radio](manual/items/preface-connect.png)
 
-![Verify](07-verify.png)
+## 6. Safety and troubleshooting
 
----
+- Changes are staged; nothing is written until **Apply & verify**. Only changed
+  pages are written and read back; failures keep the change staged.
+- Turning **Bluetooth off over a Bluetooth connection is refused** — it would drop
+  the link. Change it on the radio or over USB.
+- `Bluetooth read failed: Bluetooth is off` — turn phone Bluetooth on, tap **Connect**.
+- `Bluetooth read failed: …` after a radio or phone restart — the bond may be stale:
+  forget `TH-D75` on the phone, pair again via Menu 934.
+- Values look like catalog defaults rather than the radio's — the app is not
+  connected (red **Connect**); fix the link and tap **Connect**.
+- Shortcuts: `Collapse all / Expand all`; search by label, keyword or menu number.
 
-## 4. Toggles
+## 7. Where things are
 
-Toggle rows (e.g. *Beep*) open a switch. Tap the switch to stage the new state; the label flips On/Off.
-
-![Toggle sheet](08-toggle-sheet.png)  ![Toggle changed](09-toggle-changed.png)
-
----
-
-## 5. Text fields
-
-Text settings (e.g. *Power On Message*) show the current string and an editable field with the catalog's byte-length limit; the keyboard opens under the field.
-
-![Text sheet](10-text-sheet.png)  ![Text edited](11-text-edited.png)
-
----
-
-## 6. High-risk settings
-
-No settings are flagged high-risk in the current catalog. If any are flagged again, applying a batch containing one opens a consolidated confirmation listing every affected setting and old → new. **Cancel** keeps the changes staged and writes nothing.
-
-![High-risk confirm](12-highrisk-dialog.png)
-
----
-
-## 7. Safety guard — Bluetooth on/off
-
-Turning Bluetooth **off** while the session runs over Bluetooth is refused before any write:
-
-![Guard](13-guard.png)
-
-Use USB for that change, or keep Bluetooth on. The guard also blocks the same move from the apply bar when other changes are staged.
-
----
-
-## 8. Section order
-
-The gear icon opens the order panel: move sections up/down, show/hide. Favorites stays pinned on top. Order persists in app storage.
-
-![Order panel](14-order.png)
-
----
-
-## 9. About
-
-Version, catalog schema/date, setting count and high-risk count.
-
-![About](15-about.png)
-
----
-
-## 10. Favorites
-
-Star any row to pin it to the Favorites section; the star toggles and the pin survives restarts.
-
-![Favorite](16-favorite.png)
-
----
-
-## 11. How settings are written (safety model)
-
-- Edits are **staged only**; nothing changes until **Apply & verify**.
-- Only **changed pages** are written; the affected pages are re-read and every changed field compared.
-- Failures keep the change staged and mark it unverified; nothing is silently retried.
-- The MCP session is released after each operation; a wedged session is recovered by power-cycling the radio (never by retry loops).
-
-## 12. Troubleshooting
-
-| Symptom | Cause / fix |
-|---|---|
-| "Bluetooth read failed: bt socket closed" | Radio already connected to another host (e.g. the Linux box) or out of range; disconnect the other host and retry. |
-| "TH-D75 is not paired" | Pair the radio again (Menu 930 on, Menu 934 pairing mode). |
-| Apply says *Refusing: turning Bluetooth off…* | Expected guard; use USB for that setting. |
-| Values differ from the radio's menu | Tap **Read** again; the app never caches across sessions. |
-
----
-
-*Screenshots: `docs/manual/01-launch.png` … `16-favorite.png`. This manual is also the step record for the exhaustive 253-setting test in `FULLTEST/`.*
+- App: Kotlin + Jetpack Compose; Bluetooth Classic SPP (RFCOMM ch. 2), CAT/MCP page
+  protocol; no PC bridge required.
+- Favorites, section order and collapse state are stored on the phone only; no
+  logging or analytics.
+- Source and build instructions: repository [README](../README.md).

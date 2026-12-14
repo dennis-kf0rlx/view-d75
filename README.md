@@ -1,61 +1,101 @@
 # view-d75 — TH-D75 settings for Android
 
-Native Android app (Kotlin + Jetpack Compose) that displays all **255 TH-D75 settings**
-in a phone-first UI and reads/writes them over **Bluetooth Classic SPP** (CAT/MCP
-`0M`/page protocol) — no PC bridge needed.
+![view-d75: the Android phone talks to the TH-D75 over Bluetooth](docs/images/hero.png)
 
-Status: **M1–M4 working and verified on a Moto Stylus (2022) + TH-D75 (fw 1.03)**:
-mock UI, HTTP-bridge read/write (settings-ui on the LAN), and direct Bluetooth SPP
-read/write with read-back verification.
+A Kotlin / Jetpack Compose app that puts all **255 Kenwood TH-D75 settings** on the
+phone and reads/writes them straight from the radio over **Bluetooth Classic SPP**
+(the CAT/MCP `0M` / page protocol) — no PC or web bridge in the loop.
 
-## Features
+Version **0.1.0** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware 1.03.
 
-- Eight usage-ordered sections over the full catalog: Favorites, APRS, D-STAR/DV,
-  GPS, Radio Basics, Audio, Display, Connections.
-- Search (label / keywords / menu number), favorites, collapsible sections and
-  sub-groups; dark Material 3 theme, ≥48 dp touch targets.
-- Detail sheet with the right control per type (select / toggle / number / text
-  with validation), staged changes, sticky Apply bar.
-- No settings are flagged high-risk (confirm-dialog path remains); a hard guard refuses
-  `radio.BluetoothOnOff=false` over a Bluetooth session.
-- Read-back verification after every write; changed pages only.
-- Transports: MOCK (offline), HTTP bridge (settings-ui on a LAN host), Bluetooth
-  SPP (RFCOMM channel 2, same MCP stream as USB).
+## What it does
+
+- **Connects by itself at startup.** The title-bar button reads *Reading…* while
+  connecting, turns into a **green `Read`** when the radio is connected (tap it to
+  re-read all 255 settings) and becomes a **red `Connect`** with an on-screen error
+  if the radio is not reachable.
+- Eight sections: Favorites, APRS, D-STAR/DV, GPS, Radio Basics, Audio, Display,
+  Connections. Every section/sub-row starts **collapsed**; a fixed
+  `Collapse all / Expand all` bar sits under the search field.
+- Search as you type — a few letters (e.g. `back`) or a menu number fill the list
+  below.
+- Large, bright green-on-plum "synthwave sunset" theme with the whole UI font
+  scaled up for easy reading.
+- A detail sheet for every setting: current value read from the radio, the right
+  control (select / toggle / number / text) with validation, and **Re-read from
+  radio / Revert / Apply & verify pinned at the top** so they can never scroll out
+  of view. Changes are **staged** until `Apply & verify`; the app writes only the
+  changed pages, reads them back, and reports `Verify passed — N written & read
+  back OK (Bluetooth)`.
+- Favorites, section order/hide and collapse state stay on the phone. Nothing is
+  logged or sent anywhere.
+- No settings are flagged high-risk. Turning **Bluetooth off over a Bluetooth
+  connection is refused** (the link would drop) — change it on the radio or over USB.
+- **About** shows version, catalog, live connection, how writes work, privacy, the
+  manual location and credits/licence.
+
+## Install
+
+Android 8.0 or newer with Bluetooth. No store listing yet — install from the APK:
+
+1. Open the APK link on the phone (or copy the APK over) and allow the browser or
+   file manager to *install unknown apps*; tap **Install**.
+2. Open **TH-D75 Settings** and allow **Nearby devices** (Bluetooth).
+3. For development: `adb install -r app/build/outputs/apk/debug/app-debug.apk`
+   and `adb shell pm grant org.dsh.d75settings android.permission.BLUETOOTH_CONNECT`.
+
+## Pair the radio (once per phone)
+
+1. Phone: **Settings → Bluetooth → on → Pair new device**.
+2. TH-D75: **Menu No. 934 (Pairing Mode)** → press **[A/B]** (OK). A 60-second
+   countdown starts.
+3. Phone: tap **TH-D75** under *Available devices*.
+4. A passkey appears on both screens — press **[A/B]** (OK) on the radio first,
+   then **Pair** on the phone.
+5. Radio shows **Pairing is completed** — press **[A/B]** (OK).
+
+Then just open the app; it finds the paired `TH-D75` and connects.
 
 ## Build
 
-Requires JDK 17 and the Android SDK (platform 35, build-tools 35).
+JDK 17 and the Android SDK (platform 35, build-tools 35).
 
 ```bash
 export ANDROID_HOME=$HOME/Android/Sdk JAVA_HOME=/usr/lib/jvm/java-17-openjdk
-./gradlew test
 ./gradlew assembleDebug
 # app/build/outputs/apk/debug/app-debug.apk
 ```
 
-Install on a tethered phone with USB debugging:
+## Documentation
 
-```bash
-adb install -r app/build/outputs/apk/debug/app-debug.apk
-adb shell pm grant org.dsh.d75settings android.permission.BLUETOOTH_CONNECT
-```
+- **[docs/VIEW-D75-USER-MANUAL.pdf](docs/VIEW-D75-USER-MANUAL.pdf)** — the full
+  manual (257 pages): install, pairing and a 4-page *how to use* preface with
+  screenshots, then one page per setting (253 settings) with what it does, what to
+  enter, clickable references and a current screenshot.
+- [docs/USER-MANUAL.md](docs/USER-MANUAL.md) — the short text version.
+- [LICENSE](LICENSE) — MIT.
 
-## Bluetooth
-
-Pair the radio to the phone once: on the TH-D75, **Menu 930** (Bluetooth On) →
-**Menu 934** (Pairing Mode); pair from Android Bluetooth settings. The app connects
-to the bonded device named `TH-D75` on SPP and enters MCP mode for each operation.
+Reference copies of the Kenwood manuals used for the setting descriptions live in
+`docs/refs/` **outside git** (JVCKENWOOD copyright — do not redistribute).
 
 ## Layout
 
 ```text
 app/src/main/java/org/dsh/d75settings/
   domain/     catalog model, taxonomy/order, validation, formatting
-  transport/  RadioTransport seam, MockRadio, BtSppTransport, PageImage,
-              RadioRead (BT read), RadioWrite (BT write+verify), HttpBridge
+  transport/  RadioTransport, MockRadio, BtSppTransport, PageImage,
+              RadioRead, RadioWrite, HttpBridge
   ui/         SettingsViewModel, SettingsScreen, DetailSheet, Dialogs, theme
-  data/       DataStore-backed preferences (favorites, order, collapse state)
+  data/       DataStore-backed preferences (favorites, order, collapse)
+docs/         user manual PDF/HTML, screenshots, reference index
 ```
 
-Planning and design notes: `../../PLAN-D75-ANDROID.md` and the approved clickable
-prototype `../../d75-ui-emulator.html`.
+## Credits
+
+Written by DSH models: DeepSeek v4.1-Flash and local Qwen4-35B-A3B (c3).
+Created, directed and supervised by Dennis Hill (KF0RLX). Human review and
+testing by Dennis Hill (KF0RLX).
+
+MIT License — provided as-is, without warranty of any kind. Use at your own risk.
+KENWOOD and TH-D75 are trademarks of JVCKENWOOD Corporation; this is an
+independent project, not affiliated with or endorsed by them.
