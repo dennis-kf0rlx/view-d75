@@ -65,7 +65,6 @@ data class SettingsUiState(
     val bridgeInfo: String = "",
     /** MOCK | BRIDGE | BT — which transport supplied the current values. */
     val transport: String = "MOCK",
-    val simulateVerifyFailure: Boolean = false,
     val message: UiMessage? = null,
 ) {
     /** Number of staged (pending) changes. */
@@ -124,7 +123,6 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
                     collapsedSections = parseSections(p.collapsedSections),
                     collapsedSubgroups = p.collapsedSubgroups,
                     bannerDismissed = p.bannerDismissed,
-                    simulateVerifyFailure = p.simulateVerifyFailure,
                 )
             }
             if (firstRun) {
@@ -372,37 +370,20 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
         viewModelScope.launch {
             _ui.update { it.copy(applying = true) }
             delay(APPLY_SIM_MS)
-            val fail = _ui.value.simulateVerifyFailure
-            if (fail) {
-                _ui.update { st ->
-                    st.copy(
-                        applying = false,
-                        unverified = st.unverified + ids.toSet(),
-                        simulateVerifyFailure = false,
-                        message = nextMessage(
-                            "Verify mismatch on ${ids.size} setting${if (ids.size > 1) "s" else ""} — " +
-                                "changes kept staged. Fix or Discard, then retry.",
-                            MessageKind.ERR,
-                        ),
-                    )
-                }
-                persist { it.setSimulateVerifyFailure(false) }
-            } else {
-                _ui.update { st ->
-                    val values = st.values.toMutableMap()
-                    for (id in ids) st.staged[id]?.let { values[id] = it }
-                    val staged = st.staged.toMutableMap(); ids.forEach { staged.remove(it) }
-                    st.copy(
-                        applying = false,
-                        values = values,
-                        staged = staged,
-                        unverified = st.unverified - ids.toSet(),
-                        message = nextMessage(
-                            "Verify passed — ${ids.size} written & read back OK. Radio released (mock).",
-                            MessageKind.OK,
-                        ),
-                    )
-                }
+            _ui.update { st ->
+                val values = st.values.toMutableMap()
+                for (id in ids) st.staged[id]?.let { values[id] = it }
+                val staged = st.staged.toMutableMap(); ids.forEach { staged.remove(it) }
+                st.copy(
+                    applying = false,
+                    values = values,
+                    staged = staged,
+                    unverified = st.unverified - ids.toSet(),
+                    message = nextMessage(
+                        "Verify passed — ${ids.size} written & read back OK. Radio released (mock).",
+                        MessageKind.OK,
+                    ),
+                )
             }
         }
     }
@@ -478,13 +459,6 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
                 _ui.update { st -> st.copy(message = nextMessage("Apply failed: ${e.message}", MessageKind.ERR)) }
             }
         }
-    }
-
-    fun setSimulateVerifyFailure(fail: Boolean) {
-        _ui.update { it.copy(simulateVerifyFailure = fail) }
-        persist { it.setSimulateVerifyFailure(fail) }
-        // Keep the mock seam's injection flag in sync so M2+ behaves the same.
-        mockRadio.failNextVerify = fail
     }
 
     // --- dialogs / banner ---

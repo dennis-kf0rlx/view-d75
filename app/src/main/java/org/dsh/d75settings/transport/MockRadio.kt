@@ -30,10 +30,6 @@ class MockRadio(
 
     private var sessionSeq: Long = 0
 
-    /** Debug/fault injection: the next simulated verify (read-back) fails. */
-    @Volatile
-    var failNextVerify: Boolean = false
-
     /** Fault injection: the next [writePage] throws (bad-ACK / disconnect analog). */
     @Volatile
     var failNextWrite: Boolean = false

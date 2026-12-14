@@ -26,7 +26,6 @@ data class Prefs(
     val collapsedSections: Set<String> = emptySet(),
     val collapsedSubgroups: Set<String> = emptySet(),
     val bannerDismissed: Boolean = false,
-    val simulateVerifyFailure: Boolean = false,
     /** True once the app has run at least once (drives first-run default favorites). */
     val initialized: Boolean = false,
 )
@@ -41,7 +40,6 @@ class PrefsRepository(private val dataStore: DataStore<Preferences>) {
             collapsedSections = p[KEY_COLLAPSED_SECTIONS] ?: emptySet(),
             collapsedSubgroups = p[KEY_COLLAPSED_SUBGROUPS] ?: emptySet(),
             bannerDismissed = p[KEY_BANNER_DISMISSED] ?: false,
-            simulateVerifyFailure = p[KEY_SIMULATE_VERIFY_FAILURE] ?: false,
             initialized = p[KEY_INITIALIZED] ?: false,
         )
     }
@@ -58,8 +56,6 @@ class PrefsRepository(private val dataStore: DataStore<Preferences>) {
 
     suspend fun setBannerDismissed(dismissed: Boolean) = dataStore.edit { it[KEY_BANNER_DISMISSED] = dismissed }
 
-    suspend fun setSimulateVerifyFailure(fail: Boolean) = dataStore.edit { it[KEY_SIMULATE_VERIFY_FAILURE] = fail }
-
     suspend fun setInitialized(initialized: Boolean) = dataStore.edit { it[KEY_INITIALIZED] = initialized }
 
     companion object {
@@ -69,7 +65,6 @@ class PrefsRepository(private val dataStore: DataStore<Preferences>) {
         private val KEY_COLLAPSED_SECTIONS = stringSetPreferencesKey("collapsed_sections")
         private val KEY_COLLAPSED_SUBGROUPS = stringSetPreferencesKey("collapsed_subgroups")
         private val KEY_BANNER_DISMISSED = booleanPreferencesKey("banner_dismissed")
-        private val KEY_SIMULATE_VERIFY_FAILURE = booleanPreferencesKey("simulate_verify_failure")
         private val KEY_INITIALIZED = booleanPreferencesKey("initialized")
 
         fun create(context: Context): PrefsRepository = PrefsRepository(context.d75DataStore)

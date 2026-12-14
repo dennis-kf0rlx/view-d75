@@ -24,10 +24,13 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
@@ -102,53 +105,63 @@ fun ConfirmHighRiskDialog(vm: SettingsViewModel, ui: SettingsUiState) {
     )
 }
 
-/** About dialog: build/catalog info + the debug toggle for simulated verify failure. */
+/** About dialog: what the app is, version, catalog, connection, safety, privacy, manual. */
 @Composable
 fun AboutDialog(vm: SettingsViewModel, ui: SettingsUiState) {
+    val ctx = LocalContext.current
+    val version = remember {
+        try {
+            ctx.packageManager.getPackageInfo(ctx.packageName, 0).versionName ?: "unknown"
+        } catch (e: Exception) {
+            "unknown"
+        }
+    }
     AlertDialog(
         onDismissRequest = { vm.showAbout(false) },
         title = { Text("About TH-D75 Settings") },
         text = {
-            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Column(
+                modifier = Modifier.verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
                 Text(
-                    "Version 0.1.0-mock — M1 (mock transport, no radio hardware).",
+                    "A phone-first editor for every Kenwood TH-D75 setting. Search or browse all " +
+                        "${vm.settings.size} MCP settings, read them from the radio over Bluetooth SPP, " +
+                        "change them and apply with read-back verification.",
                     color = D75Text,
                     fontSize = 16.sp,
                 )
-                Text(
-                    "Catalog: schema v${ui.schemaVersion} · ${vm.settings.size} settings" +
+                AboutLine("Version", version)
+                AboutLine(
+                    "Catalog",
+                    "schema v${ui.schemaVersion} · ${vm.settings.size} settings" +
                         (if (ui.catalogVersion.isNotBlank()) " · generated ${ui.catalogVersion}" else ""),
-                    color = D75Text2,
-                    fontSize = 15.sp,
                 )
-                Text(
-                    "Favorites, section order, and collapse state persist on-device (DataStore). " +
-                        "Nothing is logged.",
-                    color = D75Text3,
-                    fontSize = 14.5.sp,
+                AboutLine(
+                    "Connection",
+                    when {
+                        !ui.bridgeConnected -> "Not connected"
+                        ui.transport == "BT" -> "Bluetooth SPP"
+                        else -> "LAN bridge (settings-ui)"
+                    },
                 )
-                Spacer(Modifier.heightIn(min = 6.dp))
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text(
-                            "Simulate verify failure",
-                            color = D75Text,
-                            fontSize = 16.sp,
-                            fontWeight = FontWeight.SemiBold,
-                        )
-                        Text(
-                            "Debug: the next Apply & verify reports a read-back mismatch " +
-                                "and keeps changes staged (one-shot).",
-                            color = D75Text3,
-                            fontSize = 14.5.sp,
-                        )
-                    }
-                    Spacer(Modifier.width(10.dp))
-                    Switch(
-                        checked = ui.simulateVerifyFailure,
-                        onCheckedChange = vm::setSimulateVerifyFailure,
-                    )
-                }
+                AboutLine(
+                    "Safety",
+                    "Changes are staged; nothing is written until Apply & verify. Only changed pages are " +
+                        "written and immediately read back — a mismatch keeps changes staged. Turning " +
+                        "Bluetooth off over a Bluetooth connection is refused.",
+                )
+                AboutLine(
+                    "On-device",
+                    "Favorites, section order and collapse state stay on this phone. No analytics, no " +
+                        "logging, and no network use beyond the radio link.",
+                )
+                AboutLine(
+                    "Manual",
+                    "docs/VIEW-D75-USER-MANUAL.pdf — one page per setting with what it is, input help " +
+                        "and clickable references.",
+                )
+                AboutLine("Tested on", "Kenwood TH-D75 firmware 1.03 over Bluetooth SPP")
             }
         },
         confirmButton = {
@@ -158,6 +171,14 @@ fun AboutDialog(vm: SettingsViewModel, ui: SettingsUiState) {
         },
         containerColor = MaterialTheme.colorScheme.surface,
     )
+}
+
+@Composable
+private fun AboutLine(label: String, value: String) {
+    Column {
+        Text(label, color = D75Primary, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+        Text(value, color = D75Text2, fontSize = 15.sp)
+    }
 }
 
 /** Section order panel: reorder (Favorites pinned on top), show/hide, reset. */
