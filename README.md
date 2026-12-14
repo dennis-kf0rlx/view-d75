@@ -94,8 +94,8 @@ Reference copies of the Kenwood manuals used for the setting descriptions live i
 ```text
 app/src/main/java/org/dsh/d75settings/
   domain/     catalog model, taxonomy/order, validation, formatting
-  transport/  RadioTransport, MockRadio, BtSppTransport, PageImage,
-              RadioRead, RadioWrite, HttpBridge
+  transport/  RadioTransport, BtSppTransport, PageImage,
+              RadioRead, RadioWrite
   ui/         SettingsViewModel, SettingsScreen, DetailSheet, Dialogs, theme
   data/       DataStore-backed preferences (favorites, order, collapse)
 docs/         user manual PDF/HTML, screenshots, reference index
