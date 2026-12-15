@@ -100,7 +100,8 @@ Every push and pull request runs on GitHub Actions:
 - **[docs/VIEW-D75-USER-MANUAL.pdf](docs/VIEW-D75-USER-MANUAL.pdf)** — the full
   manual (257 pages): install, pairing and a 4-page *how to use* preface with
   screenshots, then one page per setting (253 settings) with what it does, what to
-  enter, clickable references and a current screenshot.
+  enter, clickable references, and both its detail sheet and its help card (ⓘ)
+  screenshots.
 - [docs/USER-MANUAL.md](docs/USER-MANUAL.md) — the short text version.
 - [LICENSE](LICENSE) — MIT.
 - [docs/PLAN-profile-import.md](docs/PLAN-profile-import.md) — proposed (not built):
