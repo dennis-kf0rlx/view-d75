@@ -1,6 +1,6 @@
 # view-d75 — short user guide
 
-TH-D75 settings on Android. Version 0.1.1. Screenshots: Moto Stylus 5G (2022),
+TH-D75 settings on Android. Version 0.1.2. Screenshots: Moto Stylus 5G (2022),
 TH-D75 firmware 1.03 over Bluetooth SPP, 2026-12-14.
 
 The full manual — install, pairing, using the app, and one page per setting with
@@ -53,6 +53,10 @@ verify** are pinned at the top of the sheet and never scroll out of view.
 Tap **Apply & verify**: only the changed pages are written, read back and checked;
 the app reports `Verify passed — 1 written & read back OK (Bluetooth)` and releases
 the radio. **Revert** drops the staged value. A mismatch keeps the change staged.
+
+Tap the green **ⓘ** beside the setting name for a small card with the manual's
+**WHAT IT DOES** and **HOW TO SET IT** text. It is read-only and works offline;
+Close, Back or a tap outside returns to the sheet with any staged value untouched.
 
 <img src="manual/items/preface-sheet.png" width="300" alt="Staged change">
 

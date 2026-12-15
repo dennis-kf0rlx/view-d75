@@ -1,0 +1,82 @@
+[
+ {
+  "id": "radio.BackgroundColor",
+  "label": "Background Color",
+  "menu": "906",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/001-radio_BackgroundColor.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-001-radio_BackgroundColor.png",
+  "ok": true
+ },
+ {
+  "id": "radio.BacklightControl",
+  "label": "Backlight Control",
+  "menu": "900",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/002-radio_BacklightControl.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-002-radio_BacklightControl.png",
+  "ok": true
+ },
+ {
+  "id": "radio.BacklightTimer",
+  "label": "Backlight Timer",
+  "menu": "901",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/003-radio_BacklightTimer.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-003-radio_BacklightTimer.png",
+  "ok": true
+ },
+ {
+  "id": "radio.InfoBacklight",
+  "label": "Info Backlight",
+  "menu": "907",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/004-radio_InfoBacklight.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-004-radio_InfoBacklight.png",
+  "ok": true
+ },
+ {
+  "id": "radio.LcdBrightness",
+  "label": "LCD Brightness",
+  "menu": "902",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/005-radio_LcdBrightness.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-005-radio_LcdBrightness.png",
+  "ok": true
+ },
+ {
+  "id": "radio.MeterType",
+  "label": "Meter Type",
+  "menu": "905",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/006-radio_MeterType.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-006-radio_MeterType.png",
+  "ok": true
+ },
+ {
+  "id": "radio.PowerOnMessage",
+  "label": "Power On Message",
+  "menu": "903",
+  "type": "text",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/007-radio_PowerOnMessage.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-007-radio_PowerOnMessage.png",
+  "ok": true
+ },
+ {
+  "id": "radio.SingleBandDisplay",
+  "label": "Single Band Display",
+  "menu": "904",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/008-radio_SingleBandDisplay.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-008-radio_SingleBandDisplay.png",
+  "ok": true
+ }
+]

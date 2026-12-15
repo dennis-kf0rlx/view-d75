@@ -1,0 +1,162 @@
+[
+ {
+  "id": "gps.BatterySaver",
+  "label": "Battery Saver",
+  "menu": "404",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/001-gps_BatterySaver.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-001-gps_BatterySaver.png",
+  "ok": true
+ },
+ {
+  "id": "gps.BuiltInGps",
+  "label": "Built In GPS",
+  "menu": "400",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/002-gps_BuiltInGps.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-002-gps_BuiltInGps.png",
+  "ok": true
+ },
+ {
+  "id": "gps.Distance",
+  "label": "Distance",
+  "menu": "414",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/003-gps_Distance.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-003-gps_Distance.png",
+  "ok": true
+ },
+ {
+  "id": "gps.Sentence_Gpgga",
+  "label": "GPS Sentence \u2014 GPGGA",
+  "menu": "406",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/004-gps_Sentence_Gpgga.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-004-gps_Sentence_Gpgga.png",
+  "ok": true
+ },
+ {
+  "id": "gps.Sentence_Gpgll",
+  "label": "GPS Sentence \u2014 GPGLL",
+  "menu": "406",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/005-gps_Sentence_Gpgll.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-005-gps_Sentence_Gpgll.png",
+  "ok": true
+ },
+ {
+  "id": "gps.Sentence_Gpgsa",
+  "label": "GPS Sentence \u2014 GPGSA",
+  "menu": "406",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/006-gps_Sentence_Gpgsa.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-006-gps_Sentence_Gpgsa.png",
+  "ok": true
+ },
+ {
+  "id": "gps.Sentence_Gpgsv",
+  "label": "GPS Sentence \u2014 GPGSV",
+  "menu": "406",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/007-gps_Sentence_Gpgsv.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-007-gps_Sentence_Gpgsv.png",
+  "ok": true
+ },
+ {
+  "id": "gps.Sentence_Gprmc",
+  "label": "GPS Sentence \u2014 GPRMC",
+  "menu": "406",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/008-gps_Sentence_Gprmc.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-008-gps_Sentence_Gprmc.png",
+  "ok": true
+ },
+ {
+  "id": "gps.Sentence_Gpvtg",
+  "label": "GPS Sentence \u2014 GPVTG",
+  "menu": "406",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/009-gps_Sentence_Gpvtg.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-009-gps_Sentence_Gpvtg.png",
+  "ok": true
+ },
+ {
+  "id": "gps.Interval",
+  "label": "Interval",
+  "menu": "413",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/010-gps_Interval.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-010-gps_Interval.png",
+  "ok": true
+ },
+ {
+  "id": "gps.MyPositionSelect",
+  "label": "My Position Select",
+  "menu": "401",
+  "type": "number",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/011-gps_MyPositionSelect.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-011-gps_MyPositionSelect.png",
+  "ok": true
+ },
+ {
+  "id": "gps.OperatingMode",
+  "label": "Operating Mode",
+  "menu": "403",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/012-gps_OperatingMode.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-012-gps_OperatingMode.png",
+  "ok": true
+ },
+ {
+  "id": "gps.PcOutput",
+  "label": "PC Output",
+  "menu": "405",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/013-gps_PcOutput.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-013-gps_PcOutput.png",
+  "ok": true
+ },
+ {
+  "id": "gps.PositionAmbiguity",
+  "label": "Position Ambiguity",
+  "menu": "402",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/014-gps_PositionAmbiguity.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-014-gps_PositionAmbiguity.png",
+  "ok": true
+ },
+ {
+  "id": "gps.RecodeMethod",
+  "label": "Recode Method",
+  "menu": "412",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/015-gps_RecodeMethod.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-015-gps_RecodeMethod.png",
+  "ok": true
+ },
+ {
+  "id": "gps.TrackLog",
+  "label": "Track Log",
+  "menu": "410",
+  "type": "toggle",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/016-gps_TrackLog.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-016-gps_TrackLog.png",
+  "ok": true
+ }
+]

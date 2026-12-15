@@ -1,0 +1,62 @@
+[
+ {
+  "id": "radio.DigitalModeInterface",
+  "label": "Digital Mode Interface",
+  "menu": "984",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/001-radio_DigitalModeInterface.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-001-radio_DigitalModeInterface.png",
+  "ok": true
+ },
+ {
+  "id": "radio.DvGatewayInterface",
+  "label": "DV Gateway Interface",
+  "menu": "985",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/002-radio_DvGatewayInterface.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-002-radio_DvGatewayInterface.png",
+  "ok": true
+ },
+ {
+  "id": "radio.KissModeInterface",
+  "label": "KISS Mode Interface",
+  "menu": "983",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/003-radio_KissModeInterface.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-003-radio_KissModeInterface.png",
+  "ok": true
+ },
+ {
+  "id": "radio.PcOutputInterfaceAprs",
+  "label": "PC Output Interface APRS",
+  "menu": "982",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/004-radio_PcOutputInterfaceAprs.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-004-radio_PcOutputInterfaceAprs.png",
+  "ok": true
+ },
+ {
+  "id": "radio.PcOutputInterfaceGps",
+  "label": "PC Output Interface GPS",
+  "menu": "981",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/005-radio_PcOutputInterfaceGps.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-005-radio_PcOutputInterfaceGps.png",
+  "ok": true
+ },
+ {
+  "id": "radio.UsbFunction",
+  "label": "USB Function",
+  "menu": "980",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/006-radio_UsbFunction.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-006-radio_UsbFunction.png",
+  "ok": true
+ }
+]
