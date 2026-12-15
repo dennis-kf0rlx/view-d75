@@ -1,6 +1,6 @@
 # view-d75 — short user guide
 
-TH-D75 settings on Android. Version 0.1.2. Screenshots: Moto Stylus 5G (2022),
+TH-D75 settings on Android. Version 0.1.3. Screenshots: Moto Stylus 5G (2022),
 TH-D75 firmware 1.03 over Bluetooth SPP, 2026-12-14.
 
 The full manual — install, pairing, using the app, and one page per setting with
@@ -60,7 +60,25 @@ Close, Back or a tap outside returns to the sheet with any staged value untouche
 
 <img src="manual/items/preface-sheet.png" width="300" alt="Staged change">
 
-## 5. Sections, favorites, About
+## 5. Profile import / export
+
+The gear button opens **Layout & profiles**, with two rows above the section list:
+
+- **Import profile…** picks a `.json` or `.csv` profile file (for example one saved from
+  an email or download). Nothing is written yet: the preview shows
+  `N to stage · M already matching · K skipped` and each row's current → new value or
+  its error. **Stage N changes** puts the valid rows into the normal staged list; then
+  use **Apply & verify** as usual. **Cancel** leaves everything untouched.
+- **Export settings…** writes all 255 current values to a JSON file you choose, after a
+  short warning that it contains callsigns and positions.
+
+Importing needs no PC, no file permission and no network. A JSON file whose top level
+has `settings` (or a plain `{id: value}` map, the web console backup shape, or a list
+of `{"id","value"}`) is accepted; CSV is `id,value` with one setting per row (quoted
+values can contain commas). Unknown ids, duplicates, wrong types and out-of-range
+values are listed as skipped rows.
+
+## 6. Sections, favorites, About
 
 - Star on a row = Favorite (Favorites sits on top).
 - Gear in the title bar = Section order: reorder, show/hide; Favorites always first.

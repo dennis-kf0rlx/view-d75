@@ -1,0 +1,14 @@
+{
+  "format": "thd75-profile",
+  "version": 1,
+  "generated": "2026-12-20T10:00:00Z",
+  "description": "Portable GPS + TNC setup",
+  "radio": { "model": "TH-D75", "firmware": null, "catalogSchema": 4 },
+  "settings": {
+    "aprs.MyCallsign": "KF0RLX",
+    "aprs.TncDataSpeed": 1,
+    "aprs.TncDataBand": 0,
+    "gps.BatterySaver": 5,
+    "gps.OperatingMode": "Normal"
+  }
+}

@@ -5,7 +5,9 @@ import android.app.Application
 import android.bluetooth.BluetoothManager
 import android.content.Context
 import android.content.pm.PackageManager
+import android.net.Uri
 import android.os.Build
+import android.provider.OpenableColumns
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.Dispatchers
@@ -25,6 +27,12 @@ import org.dsh.d75settings.domain.CatalogFile
 import org.dsh.d75settings.domain.CatalogParser
 import org.dsh.d75settings.domain.CatalogSetting
 import org.dsh.d75settings.domain.DescriptionsParser
+import org.dsh.d75settings.domain.Formatting
+import org.dsh.d75settings.domain.ProfileCsv
+import org.dsh.d75settings.domain.ProfileExport
+import org.dsh.d75settings.domain.ProfileImport
+import org.dsh.d75settings.domain.ProfileParseOutcome
+import org.dsh.d75settings.domain.ProfileRow
 import org.dsh.d75settings.domain.SettingDescription
 import org.dsh.d75settings.domain.Taxonomy
 import org.dsh.d75settings.domain.Taxonomy.Section
@@ -34,6 +42,9 @@ import org.dsh.d75settings.domain.isHighRisk
 import org.dsh.d75settings.transport.BtSppTransport
 import org.dsh.d75settings.transport.RadioRead
 import org.dsh.d75settings.transport.RadioWrite
+import java.io.ByteArrayOutputStream
+import java.nio.ByteBuffer
+import java.nio.charset.CharacterCodingException
 
 enum class MessageKind { INFO, OK, ERR }
 
@@ -62,6 +73,9 @@ data class SettingsUiState(
     val showDescription: Boolean = false,
     val showAbout: Boolean = false,
     val showOrder: Boolean = false,
+    /** Parsed profile awaiting preview/stage; null when no preview is open. */
+    val profilePreview: ProfileSheetState? = null,
+    val showExportWarning: Boolean = false,
     val confirmHighRisk: Boolean = false,
     val applying: Boolean = false,
     val readingBridge: Boolean = false,
@@ -357,6 +371,209 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
         showMessage("Discarded all staged changes.", MessageKind.INFO)
     }
 
+    // --- profile import / export ------------------------------------------
+
+    /**
+     * Read a user-picked profile file (SAF uri), capped at [MAX_IMPORT_BYTES],
+     * strict-UTF-8, dispatch JSON vs CSV, and open the preview sheet — or show
+     * an error toast. Nothing is staged or applied here; the URI grant is
+     * temporary and is never persisted.
+     */
+    fun importFromUri(uri: Uri) {
+        viewModelScope.launch {
+            val fileName = withContext(Dispatchers.IO) { queryFileName(uri) }
+            val res = runCatching {
+                withContext(Dispatchers.IO) {
+                    val bytes = readCapped(uri)
+                    val text = decodeUtf8Strict(bytes)
+                    val trimmed = text.trimStart()
+                    if (trimmed.startsWith("{") || trimmed.startsWith("[")) {
+                        ProfileImport.parseJson(text, settings)
+                    } else {
+                        ProfileCsv.parse(text, settings)
+                    }
+                }
+            }
+            res.onSuccess { outcome ->
+                when (outcome) {
+                    is ProfileParseOutcome.Failure ->
+                        showMessage("Import failed: ${outcome.message}", MessageKind.ERR)
+                    is ProfileParseOutcome.Success -> {
+                        val preview = buildPreview(outcome.result, fileName)
+                        _ui.update { it.copy(profilePreview = preview) }
+                    }
+                }
+            }.onFailure { e ->
+                showMessage("Import failed: ${e.message ?: "cannot read file."}", MessageKind.ERR)
+            }
+        }
+    }
+
+    fun dismissProfilePreview() = _ui.update { it.copy(profilePreview = null) }
+
+    fun showExportWarning(show: Boolean) = _ui.update { it.copy(showExportWarning = show) }
+
+    /**
+     * Merge the preview's valid rows into `staged`: last-wins over existing
+     * staged entries for those ids; rows that already match the committed value
+     * are skipped. Unrelated staged entries are preserved. Closes the sheet.
+     */
+    fun stageProfile() {
+        val st0 = _ui.value
+        val preview = st0.profilePreview ?: return
+        val staged = st0.staged.toMutableMap()
+        val unv = st0.unverified.toMutableSet()
+        var n = 0
+        for (row in preview.rows) {
+            val id = row.settingId ?: continue
+            val v = row.value ?: continue // error rows never stage
+            if (st0.values[id] == v) continue // already matching — skip
+            staged[id] = v // last-wins over any existing staged entry
+            unv.remove(id)
+            n++
+        }
+        _ui.update { it.copy(staged = staged, unverified = unv, profilePreview = null) }
+        if (n > 0) {
+            showMessage("$n changes staged — review, then Apply & verify", MessageKind.OK)
+        } else {
+            showMessage("Nothing to stage — all profile values already match.", MessageKind.INFO)
+        }
+    }
+
+    /** Write all current (committed) values as canonical profile JSON to [uri]. */
+    fun exportToUri(uri: Uri) {
+        viewModelScope.launch {
+            val res = runCatching {
+                withContext(Dispatchers.IO) {
+                    val st = _ui.value
+                    val appVersion = runCatching {
+                        app.packageManager.getPackageInfo(app.packageName, 0).versionName ?: "unknown"
+                    }.getOrDefault("unknown")
+                    val json = ProfileExport.build(
+                        values = st.values,
+                        settings = settings,
+                        appVersion = appVersion,
+                        catalogSchema = st.schemaVersion,
+                    )
+                    app.contentResolver.openOutputStream(uri, "w")?.use { out ->
+                        out.write(json.toByteArray(Charsets.UTF_8))
+                    } ?: error("Cannot open the destination for writing.")
+                }
+            }
+            res.onSuccess {
+                val name = queryFileName(uri)
+                showMessage("Exported $name", MessageKind.OK)
+            }.onFailure { e ->
+                showMessage("Export failed: ${e.message ?: "cannot write file."}", MessageKind.ERR)
+            }
+        }
+    }
+
+    /** Build the preview state: per-row display text + summary counts. */
+    private fun buildPreview(
+        result: org.dsh.d75settings.domain.ProfileParseResult,
+        fileName: String,
+    ): ProfileSheetState {
+        val st = _ui.value
+        val rows = result.rows.map { row -> toPreviewRow(row, st.values) }
+        val valid = rows.filter { it.error == null && it.value != null }
+        val toStage = valid.count { st.values[it.settingId] != it.value }
+        val matching = valid.size - toStage
+        val skipped = rows.count { it.error != null }
+        val highRisk = valid.count {
+            it.highRisk && st.values[it.settingId] != it.value
+        }
+        val schemaNote = result.catalogSchema?.let {
+            if (it != st.schemaVersion) {
+                "Profile was made against catalog schema v$it (this app: v${st.schemaVersion}). " +
+                    "Ids are the contract — anything unknown becomes an error row below."
+            } else null
+        }
+        val btGuard = st.transport == "BT" &&
+            result.rows.any {
+                it.setting?.id == "radio.BluetoothOnOff" && it.value == Value.Flag(false)
+            }
+        return ProfileSheetState(
+            fileName = fileName,
+            description = result.description,
+            schemaNote = schemaNote,
+            rows = rows,
+            toStage = toStage,
+            alreadyMatching = matching,
+            skipped = skipped,
+            highRiskCount = highRisk,
+            btGuardWarning = btGuard,
+            disconnected = st.transport != "BT",
+        )
+    }
+
+    private fun toPreviewRow(row: ProfileRow, current: Map<String, Value>): ProfilePreviewRow {
+        val setting = row.setting
+        val cur = setting?.let { current[it.id] }
+        return ProfilePreviewRow(
+            settingId = setting?.id,
+            label = setting?.label ?: row.key,
+            breadcrumb = setting?.let {
+                Formatting.breadcrumb(sectionOf(it).title, Taxonomy.subgroupOf(it.id), it.menu)
+            } ?: "",
+            currentText = cur?.let { Formatting.formatValue(setting!!, it) } ?: "—",
+            newText = if (row.error == null && setting != null && row.value != null) {
+                Formatting.formatValue(setting, row.value)
+            } else null,
+            value = row.value,
+            error = row.error,
+            note = row.note,
+            highRisk = setting?.isHighRisk() == true,
+            matching = row.error == null && row.value != null && cur == row.value,
+        )
+    }
+
+    /** Incremental read with a hard size cap (reject at cap+1, never buffer more). */
+    private fun readCapped(uri: Uri): ByteArray {
+        val input = app.contentResolver.openInputStream(uri) ?: error("Cannot open the file.")
+        return input.use { ins ->
+            val out = ByteArrayOutputStream()
+            val buf = ByteArray(8192)
+            var total = 0
+            while (true) {
+                val n = ins.read(buf)
+                if (n < 0) break
+                total += n
+                if (total > MAX_IMPORT_BYTES) {
+                    error("File is too large (limit is ${MAX_IMPORT_BYTES / 1024} KB).")
+                }
+                out.write(buf, 0, n)
+            }
+            out.toByteArray()
+        }
+    }
+
+    /** Strict UTF-8 decode (invalid bytes are an error, not replacement chars); BOM stripped. */
+    private fun decodeUtf8Strict(bytes: ByteArray): String {
+        var start = 0
+        if (bytes.size >= 3 &&
+            bytes[0] == 0xEF.toByte() && bytes[1] == 0xBB.toByte() && bytes[2] == 0xBF.toByte()
+        ) {
+            start = 3 // UTF-8 BOM
+        }
+        return try {
+            Charsets.UTF_8.newDecoder()
+                .decode(ByteBuffer.wrap(bytes, start, bytes.size - start))
+                .toString()
+        } catch (e: CharacterCodingException) {
+            error("File is not valid UTF-8.")
+        }
+    }
+
+    /** Best-effort display name for toasts/preview header; never throws. */
+    private fun queryFileName(uri: Uri): String =
+        runCatching {
+            app.contentResolver.query(uri, null, null, null, null)?.use { c ->
+                val idx = c.getColumnIndex(OpenableColumns.DISPLAY_NAME)
+                if (idx >= 0 && c.moveToFirst()) c.getString(idx) else null
+            }
+        }.getOrNull() ?: uri.lastPathSegment ?: "profile"
+
     // --- apply / verify simulation ---
 
     fun requestApply() {
@@ -383,12 +600,7 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
     fun cancelConfirm() = _ui.update { it.copy(confirmHighRisk = false) }
 
     /** True when a BluetoothOnOff=off change is staged AND the session runs over Bluetooth. */
-    fun btGuardBlocked(): Boolean {
-        // Only guard when the current values actually came over Bluetooth.
-        val transportIsBluetooth = _ui.value.transport == "BT"
-        val staged = _ui.value.staged["radio.BluetoothOnOff"]
-        return transportIsBluetooth && staged is Value.Flag && !staged.v
-    }
+    fun btGuardBlocked(): Boolean = isBtOffGuardBlocked(_ui.value.transport, _ui.value.staged)
 
     private fun runApply(ids: List<String>) {
         val stagedNow = _ui.value.staged
@@ -482,6 +694,17 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
     companion object {
         private const val ASSET_CATALOG = "catalog.json"
         private const val ASSET_DESCRIPTIONS = "descriptions.json"
+
+        /** Import size cap: full export is ~20 KB, catalog 148 KB — 256 KB is generous. */
+        const val MAX_IMPORT_BYTES = 256 * 1024
+
+        /**
+         * Pure BT-off-over-BT guard (testable without Android): refuse staging
+         * apply of radio.BluetoothOnOff=false while the session runs over BT.
+         */
+        fun isBtOffGuardBlocked(transport: String, staged: Map<String, Value>): Boolean =
+            transport == "BT" && staged["radio.BluetoothOnOff"] == Value.Flag(false)
+
         private val DEFAULT_FAVORITES = setOf(
             "aprs.MyCallsign",
             "aprs.BeaconTxInterval",

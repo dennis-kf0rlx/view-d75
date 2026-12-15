@@ -9,7 +9,7 @@ A Kotlin / Jetpack Compose app that puts all **255 Kenwood TH-D75 settings** on 
 phone and reads/writes them straight from the radio over **Bluetooth Classic SPP**
 (the CAT/MCP `0M` / page protocol) — no PC or web bridge in the loop.
 
-Version **0.1.2** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware 1.03.
+Version **0.1.3** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware 1.03.
 
 ## What it does
 
@@ -31,7 +31,11 @@ Version **0.1.2** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware
   radio / Revert / Apply & verify pinned at the top** so they can never scroll out
   of view.
 - Tap the green **ⓘ** beside a setting's name for a small card with the manual's
-  **what it does** and **how to set it** text — bundled offline with the app. Changes are **staged** until `Apply & verify`; the app writes only the
+  **what it does** and **how to set it** text — bundled offline with the app.
+- Gear → **Layout & profiles** opens **Import profile…** (a `.json` or `.csv` sent by
+  email/link, with a preview and Stage step before the normal Apply & verify) and
+  **Export settings…** (all 255 current values to a file you choose). No new
+  permissions, no network. Changes are **staged** until `Apply & verify`; the app writes only the
   changed pages, reads them back, and reports `Verify passed — N written & read
   back OK (Bluetooth)`.
 - Favorites, section order/hide and collapse state stay on the phone. Nothing is
@@ -45,6 +49,18 @@ The picture shows the app after it first loads — connected over Bluetooth (gre
 **Read**), every section folded.
 
 <br clear="left">
+
+## Screens
+
+| Help card (ⓘ) | Import profile |
+|---|---|
+| <img src="docs/images/help-card.png" width="300" alt="Setting help card"> | <img src="docs/images/profile-import-preview.png" width="300" alt="Import profile preview"> |
+| Tap the green ⓘ for the manual's what-it-does / how-to-set-it text. | Preview a JSON/CSV profile: what changes, what matches, what is skipped. |
+
+| Layout & profiles (gear) | Export warning |
+|---|---|
+| <img src="docs/images/layout-profiles.png" width="300" alt="Layout and profiles sheet"> | <img src="docs/images/export-warning.png" width="300" alt="Export warning"> |
+| Import profile… / Export settings… sit at the top of the gear sheet. | Export writes all 255 current values after a personal-data warning. |
 
 ## Install
 
@@ -99,9 +115,9 @@ Every push and pull request runs on GitHub Actions:
 
 - **[docs/VIEW-D75-USER-MANUAL.pdf](docs/VIEW-D75-USER-MANUAL.pdf)** — the full
   manual (257 pages): install, pairing and a 4-page *how to use* preface with
-  screenshots, then one page per setting (253 settings) with what it does, what to
-  enter, clickable references, and both its detail sheet and its help card (ⓘ)
-  screenshots.
+  screenshots (including the Profiles import/export steps), then one page per setting
+  (253 settings) with what it does, what to enter, clickable references, and both its
+  detail sheet and its help card (ⓘ) screenshots.
 - [docs/USER-MANUAL.md](docs/USER-MANUAL.md) — the short text version.
 - [LICENSE](LICENSE) — MIT.
 - [docs/PLAN-profile-import.md](docs/PLAN-profile-import.md) — proposed (not built):
