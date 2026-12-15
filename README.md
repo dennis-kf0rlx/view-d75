@@ -9,7 +9,7 @@ A Kotlin / Jetpack Compose app that puts all **255 Kenwood TH-D75 settings** on 
 phone and reads/writes them straight from the radio over **Bluetooth Classic SPP**
 (the CAT/MCP `0M` / page protocol) — no PC or web bridge in the loop.
 
-Version **0.1.2** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware 1.03.
+Version **0.1.3** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware 1.03.
 
 ## What it does
 
@@ -103,9 +103,9 @@ Every push and pull request runs on GitHub Actions:
 
 - **[docs/VIEW-D75-USER-MANUAL.pdf](docs/VIEW-D75-USER-MANUAL.pdf)** — the full
   manual (257 pages): install, pairing and a 4-page *how to use* preface with
-  screenshots, then one page per setting (253 settings) with what it does, what to
-  enter, clickable references, and both its detail sheet and its help card (ⓘ)
-  screenshots.
+  screenshots (including the Profiles import/export steps), then one page per setting
+  (253 settings) with what it does, what to enter, clickable references, and both its
+  detail sheet and its help card (ⓘ) screenshots.
 - [docs/USER-MANUAL.md](docs/USER-MANUAL.md) — the short text version.
 - [LICENSE](LICENSE) — MIT.
 - [docs/PLAN-profile-import.md](docs/PLAN-profile-import.md) — proposed (not built):
