@@ -24,6 +24,8 @@ import org.dsh.d75settings.data.PrefsRepository
 import org.dsh.d75settings.domain.CatalogFile
 import org.dsh.d75settings.domain.CatalogParser
 import org.dsh.d75settings.domain.CatalogSetting
+import org.dsh.d75settings.domain.DescriptionsParser
+import org.dsh.d75settings.domain.SettingDescription
 import org.dsh.d75settings.domain.Taxonomy
 import org.dsh.d75settings.domain.Taxonomy.Section
 import org.dsh.d75settings.domain.Value
@@ -55,6 +57,9 @@ data class SettingsUiState(
     val collapsedSubgroups: Set<String> = emptySet(),
     val bannerDismissed: Boolean = false,
     val openDetailId: String? = null,
+    /** Manual descriptions (what/input per setting id); static, loaded from the asset. */
+    val descriptions: Map<String, SettingDescription> = emptyMap(),
+    val showDescription: Boolean = false,
     val showAbout: Boolean = false,
     val showOrder: Boolean = false,
     val confirmHighRisk: Boolean = false,
@@ -91,11 +96,13 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
         settings = catalogFile.settings
         byId = settings.associateBy { it.id }
         val committed = settings.associate { it.id to it.defaultValue() }
+        val descriptions = runCatching { loadDescriptions() }.getOrElse { emptyMap() }
         _ui.value = _ui.value.copy(
             loading = false,
             catalogVersion = catalogFile.generated,
             schemaVersion = catalogFile.schema_version,
             values = committed,
+            descriptions = descriptions,
         )
         loadPrefs()
         autoRead()
@@ -115,6 +122,10 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
     private fun loadCatalog(): CatalogFile =
         app.assets.open(ASSET_CATALOG).bufferedReader().use { it.readText() }
             .let { CatalogParser.parse(it) }
+
+    private fun loadDescriptions(): Map<String, SettingDescription> =
+        app.assets.open(ASSET_DESCRIPTIONS).bufferedReader().use { it.readText() }
+            .let { DescriptionsParser.parse(it) }
 
     private fun loadPrefs() {
         viewModelScope.launch {
@@ -257,7 +268,7 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
 
     fun openDetail(id: String) = _ui.update { it.copy(openDetailId = id) }
 
-    fun closeDetail() = _ui.update { it.copy(openDetailId = null) }
+    fun closeDetail() = _ui.update { it.copy(openDetailId = null, showDescription = false) }
 
     // --- staging ---
 
@@ -429,6 +440,7 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
 
     fun showAbout(show: Boolean) = _ui.update { it.copy(showAbout = show) }
     fun showOrder(show: Boolean) = _ui.update { it.copy(showOrder = show) }
+    fun showDescription(show: Boolean) = _ui.update { it.copy(showDescription = show) }
     fun dismissBanner() {
         _ui.update { it.copy(bannerDismissed = true) }
         persist { it.setBannerDismissed(true) }
@@ -469,6 +481,7 @@ class SettingsViewModel(application: Application) : AndroidViewModel(application
 
     companion object {
         private const val ASSET_CATALOG = "catalog.json"
+        private const val ASSET_DESCRIPTIONS = "descriptions.json"
         private val DEFAULT_FAVORITES = setOf(
             "aprs.MyCallsign",
             "aprs.BeaconTxInterval",

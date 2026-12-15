@@ -21,6 +21,7 @@ import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Star
 import androidx.compose.material.icons.filled.StarBorder
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -162,7 +163,7 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
                 }
             }
 
-            // Title + risk chip
+            // Title + info (manual description) + risk chip
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
                     setting.label,
@@ -171,6 +172,15 @@ fun DetailSheet(setting: CatalogSetting, vm: SettingsViewModel, ui: SettingsUiSt
                     fontWeight = FontWeight.SemiBold,
                     modifier = Modifier.weight(1f, fill = false),
                 )
+                if (ui.descriptions.containsKey(setting.id)) {
+                    IconButton(onClick = { vm.showDescription(true) }) {
+                        Icon(
+                            imageVector = Icons.Filled.Info,
+                            contentDescription = "About this setting — what it does and how to set it",
+                            tint = D75Text3,
+                        )
+                    }
+                }
                 if (setting.isHighRisk()) {
                     Spacer(Modifier.width(8.dp))
                     Box(

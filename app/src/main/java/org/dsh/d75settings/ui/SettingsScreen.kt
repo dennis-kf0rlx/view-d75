@@ -144,6 +144,14 @@ fun SettingsScreen(vm: SettingsViewModel) {
     if (openId != null) {
         vm.setting(openId)?.let { s -> DetailSheet(s, vm, ui) }
     }
+    if (ui.showDescription) {
+        // Manual description window; its Dialog window renders above the open sheet.
+        vm.setting(ui.openDetailId)?.let { s ->
+            ui.descriptions[s.id]?.let { d ->
+                DescriptionDialog(s, d) { vm.showDescription(false) }
+            }
+        }
+    }
     if (ui.confirmHighRisk) {
         ConfirmHighRiskDialog(vm, ui)
     }
