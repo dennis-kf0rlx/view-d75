@@ -50,6 +50,18 @@ The picture shows the app after it first loads — connected over Bluetooth (gre
 
 <br clear="left">
 
+## Screens
+
+| Help card (ⓘ) | Import profile |
+|---|---|
+| <img src="docs/images/help-card.png" width="300" alt="Setting help card"> | <img src="docs/images/profile-import-preview.png" width="300" alt="Import profile preview"> |
+| Tap the green ⓘ for the manual's what-it-does / how-to-set-it text. | Preview a JSON/CSV profile: what changes, what matches, what is skipped. |
+
+| Layout & profiles (gear) | Export warning |
+|---|---|
+| <img src="docs/images/layout-profiles.png" width="300" alt="Layout and profiles sheet"> | <img src="docs/images/export-warning.png" width="300" alt="Export warning"> |
+| Import profile… / Export settings… sit at the top of the gear sheet. | Export writes all 255 current values after a personal-data warning. |
+
 ## Install
 
 You need an Android phone (8.0 or newer) with Bluetooth and a Kenwood TH-D75.
