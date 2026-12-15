@@ -1,0 +1,6 @@
+[
+  { "id": "aprs.MyCallsign", "value": "KF0RLX" },
+  { "id": "aprs.TncDataSpeed", "value": 1 },
+  { "id": "gps.OperatingMode", "value": "Normal" },
+  { "id": "gps.BatterySaver", "value": "Auto" }
+]

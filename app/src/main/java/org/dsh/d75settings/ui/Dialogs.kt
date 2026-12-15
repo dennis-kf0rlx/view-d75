@@ -40,6 +40,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -312,10 +313,10 @@ fun DescriptionDialog(setting: CatalogSetting, description: SettingDescription, 
     }
 }
 
-/** Section order panel: reorder (Favorites pinned on top), show/hide, reset. */
+/** Layout + profile actions panel, then section reorder (Favorites pinned on top), show/hide, reset. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun OrderSheet(vm: SettingsViewModel, ui: SettingsUiState) {
+fun OrderSheet(vm: SettingsViewModel, ui: SettingsUiState, onImport: () -> Unit, onExport: () -> Unit) {
     ModalBottomSheet(onDismissRequest = { vm.showOrder(false) }) {
         Column(
             modifier = Modifier
@@ -324,7 +325,7 @@ fun OrderSheet(vm: SettingsViewModel, ui: SettingsUiState) {
                 .padding(bottom = 24.dp),
         ) {
             Text(
-                "Section order",
+                "Layout & profiles",
                 color = D75Text,
                 fontSize = 21.5.sp,
                 fontWeight = FontWeight.SemiBold,
@@ -335,6 +336,26 @@ fun OrderSheet(vm: SettingsViewModel, ui: SettingsUiState) {
                 fontSize = 15.sp,
             )
             Spacer(Modifier.heightIn(min = 10.dp))
+            // --- profile actions (top rows; the gear sheet is not screenshotted in the manual) ---
+            ActionRow(
+                title = "Import profile…",
+                subtitle = "Load a .json or .csv of settings — preview first, stage second.",
+                onClick = onImport,
+            )
+            Spacer(Modifier.heightIn(min = 6.dp))
+            ActionRow(
+                title = "Export settings…",
+                subtitle = "Save all ${vm.settings.size} current values to a file you choose.",
+                onClick = onExport,
+            )
+            Spacer(Modifier.heightIn(min = 6.dp))
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(min = 1.dp)
+                    .background(D75Outline),
+            )
+            Spacer(Modifier.heightIn(min = 6.dp))
             ui.sectionOrder.forEachIndexed { i, section ->
                 val visible = vm.isVisible(section)
                 val pinned = section == Taxonomy.Section.FAVORITES
@@ -399,5 +420,26 @@ fun OrderSheet(vm: SettingsViewModel, ui: SettingsUiState) {
                 }
             }
         }
+    }
+}
+
+/** Tappable sheet row: title + subtitle, used for the profile import/export actions. */
+@Composable
+private fun ActionRow(title: String, subtitle: String, onClick: () -> Unit) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(MaterialTheme.shapes.medium)
+            .background(D75Surface2)
+            .border(1.dp, D75Outline, MaterialTheme.shapes.medium)
+            .clickable(onClick = onClick)
+            .padding(horizontal = 14.dp, vertical = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Column(modifier = Modifier.weight(1f)) {
+            Text(title, color = D75Text, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
+            Text(subtitle, color = D75Text3, fontSize = 13.5.sp)
+        }
+        Text("›", color = D75Primary, fontSize = 22.sp, fontWeight = FontWeight.Bold)
     }
 }

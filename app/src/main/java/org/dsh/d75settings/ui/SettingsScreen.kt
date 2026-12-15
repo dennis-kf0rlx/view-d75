@@ -1,5 +1,7 @@
 package org.dsh.d75settings.ui
 
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -48,6 +50,9 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 import kotlinx.coroutines.delay
 import org.dsh.d75settings.domain.CatalogSetting
 import org.dsh.d75settings.domain.Formatting
@@ -77,6 +82,16 @@ import org.dsh.d75settings.ui.theme.D75Warn
 @Composable
 fun SettingsScreen(vm: SettingsViewModel) {
     val ui by vm.ui.collectAsStateWithLifecycle()
+
+    // --- profile import/export SAF launchers ---
+    // MIME list includes text/plain + extension fallbacks because mail/file managers
+    // mislabel JSON; no storage permission needed (SAF grants per-URI read access).
+    val importLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.OpenDocument(),
+    ) { uri -> uri?.let { vm.importFromUri(it) } }
+    val exportLauncher = rememberLauncherForActivityResult(
+        ActivityResultContracts.CreateDocument("application/json"),
+    ) { uri -> uri?.let { vm.exportToUri(it) } }
 
     // Auto-dismiss message.
     LaunchedEffect(ui.message?.id) {
@@ -159,7 +174,41 @@ fun SettingsScreen(vm: SettingsViewModel) {
         AboutDialog(vm, ui)
     }
     if (ui.showOrder) {
-        OrderSheet(vm, ui)
+        OrderSheet(
+            vm = vm,
+            ui = ui,
+            onImport = {
+                vm.showOrder(false)
+                importLauncher.launch(
+                    arrayOf(
+                        "application/json",
+                        "text/csv",
+                        "text/comma-separated-values",
+                        "text/plain",
+                        "*.json",
+                        "*.csv",
+                    ),
+                )
+            },
+            onExport = {
+                vm.showOrder(false)
+                vm.showExportWarning(true)
+            },
+        )
+    }
+    if (ui.showExportWarning) {
+        ExportWarningDialog(
+            settingCount = vm.settings.size,
+            onConfirm = {
+                vm.showExportWarning(false)
+                val stamp = SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(Date())
+                exportLauncher.launch("thd75-profile-$stamp.json")
+            },
+            onDismiss = { vm.showExportWarning(false) },
+        )
+    }
+    ui.profilePreview?.let { preview ->
+        ProfileSheet(vm, preview)
     }
     ui.message?.let { t -> ToastOverlay(t) }
 }
@@ -192,7 +241,7 @@ private fun AppTopBar(onOrder: () -> Unit, onAbout: () -> Unit, onRead: () -> Un
             )
         }
         IconButton(onClick = onOrder) {
-            Icon(Icons.Filled.Settings, contentDescription = "Section order", tint = D75Text2)
+            Icon(Icons.Filled.Settings, contentDescription = "Layout & profiles", tint = D75Text2)
         }
         TextButton(onClick = onAbout, contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 6.dp, vertical = 2.dp)) {
             Text("About", color = Color(0xFF9E9E9E), fontWeight = FontWeight.SemiBold)

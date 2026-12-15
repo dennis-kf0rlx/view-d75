@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
 
     <!-- M4: Bluetooth Classic SPP to the radio (API 31+ runtime CONNECT; legacy for older). -->
     <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
@@ -7,7 +8,10 @@
     <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
     <uses-feature android:name="android.hardware.bluetooth" android:required="true" />
 
-    <!-- Bluetooth Classic SPP only: no network access, no cleartext traffic. -->
+    <!-- Bluetooth Classic SPP only: no network access, no cleartext traffic.
+         Profile import/export uses SAF + VIEW intents only — no new permissions,
+         still NO INTERNET. Received files are untrusted data: capped read, strict
+         UTF-8, per-row validation, preview before anything is staged, never auto-applied. -->
 
     <application
         android:allowBackup="true"
@@ -17,14 +21,38 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.D75Settings">
 
+        <!-- singleTask: an already-running instance receives onNewIntent and keeps
+             staged changes; a second instance would get a fresh ViewModel and
+             silently drop them. -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
+            android:launchMode="singleTask"
             android:theme="@style/Theme.D75Settings"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- Profile files by MIME type. No host: content/file schemes only
+                 (SAF + Open-with), so AppLinkUrlError does not apply. -->
+            <intent-filter tools:ignore="AppLinkUrlError">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:mimeType="application/json" />
+                <data android:mimeType="text/csv" />
+                <data android:mimeType="text/comma-separated-values" />
+            </intent-filter>
+            <!-- Profile files by extension (senders that hand out octet-stream). -->
+            <intent-filter tools:ignore="AppLinkUrlError">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:pathPattern=".*\\.json" />
+                <data android:pathPattern=".*\\.csv" />
             </intent-filter>
         </activity>
     </application>

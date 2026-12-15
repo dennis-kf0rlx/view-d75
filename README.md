@@ -31,7 +31,11 @@ Version **0.1.2** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware
   radio / Revert / Apply & verify pinned at the top** so they can never scroll out
   of view.
 - Tap the green **ⓘ** beside a setting's name for a small card with the manual's
-  **what it does** and **how to set it** text — bundled offline with the app. Changes are **staged** until `Apply & verify`; the app writes only the
+  **what it does** and **how to set it** text — bundled offline with the app.
+- Gear → **Layout & profiles** opens **Import profile…** (a `.json` or `.csv` sent by
+  email/link, with a preview and Stage step before the normal Apply & verify) and
+  **Export settings…** (all 255 current values to a file you choose). No new
+  permissions, no network. Changes are **staged** until `Apply & verify`; the app writes only the
   changed pages, reads them back, and reports `Verify passed — N written & read
   back OK (Bluetooth)`.
 - Favorites, section order/hide and collapse state stay on the phone. Nothing is

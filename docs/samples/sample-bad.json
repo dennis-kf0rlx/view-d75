@@ -1,0 +1,8 @@
+[
+  { "id": "aprs.MyCallsign", "value": "KF0RLX" },
+  { "id": "aprs.MyCallsign", "value": "NOCALL" },
+  { "id": "aprs.NotASetting", "value": 1 },
+  { "id": "gps.BatterySaver", "value": 99 },
+  { "id": "aprs.TncDataSpeed", "value": "turbo" },
+  { "id": "591", "value": 0 }
+]

@@ -1,0 +1,7 @@
+id,value
+aprs.MyCallsign,KF0RLX
+aprs.TncDataSpeed,9600
+aprs.TncDataBand,A-Band
+gps.BatterySaver,Auto
+gps.OperatingMode,Normal
+aprs.AutoReplyMessage,"73 de KF0RLX, portable operation"

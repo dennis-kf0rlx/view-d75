@@ -1,7 +1,6 @@
 # Profile import / export — proposed, not built
 
-**Status: idea only (2026-12-14).** The app cannot import or export files today.
-This is written down so it is ready if anyone asks for it.
+**Status: implemented in 0.1.3 (2026-12-15).** This document remains the format/design spec.
 
 ## The idea
 
