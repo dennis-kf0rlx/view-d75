@@ -9,7 +9,7 @@ A Kotlin / Jetpack Compose app that puts all **255 Kenwood TH-D75 settings** on 
 phone and reads/writes them straight from the radio over **Bluetooth Classic SPP**
 (the CAT/MCP `0M` / page protocol) — no PC or web bridge in the loop.
 
-Version **0.1.1** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware 1.03.
+Version **0.1.2** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware 1.03.
 
 ## What it does
 
@@ -29,7 +29,9 @@ Version **0.1.1** · tested on a Moto Stylus 5G (2022) with a TH-D75 on firmware
 - A detail sheet for every setting: current value read from the radio, the right
   control (select / toggle / number / text) with validation, and **Re-read from
   radio / Revert / Apply & verify pinned at the top** so they can never scroll out
-  of view. Changes are **staged** until `Apply & verify`; the app writes only the
+  of view.
+- Tap the green **ⓘ** beside a setting's name for a small card with the manual's
+  **what it does** and **how to set it** text — bundled offline with the app. Changes are **staged** until `Apply & verify`; the app writes only the
   changed pages, reads them back, and reports `Verify passed — N written & read
   back OK (Bluetooth)`.
 - Favorites, section order/hide and collapse state stay on the phone. Nothing is

@@ -1,18 +1,26 @@
 package org.dsh.d75settings.ui
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material.icons.filled.Visibility
@@ -24,27 +32,33 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
 import org.dsh.d75settings.domain.CatalogSetting
 import org.dsh.d75settings.domain.Formatting
+import org.dsh.d75settings.domain.SettingDescription
 import org.dsh.d75settings.domain.Taxonomy
 import org.dsh.d75settings.domain.Value
 import org.dsh.d75settings.domain.isHighRisk
 import org.dsh.d75settings.ui.theme.D75Danger
 import org.dsh.d75settings.ui.theme.D75Outline
 import org.dsh.d75settings.ui.theme.D75Primary
+import org.dsh.d75settings.ui.theme.D75Secondary
+import org.dsh.d75settings.ui.theme.D75Surface
 import org.dsh.d75settings.ui.theme.D75Surface2
+import org.dsh.d75settings.ui.theme.D75Tertiary
 import org.dsh.d75settings.ui.theme.D75Text
 import org.dsh.d75settings.ui.theme.D75Text2
 import org.dsh.d75settings.ui.theme.D75Text3
@@ -176,6 +190,126 @@ fun AboutDialog(vm: SettingsViewModel, ui: SettingsUiState) {
         },
         containerColor = MaterialTheme.colorScheme.surface,
     )
+}
+
+/**
+ * Manual description window for one setting: "what it does" + "how to set it" from
+ * the bundled descriptions.json asset (generated from docs/manual-descriptions-v2.json).
+ * Read-only; opens over the detail sheet. Outside tap / Back closes only this window.
+ */
+@Composable
+fun DescriptionDialog(setting: CatalogSetting, description: SettingDescription, onClose: () -> Unit) {
+    val section = Taxonomy.sectionOf(setting.category, setting.id)
+    Dialog(
+        onDismissRequest = onClose,
+        properties = DialogProperties(usePlatformDefaultWidth = false),
+    ) {
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(20.dp),
+            contentAlignment = Alignment.Center,
+        ) {
+            Surface(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(max = 620.dp),
+                shape = RoundedCornerShape(24.dp),
+                color = D75Surface,
+                border = BorderStroke(1.dp, D75Outline),
+            ) {
+                Column {
+                    // Gradient accent bar: pink -> orange -> yellow
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(3.dp)
+                            .background(Brush.horizontalGradient(listOf(D75Primary, D75Secondary, D75Tertiary))),
+                    )
+                    Column(modifier = Modifier.padding(22.dp)) {
+                        // Header
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Icon(
+                                imageVector = Icons.Filled.Info,
+                                contentDescription = null,
+                                tint = D75Text3,
+                                modifier = Modifier.size(16.dp),
+                            )
+                            Spacer(Modifier.width(6.dp))
+                            Text(
+                                "FROM THE USER MANUAL",
+                                color = D75Text3,
+                                fontSize = 12.5.sp,
+                                fontWeight = FontWeight.Bold,
+                                letterSpacing = 1.5.sp,
+                            )
+                        }
+                        Spacer(Modifier.heightIn(min = 8.dp))
+                        Text(
+                            setting.label,
+                            color = D75Text,
+                            fontSize = 22.sp,
+                            fontWeight = FontWeight.SemiBold,
+                        )
+                        Spacer(Modifier.heightIn(min = 2.dp))
+                        Text(
+                            Formatting.breadcrumb(section.title, Taxonomy.subgroupOf(setting.id), setting.menu),
+                            color = D75Text3,
+                            fontSize = 14.5.sp,
+                        )
+                        Spacer(Modifier.heightIn(min = 12.dp))
+                        Box(modifier = Modifier.fillMaxWidth().heightIn(min = 1.dp).background(D75Outline))
+                        Spacer(Modifier.heightIn(min = 12.dp))
+                        // Scrollable body
+                        Column(
+                            modifier = Modifier
+                                .weight(1f, fill = false)
+                                .verticalScroll(rememberScrollState()),
+                        ) {
+                            Text(
+                                "WHAT IT DOES",
+                                color = D75Text3,
+                                fontSize = 13.sp,
+                                fontWeight = FontWeight.Bold,
+                                letterSpacing = 0.08.sp,
+                            )
+                            Spacer(Modifier.heightIn(min = 4.dp))
+                            Text(
+                                description.what,
+                                color = D75Text,
+                                fontSize = 16.sp,
+                                lineHeight = 22.sp,
+                            )
+                            Spacer(Modifier.heightIn(min = 14.dp))
+                            Text(
+                                "HOW TO SET IT",
+                                color = D75Text3,
+                                fontSize = 13.sp,
+                                fontWeight = FontWeight.Bold,
+                                letterSpacing = 0.08.sp,
+                            )
+                            Spacer(Modifier.heightIn(min = 4.dp))
+                            Text(
+                                description.input,
+                                color = D75Text,
+                                fontSize = 16.sp,
+                                lineHeight = 22.sp,
+                            )
+                        }
+                        Spacer(Modifier.heightIn(min = 12.dp))
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.End,
+                        ) {
+                            TextButton(onClick = onClose) {
+                                Text("Close", color = D75Primary)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
 }
 
 /** Section order panel: reorder (Favorites pinned on top), show/hide, reset. */

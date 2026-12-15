@@ -1,0 +1,22 @@
+[
+ {
+  "id": "radio.EarphoneAntenna",
+  "label": "Earphone Antenna",
+  "menu": "",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/001-radio_EarphoneAntenna.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-001-radio_EarphoneAntenna.png",
+  "ok": true
+ },
+ {
+  "id": "radio.UsbAudioOutLevel",
+  "label": "USB Audio Out Level",
+  "menu": "91A",
+  "type": "select",
+  "risk": "normal",
+  "shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/002-radio_UsbAudioOutLevel.png",
+  "help_shot": "/home/dennis/Documents/deepseek-harness/default-workspace/m18-llm-lab/view-d75/docs/manual/items/help-002-radio_UsbAudioOutLevel.png",
+  "ok": true
+ }
+]
