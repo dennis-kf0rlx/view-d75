@@ -1,4 +1,4 @@
-# Profile import / export — proposed, not built
+# Profile import / export — implemented in 0.1.3
 
 **Status: implemented in 0.1.3 (2026-12-15).** This document remains the format/design spec.
 
