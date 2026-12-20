@@ -141,8 +141,8 @@ docs/         user manual PDF/HTML, screenshots, reference index
 ## Credits
 
 Written by DSH models: DeepSeek v4.1-Flash and local Qwen4-35B-A3B (c3).
-Created, directed and supervised by Dennis Hill (KF0RLX). Human review and
-testing by Dennis Hill (KF0RLX).
+Created, directed and supervised by Dennis-KFØRLX. Human review and
+testing by Dennis-KFØRLX.
 
 MIT License — provided as-is, without warranty of any kind. Use at your own risk.
 KENWOOD and TH-D75 are trademarks of JVCKENWOOD Corporation; this is an
